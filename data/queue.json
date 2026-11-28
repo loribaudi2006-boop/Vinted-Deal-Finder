@@ -20076,5 +20076,35 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 41.05
+  },
+  {
+    "id": "11009773851",
+    "category": "Console",
+    "title": "Kinect Xbox one",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 85% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11009773851-kinect-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00ba8_wo5h95BuU3csXTsmyKq2q3T6/310x430/8cb6ede6.webp?s=7b500fc0655c92305f23c343926f70a6a9a4bf29",
+    "addedAt": "2026-11-28T23:23:19.423Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.55€, sotto soglia"
+  },
+  {
+    "id": "11009815461",
+    "category": "Console",
+    "title": "PS4 pro",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 67% sotto il tipico per PS4 Pro (~180€)",
+    "url": "https://www.vinted.it/items/11009815461-ps4-pro?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01f16_pQjAbEhkrz4BA8MAM8q3WNBa/310x430/a60b7d94.webp?s=a466ed5f0028ebfe6abc26afdeba1df6ae92637c",
+    "addedAt": "2026-11-28T23:29:32.468Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
