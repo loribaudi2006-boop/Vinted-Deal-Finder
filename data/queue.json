@@ -1,20 +1,5 @@
 [
   {
-    "id": "10960515390",
-    "category": "Console",
-    "title": "Ps5 - Sensibilisation - LISEZ",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/10960515390-ps5-sensibilisation-lisez?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_02324_38Y1F2kcaCnoN2oM89B5XtR4/310x430/7f598a54.webp?s=61aebcf2746f75a860d6cd8a0417fad0a4a2294b",
-    "addedAt": "2026-11-24T23:51:11.392Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-1.75€, sotto soglia"
-  },
-  {
     "id": "10960724067",
     "category": "Console",
     "title": "Cerco PS5 Roma",
@@ -20076,5 +20061,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11009922652",
+    "category": "Console",
+    "title": "Mando para la Nintendo switch",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "prezzo 76% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11009922652-mando-para-la-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_01a08_V8Jjog7ekVfPKBu4ZdyL5EHG/310x430/db7c2351.webp?s=eb5bd5403b7a6843a3bbbcb735510123518ca0a5",
+    "addedAt": "2026-11-28T23:44:01.037Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-17.95€, sotto soglia"
+  },
+  {
+    "id": "11009923174",
+    "category": "Console",
+    "title": "Boite de ps5",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 87% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11009923174-boite-de-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_015f2_J4PSdpuJH2c1U3yWkZA3XrT7/310x430/77c9663a.webp?s=b7060b2b4f89e20e455977a86a75748c121aa8e8",
+    "addedAt": "2026-11-28T23:46:08.767Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-33.2€, sotto soglia"
   }
 ]
