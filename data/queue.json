@@ -20232,5 +20232,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 328.8
+  },
+  {
+    "id": "11010251345",
+    "category": "Console",
+    "title": "Psp Sony non testata",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "parola chiave: \"non testata\"",
+    "url": "https://www.vinted.it/items/11010251345-psp-sony-non-testata?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_0208d_i9KcAkfEA31s3probtkdeXEr/310x430/302a9654.webp?s=228ed2becb19f6cc30547dc11b9348bc2a17f907",
+    "addedAt": "2026-11-29T00:39:55.684Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~17.8€, sotto soglia"
   }
 ]
