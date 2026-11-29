@@ -1,35 +1,5 @@
 [
   {
-    "id": "10963037756",
-    "category": "Console",
-    "title": "Ensemble accessoires console switch",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/10963037756-ensemble-accessoires-console-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_02355_Cnfge4iGbxgfk5EY6rSSc58P/310x430/c5af5818.webp?s=2560baa7ba3bbc5fd260f7107880a8cdca998a0f",
-    "addedAt": "2026-11-25T09:22:48.150Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-18.2€, sotto soglia"
-  },
-  {
-    "id": "10963095308",
-    "category": "Console",
-    "title": "nintendo dsi non funzionante con caricatore",
-    "price": 30,
-    "totalPrice": 32.2,
-    "reason": "parola chiave: \"non funzionante\"",
-    "url": "https://www.vinted.it/items/10963095308-nintendo-dsi-non-funzionante-con-caricatore?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_01753_VkAqwrXQSQ8QSWaYBuTCif1D/310x430/759a2339.webp?s=22e960b5dbb57d051fe9c8996f1f5df628c207d2",
-    "addedAt": "2026-11-25T09:29:00.673Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~12.8€, sotto soglia"
-  },
-  {
     "id": "10963236327",
     "category": "Console",
     "title": "Demo box PlayStation 5 (leggere descrizione)",
@@ -20362,5 +20332,23 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~3€, sotto soglia"
+  },
+  {
+    "id": "11012668812",
+    "category": "Console",
+    "title": "Nintendo Switch",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11012668812-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00a77_5DSVpy9zhFSGGihgRYd6EFWM/310x430/33ad826b.webp?s=a65c89b6c7968a756ad4a21833db77b08e961f63",
+    "addedAt": "2026-11-29T09:22:26.620Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nNintendo Switch\nGood·Nintendo·Uploaded 2 min ago\n\n€60.00\n\n€63.70incl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nGood\nUploaded\n2 min ago\nLa consola funciona correctamente en modo portátil, se puede jugar en su pantalla sin problemas, pero tiene un fallo en la salida de TV: al conectarla al dock no transmite imagen al televisor.\nSe vende tal como está, teniendo en cuenta este defecto.\nIdeal para quien quiera utilizarla en modo portátil.\n... more\nShipping\nfrom €5.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\njmdoblas\n20\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 7 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "La console funziona in modalità portatile ma ha un guasto nella salida de TV: non trasmette immagine al televisore tramite dock.",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 46.3
   }
 ]
