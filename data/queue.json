@@ -1,20 +1,5 @@
 [
   {
-    "id": "10962406501",
-    "category": "Console",
-    "title": "Psp 2004 schermo rotto",
-    "price": 40,
-    "totalPrice": 42.7,
-    "reason": "parola chiave: \"rotto\"",
-    "url": "https://www.vinted.it/items/10962406501-psp-2004-schermo-rotto?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_024f9_p6AnedWCSqMyXGbmpihncXKw/310x430/c294df96.webp?s=f3cc0aeed0046d83a28ec7184c4715cb80822185",
-    "addedAt": "2026-11-25T07:54:04.350Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~17.3€, sotto soglia"
-  },
-  {
     "id": "10962486177",
     "category": "Console",
     "title": "Playstation 4",
@@ -20239,5 +20224,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-11.2€, sotto soglia"
+  },
+  {
+    "id": "11011977788",
+    "category": "Console",
+    "title": "SWITCH cable + Genki",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11011977788-switch-cable-genki?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01679_b3gvYtGssSAnLfEkeCVsPwW8/310x430/b9bda685.webp?s=1019006a8e4c3f5ee86225f4a02468feac94af6f",
+    "addedAt": "2026-11-29T07:57:32.460Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~11.8€, sotto soglia"
   }
 ]
