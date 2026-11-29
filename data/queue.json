@@ -1,53 +1,5 @@
 [
   {
-    "id": "10965101447",
-    "category": "Console",
-    "title": "PlayStation 5",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/10965101447-playstation-5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_0037a_dGQaQEhRKpVNoqF46kNp9n5C/310x430/d62ef3f9.webp?s=526d40510fd7decefb798eac98bce46730379708",
-    "addedAt": "2026-11-25T12:30:29.077Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-2€, sotto soglia"
-  },
-  {
-    "id": "10965152414",
-    "category": "Console",
-    "title": "Ps4 très bon état",
-    "price": 62,
-    "totalPrice": 65.8,
-    "reason": "prezzo 52% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/10965152414-ps4-tres-bon-etat?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_00ceb_bbPvRKuAkWfLQrTTYdkXriZH/310x430/6d623df1.webp?s=d5bf7c5676ad020d69043e2c7c5819e5cbca13ec",
-    "addedAt": "2026-11-25T12:34:40.368Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~24.2€, sotto soglia"
-  },
-  {
-    "id": "10965144457",
-    "category": "Console",
-    "title": "Ps5 échange",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/10965144457-ps5-echange?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_010ad_CsdXcnQZuQZ6XebbpoKtLGEA/310x430/8056074b.webp?s=86b0ba3f5eff742cfb1bd6a570ef237801484d7b",
-    "addedAt": "2026-11-25T12:34:40.368Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPs5 échange\nNew without tags·PlayStation·Uploaded a minute ago\n\n€1.00\n\n€1.75incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 5\nCondition\nNew without tags\nUploaded\na minute ago\nJe échange ma play 5 pour une Xbox series s ou x\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nriyadb61\n6\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 9 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "",
-    "geminiBaitPriceSuspected": true,
-    "geminiRoughMargin": 340
-  },
-  {
     "id": "10965276721",
     "category": "Console",
     "title": "Naruto storm 4 road to boruto ps4",
@@ -20721,7 +20673,9 @@
     "url": "https://www.vinted.it/items/11015531205-caja-vacia-nintendo-switch-lite?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_01228_wjiXrgGANpxk4ZANwmKSwgwN/310x430/81e97c44.webp?s=83d1ed2e4af4a820352d20046195b466421a010e",
     "addedAt": "2026-11-29T12:27:32.825Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-8.05€, sotto soglia"
   }
 ]
