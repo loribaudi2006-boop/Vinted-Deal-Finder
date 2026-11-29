@@ -1,21 +1,5 @@
 [
   {
-    "id": "10961414533",
-    "category": "Console",
-    "title": "Xbox one",
-    "price": 38.99,
-    "totalPrice": 41.64,
-    "reason": "prezzo 61% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/10961414533-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_02126_1vTrbuwBTJvswqHhFGruaFJu/310x430/61fa85ca.webp?s=673948f55d53aa20a494af1e85594673e1dadfa3",
-    "addedAt": "2026-11-25T03:00:52.084Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "10961804655",
     "category": "Console",
     "title": "Xbox one",
@@ -20247,5 +20231,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11010969778",
+    "category": "Console",
+    "title": "Sony PlayStation 4 (Original / \"Fat\")",
+    "price": 39.99,
+    "totalPrice": 42.69,
+    "reason": "prezzo 69% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11010969778-sony-playstation-4-original-fat?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_0232b_LzjtgybxboiBJjrcRWHZmgyV/310x430/4767940b.webp?s=8fbab38d1f45a9aae14d1ce6954a640f252c8391",
+    "addedAt": "2026-11-29T03:02:43.816Z",
+    "processed": false,
+    "triaged": false
   }
 ]
