@@ -20629,5 +20629,33 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11025292164",
+    "category": "Console",
+    "title": "Station de recharge Nintendo Switch 2",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11025292164-station-de-recharge-nintendo-switch-2?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00674_zNTnPjhDFbrgMGY78U4dmpo6/310x430/bfffb6d2.webp?s=09733f8e1e3e3d556955117ef981f6ec0d2db595",
+    "addedAt": "2026-11-29T21:12:02.654Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-53.2€, sotto soglia"
+  },
+  {
+    "id": "11025359653",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11025359653-playstation-4-manette-et-cable-dalimentationhdmi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_013f2_XMKBwLnE4MPAMnsnckLJdCwU/310x430/302f1f9b.webp?s=da14e71ffbdb7f24dfe6013124641553f1ea587e",
+    "addedAt": "2026-11-29T21:16:09.459Z",
+    "processed": false,
+    "triaged": false
   }
 ]
