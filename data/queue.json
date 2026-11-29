@@ -20274,8 +20274,11 @@
     "url": "https://www.vinted.it/items/11011036691-playstation-4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_00ac2_ssC4YEd1UrVNLurvvBsE5W1p/310x430/eeefabe8.webp?s=d9b2b381300f72ef4e652fccb33fe181c1c854d8",
     "addedAt": "2026-11-29T03:19:16.713Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11011061196",
