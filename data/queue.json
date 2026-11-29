@@ -20224,5 +20224,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~14.9€, sotto soglia"
+  },
+  {
+    "id": "11009308671",
+    "category": "Console",
+    "title": "PS5 avec photo",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11009308671-ps5-avec-photo?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_0001b_car86R9mtXsz2znCBdx1W25K/310x430/54bc883e.webp?s=25d6c8c105ac063e99014ac4f54bd07e6cfeff94",
+    "addedAt": "2026-11-29T07:43:03.376Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-11.2€, sotto soglia"
   }
 ]
