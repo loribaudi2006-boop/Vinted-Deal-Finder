@@ -20242,8 +20242,11 @@
     "url": "https://www.vinted.it/items/11010969778-sony-playstation-4-original-fat?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_0232b_LzjtgybxboiBJjrcRWHZmgyV/310x430/4767940b.webp?s=8fbab38d1f45a9aae14d1ce6954a640f252c8391",
     "addedAt": "2026-11-29T03:02:43.816Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11010981033",
@@ -20255,8 +20258,11 @@
     "url": "https://www.vinted.it/items/11010981033-ps4-pro?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_016fc_DzY7d92SKqGShf7u9RYmr2N6/310x430/2b004564.webp?s=b59f682aff1583b30d34e6ede83d1eb55d9644b1",
     "addedAt": "2026-11-29T03:04:47.921Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11011036691",
