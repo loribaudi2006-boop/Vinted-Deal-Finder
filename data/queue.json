@@ -1,20 +1,5 @@
 [
   {
-    "id": "10970114423",
-    "category": "Console",
-    "title": "Ps5 a gagner lire description pas acheter",
-    "price": 5,
-    "totalPrice": 5.95,
-    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/10970114423-ps5-a-gagner-lire-description-pas-acheter?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_00583_M1phm27NzzRLUaFvVqvM3zym/310x430/036c0933.webp?s=e08abaf5c94de4ac39fdbb564d398530f1ebceba",
-    "addedAt": "2026-11-25T18:42:07.581Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-6€, sotto soglia"
-  },
-  {
     "id": "10970183421",
     "category": "Console",
     "title": "Xbox one s verticale stand",
@@ -20893,5 +20878,48 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-1.75€, sotto soglia"
+  },
+  {
+    "id": "11022563755",
+    "category": "Console",
+    "title": "Travel:Kit da Snakebyte para Nintendo Switch Lite",
+    "price": 3,
+    "totalPrice": 3.85,
+    "reason": "prezzo 98% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11022563755-travelkit-da-snakebyte-para-nintendo-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0185e_RiAch1jYTUSeJgrJVa48oBvn/310x430/0d3ef7b9.webp?s=6e36d92a4789587f22b59194d9f4045a1cf86a26",
+    "addedAt": "2026-11-29T18:37:26.882Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~8.15€, sotto soglia"
+  },
+  {
+    "id": "11022540183",
+    "category": "Console",
+    "title": "xbox one s leggere descrizione",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 60% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11022540183-xbox-one-s-leggere-descrizione?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01372_LoxLiGJJqYBRum6PXFFESa1E/310x430/69cff90a.webp?s=ee46c07f20c0939a4ec205dcc91d2dfd06e34cf1",
+    "addedAt": "2026-11-29T18:37:26.882Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~22.3€, sotto soglia"
+  },
+  {
+    "id": "11022718755",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11022718755-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01c2c_MrvBsidohrf9tyj4H4dNsgWY/310x430/9703e4a6.webp?s=bd7c23809b5125ae260e4b0e4f8738928ba38ea0",
+    "addedAt": "2026-11-29T18:45:41.749Z",
+    "processed": false,
+    "triaged": false
   }
 ]
