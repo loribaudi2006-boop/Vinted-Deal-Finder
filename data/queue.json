@@ -20274,5 +20274,18 @@
     "addedAt": "2026-11-29T01:50:21.316Z",
     "processed": false,
     "triaged": false
+  },
+  {
+    "id": "11010666522",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 35,
+    "totalPrice": 37.45,
+    "reason": "prezzo 73% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11010666522-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_009b4_CCdtqowBo9qoAKKN823cEQ6q/310x430/aed62b3d.webp?s=5252a18ffbae464f65bcc5515341fd13e893932e",
+    "addedAt": "2026-11-29T01:58:37.294Z",
+    "processed": false,
+    "triaged": false
   }
 ]
