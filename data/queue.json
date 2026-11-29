@@ -1,38 +1,5 @@
 [
   {
-    "id": "10962703778",
-    "category": "Console",
-    "title": "Playstation 4 slim",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/10962703778-playstation-4-slim?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_00787_9zGVDtfq8Cy9Cn4VSQ7NDiK8/310x430/118dc1e6.webp?s=883863edfe668fb2d54c80060697c13ecc8a3abf",
-    "addedAt": "2026-11-25T08:41:30.799Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n2\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlaystation 4 slim\nGood·PlayStation·Uploaded 2 min ago\n\n€55.00\n\n€58.45incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\n2 min ago\nPlaystation 4 slim fonctionne parfaitement, une petite trace près du lecteur du je pense à un nettoyage à l'acétone, vendu avec câble et une manette\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nleon70200\n268\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 13 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "petite trace près du lecteur due à un nettoyage à l'acétone",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 50
-  },
-  {
-    "id": "10962717646",
-    "category": "Console",
-    "title": "Suporte Horizontal para PS5 Slim com Leitor de Discos",
-    "price": 12,
-    "totalPrice": 13.3,
-    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/10962717646-suporte-horizontal-para-ps5-slim-com-leitor-de-discos?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_011cd_xobiVKtbhmVdwA9cqAjWuB4d/310x430/c00e2cdc.webp?s=6778ddd7d81d96388c94e3e433f8d719fe70151d",
-    "addedAt": "2026-11-25T08:43:37.452Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~5.7€, sotto soglia"
-  },
-  {
     "id": "10962888036",
     "category": "Console",
     "title": "PlayStation 5 PS5",
@@ -20317,5 +20284,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.3
+  },
+  {
+    "id": "11012315287",
+    "category": "Console",
+    "title": "Nintendo Switch Oled Docking station Only",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "prezzo 90% sotto il tipico per Switch OLED (~260€)",
+    "url": "https://www.vinted.it/items/11012315287-nintendo-switch-oled-docking-station-only?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_021df_9U2ud1D5snTT2BaZ5HxFTXYU/310x430/425ab25a.webp?s=c4a0fee89a41dce171f92362611aee8304b901a6",
+    "addedAt": "2026-11-29T08:47:13.377Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15.05€, sotto soglia"
   }
 ]
