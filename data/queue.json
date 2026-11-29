@@ -1,21 +1,5 @@
 [
   {
-    "id": "10961311345",
-    "category": "Console",
-    "title": "Xbox one",
-    "price": 28,
-    "totalPrice": 30.1,
-    "reason": "prezzo 72% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/10961311345-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_020c3_13nwVVkJXDQGPNUUf4EekyXy/310x430/4a6827c0.webp?s=55f1d319571f50e2457e7869f8022ebdaa580b0b",
-    "addedAt": "2026-11-25T02:36:08.811Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "10961414533",
     "category": "Console",
     "title": "Xbox one",
@@ -20258,7 +20242,10 @@
     "url": "https://www.vinted.it/items/11010734197-playstation-5-mit-fortnite-acc?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_00b1a_8TVnEggy3bWUYfydp2cSD5RU/310x430/b0947bd1.webp?s=ec720771c9ccb9238d6a828b202c5cfa4907ef9f",
     "addedAt": "2026-11-29T02:13:05.243Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
