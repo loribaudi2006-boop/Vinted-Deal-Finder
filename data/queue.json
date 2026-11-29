@@ -1,20 +1,5 @@
 [
   {
-    "id": "10967500901",
-    "category": "Console",
-    "title": "Batman Arkham Knight PS4 – Edizione Italiana – Completo",
-    "price": 6,
-    "totalPrice": 7,
-    "reason": "prezzo 95% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/10967500901-batman-arkham-knight-ps4-edizione-italiana-completo?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_01606_jiT3GvpyVcjF3mxaR9hNK5aa/310x430/8bf943b0.webp?s=d54e1cd3e19774dfe0f8b14d979178d4c0776b40",
-    "addedAt": "2026-11-25T15:36:11.206Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~5€, sotto soglia"
-  },
-  {
     "id": "10967592342",
     "category": "Console",
     "title": "Scatola originale Nintendo switch",
@@ -21007,5 +20992,20 @@
     "geminiFault": "Joy-con rosso non funziona, blu rovinato ma funzionante, uscita video su dock TV non funzionante",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 56.8
+  },
+  {
+    "id": "11019013771",
+    "category": "Console",
+    "title": "Vend boîte Nintendo switch 1 vide",
+    "price": 6,
+    "totalPrice": 7,
+    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11019013771-vend-boite-nintendo-switch-1-vide?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01f3a_zrnxfgviJxJuDHQn9yTQZFAz/310x430/883e3573.webp?s=7572b4d5ade4a653369f541d70f352af74eebe5d",
+    "addedAt": "2026-11-29T15:35:02.668Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~0€, sotto soglia"
   }
 ]
