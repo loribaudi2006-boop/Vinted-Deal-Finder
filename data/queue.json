@@ -1,20 +1,5 @@
 [
   {
-    "id": "10968937998",
-    "category": "Console",
-    "title": "Sensor kinect xbox one",
-    "price": 17,
-    "totalPrice": 18.55,
-    "reason": "prezzo 83% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/10968937998-sensor-kinect-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_0236f_xQJiarLWKnzRHXeHG5Jt8urH/310x430/965dedb1.webp?s=059934d4a35dbec4b03fa34c64e7a45ca0758103",
-    "addedAt": "2026-11-25T17:21:11.290Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~3.95€, sotto soglia"
-  },
-  {
     "id": "10968989740",
     "category": "Console",
     "title": "PlayStation 4 Karton (ohne Konsole)",
@@ -20821,5 +20806,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~2.8€, sotto soglia"
+  },
+  {
+    "id": "11021008743",
+    "category": "Console",
+    "title": "Verticale stand ps5 slim",
+    "price": 8,
+    "totalPrice": 9.1,
+    "reason": "prezzo 98% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11021008743-verticale-stand-ps5-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0057a_sBz2vW2a3x3Uk4qnq9BSUfMh/310x430/7d0d1ede.webp?s=a04da1949a877b822a9cbb284be445c88391f5ae",
+    "addedAt": "2026-11-29T17:17:05.478Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~5.9€, sotto soglia"
+  },
+  {
+    "id": "11021099399",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "prezzo 65% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11021099399-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_018df_32WEiLqbssC1ujV6wFTBEBmd/310x430/9fc2e688.webp?s=1bc9821c2df18247f9acb6abb740bab6858801e8",
+    "addedAt": "2026-11-29T17:23:15.879Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-47.95€, sotto soglia"
   }
 ]
