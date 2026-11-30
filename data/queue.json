@@ -1,20 +1,5 @@
 [
   {
-    "id": "10973639687",
-    "category": "Console",
-    "title": "Ps5 signalez mathieu09400",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/10973639687-ps5-signalez-mathieu09400?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_00fec_qtGwN8VWH9ZqbAtWuzTR2tnC/310x430/8d1f5ac1.webp?s=3e254b69ab49ea57ec39ece7cebba982aafbca69",
-    "addedAt": "2026-11-26T00:50:54.103Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-2€, sotto soglia"
-  },
-  {
     "id": "10973679239",
     "category": "Console",
     "title": "Nintendo Switch Oled Edición Mario bros Roja",
@@ -20428,5 +20413,23 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-40.7€, sotto soglia"
+  },
+  {
+    "id": "11027418193",
+    "category": "Console",
+    "title": "Switch lite",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11027418193-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_015b9_PM9JS5CYpJ7YZ9CRHsBbRjSz/310x430/8af43a8d.webp?s=69ca36080a967a350f4f88864af657e268a8429d",
+    "addedAt": "2026-11-30T00:45:22.874Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nSwitch lite\nGood·Nintendo·Uploaded a minute ago\n\n€60.00\n\n€63.70incl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nGood\nUploaded\na minute ago\nSwitch lite fonctionne très bien, avec sont support de presentation\nprésentation sans chargeur fin pas sur que je l'ai encore\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nd3i\n101\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 14 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Senza caricabatterie",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 36.3
   }
 ]
