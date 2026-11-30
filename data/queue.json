@@ -20415,5 +20415,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11028514873",
+    "category": "Console",
+    "title": "Ps5 à vendre !!",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11028514873-ps5-a-vendre?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00d27_HN74UFTqn8x5e7EUjNVnhyaW/310x430/bce0460b.webp?s=f1a424d8c08d247e70f1a501c32dd9cd87dc2f6b",
+    "addedAt": "2026-11-30T04:12:06.829Z",
+    "processed": false,
+    "triaged": false
   }
 ]
