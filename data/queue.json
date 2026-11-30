@@ -1,20 +1,5 @@
 [
   {
-    "id": "10975213274",
-    "category": "Console",
-    "title": "Ps5 - Lisez bien la description 🚨",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/10975213274-ps5-lisez-bien-la-description?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_0206f_TYhJuGqu6CbJjwH2VYbgRjgY/310x430/6281727b.webp?s=6b650a0a89ba3a3d0fce31aca2daca548fe56466",
-    "addedAt": "2026-11-26T08:28:28.966Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
     "id": "10975333925",
     "category": "Console",
     "title": "Station d’accueil Nintendo Switch oled - Splatoon3 + poignée officielle Nintendo",
@@ -20456,5 +20441,20 @@
     "geminiFault": "Mancano i Joy-Con (troppo rovinati)",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 32.05
+  },
+  {
+    "id": "11029446561",
+    "category": "Console",
+    "title": "PS4 Slim + 2 Controller + 2 Giochi – Tutto Funzionante – 70€",
+    "price": 70,
+    "totalPrice": 70,
+    "reason": "prezzo 46% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11029446561-ps4-slim-2-controller-2-giochi-tutto-funzionante-70eur?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_008c6_jzdXxwtFPQ6nP332qe8TzokX/310x430/f1c6fa6e.webp?s=7cf62b84a428108d3bb24380b586266d8f635e93",
+    "addedAt": "2026-11-30T08:34:54.811Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
