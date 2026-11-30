@@ -1,20 +1,5 @@
 [
   {
-    "id": "10974801260",
-    "category": "Console",
-    "title": "Vente Ps5",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/10974801260-vente-ps5-photo-arnaque-attention?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_011ec_rh3PXoDYmPWTPfTxrdVn2Crd/310x430/1b9b67ad.webp?s=1c329d39ad28dc393eac4c497d22d30b72b9362b",
-    "addedAt": "2026-11-26T07:05:56.305Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-1.75€, sotto soglia"
-  },
-  {
     "id": "10974820498",
     "category": "Console",
     "title": "Vendo PS4",
@@ -20425,7 +20410,24 @@
     "url": "https://www.vinted.it/items/11028946457-recherche-ps5-urgent?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_00ccb_hG9D3ezKYafCsdnBafYzu7xH/310x430/8ecdcc0f.webp?s=b7e98e78847983a71319420b7697b8866dedd616",
     "addedAt": "2026-11-30T06:43:34.092Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-1.75€, sotto soglia"
+  },
+  {
+    "id": "11029001281",
+    "category": "Console",
+    "title": "Boîte ps5",
+    "price": 6,
+    "totalPrice": 7,
+    "reason": "prezzo 98% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11029001281-boite-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_007a4_uMWNMs1CFEuwHxK9pFj36UYs/310x430/a4e2963c.webp?s=1c66ac44f211e6ac164efe49e441ac7b7248f4fe",
+    "addedAt": "2026-11-30T07:00:04.956Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~8€, sotto soglia"
   }
 ]
