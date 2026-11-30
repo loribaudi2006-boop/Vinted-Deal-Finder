@@ -1,21 +1,5 @@
 [
   {
-    "id": "10973827379",
-    "category": "Console",
-    "title": "Nintendo Switch Online+ Expansión",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 99% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/10973827379-nintendo-switch-online-expansion?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_01b8d_DGfu5qDg7LTVY8JV4Juhjaeq/310x430/a8d40c7b.webp?s=7ba3c8a73ebc9e940b45325b2ce361b69736968c",
-    "addedAt": "2026-11-26T01:41:01.957Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "10973997191",
     "category": "Console",
     "title": "Console PlayStation 3 fat nera non funzionante",
@@ -20426,7 +20410,10 @@
     "url": "https://www.vinted.it/items/11027597171-ps4-ohne-controller?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_0050e_N8PFfijCfXTvXDwA8CvUAvWa/310x430/564bafa2.webp?s=ad81f0e45fd48664f6d72aa201330a0700c7e725",
     "addedAt": "2026-11-30T01:12:15.041Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
