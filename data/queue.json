@@ -20312,5 +20312,53 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 50
+  },
+  {
+    "id": "11032396050",
+    "category": "Console",
+    "title": "Protection Switch led multicolores",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11032396050-protection-switch-led-multicolores?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0100f_GgYTrjhKJzq8kgkxz4GgatYs/310x430/ac5cff8e.webp?s=3881d7361b9698716a7a2ca51dce404d51e88527",
+    "addedAt": "2026-11-30T13:47:30.858Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~8.3€, sotto soglia"
+  },
+  {
+    "id": "11032737836",
+    "category": "Console",
+    "title": "Boîte vide console Nintendo switch avec cale et protection",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11032737836-boite-vide-console-nintendo-switch-avec-cale-et-protection?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0205e_LoQt5YbENDEGdVJoeqBGQMQS/310x430/df674e14.webp?s=7874c80d16599cb1ccbc54c639b589278cd22874",
+    "addedAt": "2026-11-30T13:51:38.234Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-8.7€, sotto soglia"
+  },
+  {
+    "id": "11032800219",
+    "category": "Console",
+    "title": "Nintendo switch",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 99% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11032800219-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0172d_LNK2NuGPiffdQD5K346tQu7o/310x430/27e68105.webp?s=fbfc5b9599c29f88ecff5fc6cb2668f65ff589b7",
+    "addedAt": "2026-11-30T13:55:46.241Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nNintendo switch\nNew without tags·Nintendo·Uploaded just now\n\n€1.00\n\n€1.75incl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nNew without tags\nUploaded\nJust now\nVendo Nintendo switch nuovissima usata 3/4 volte al massimo,completa di tutto come in foto.\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nkekkokr88\n0\nLast seen 6 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": true,
+    "geminiRoughMargin": 138.25
   }
 ]
