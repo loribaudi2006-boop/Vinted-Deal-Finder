@@ -1,20 +1,5 @@
 [
   {
-    "id": "10975333925",
-    "category": "Console",
-    "title": "Station d’accueil Nintendo Switch oled - Splatoon3 + poignée officielle Nintendo",
-    "price": 37.75,
-    "totalPrice": 40.34,
-    "reason": "prezzo 85% sotto il tipico per Switch OLED (~260€)",
-    "url": "https://www.vinted.it/items/10975333925-station-daccueil-nintendo-switch-oled-splatoon3-poignee-officielle-nintendo?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_0193c_k1yQmLGGrURvBVWVd6WP4Zwp/310x430/6a87f7fb.webp?s=1a3db9146638b98a181cef0ce0383471c416b6da",
-    "addedAt": "2026-11-26T08:47:06.928Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~20€, sotto soglia"
-  },
-  {
     "id": "10970331738",
     "category": "Console",
     "title": "PS5 console",
@@ -20456,5 +20441,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11029488417",
+    "category": "Console",
+    "title": "Nintendo Switch",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "prezzo 76% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11029488417-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00f03_5P6pXfnU66o4GnJbrEDiWwXJ/310x430/ee13b433.webp?s=55d2ae01b7caab41807ff41c7ae814bb6b002348",
+    "addedAt": "2026-11-30T08:41:05.732Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~37.05€, sotto soglia"
   }
 ]
