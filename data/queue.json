@@ -1,35 +1,5 @@
 [
   {
-    "id": "10970331738",
-    "category": "Console",
-    "title": "PS5 console",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/10970331738-ps5-console?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_008c6_WEfKuxfHQASzXXFEUGoLTHrg/310x430/b4c0f968.webp?s=982e637e3eb7c3ac54fea133274aaabe3e2d297a",
-    "addedAt": "2026-11-26T08:51:16.197Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-1.75€, sotto soglia"
-  },
-  {
-    "id": "10970323608",
-    "category": "Console",
-    "title": "Switch oled",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 77% sotto il tipico per Switch OLED (~260€)",
-    "url": "https://www.vinted.it/items/10970323608-switch-oled?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_00ed6_vQXJafR6vMF2QMMvxXq8syUm/310x430/a9eefddf.webp?s=454c6927b20dd5b22cf0a8c475d45362d1de4ea0",
-    "addedAt": "2026-11-26T08:55:26.211Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-63.7€, sotto soglia"
-  },
-  {
     "id": "10975441714",
     "category": "Console",
     "title": "Bonjour je vend compte ps5 avec gta 6",
@@ -20456,5 +20426,33 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~37.05€, sotto soglia"
+  },
+  {
+    "id": "11029597162",
+    "category": "Console",
+    "title": "Support televison Switch oled",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 77% sotto il tipico per Switch OLED (~260€)",
+    "url": "https://www.vinted.it/items/11029597162-support-televison-switch-oled?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_0113a_hYcXVXSToDypbrHM53RdfATE/310x430/5ebb0deb.webp?s=9491e4cb22a78e08b2c65c850868adc957192448",
+    "addedAt": "2026-11-30T08:55:31.058Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-51.7€, sotto soglia"
+  },
+  {
+    "id": "11029603409",
+    "category": "Console",
+    "title": "Console PS5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11029603409-console-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00436_hoSG962nPtTDssp9icJwK3nY/310x430/dfba6787.webp?s=b726d44c9ba198c18ed60df948bc29b04117c1fc",
+    "addedAt": "2026-11-30T08:57:34.703Z",
+    "processed": false,
+    "triaged": false
   }
 ]
