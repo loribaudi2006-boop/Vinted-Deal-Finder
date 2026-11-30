@@ -19871,5 +19871,53 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~28.05€, sotto soglia"
+  },
+  {
+    "id": "11034127547",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 35,
+    "totalPrice": 37.45,
+    "reason": "prezzo 73% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11034127547-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_012d5_GjJGqUfFbdeKaD2drcxTPZkz/310x430/6db5c460.webp?s=9ee44cbc88f95a95099a668fd75e6872667284c4",
+    "addedAt": "2026-11-30T15:39:05.118Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n1\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlayStation 4\nGood·PlayStation·Uploaded 3 min ago\n\n€35.00\n\n€37.45incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\n3 min ago\n-PlayStation 4\n-Guter Zustand\n-Leichte Farbverwischungen auf der Vorderseite\n-Mit Stromkabel\n-Ohne Controller\n... more\nShipping\nfrom €7.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nantonin676767676767\n0\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 16 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Leichte Farbverwischungen auf der Vorderseite, Ohne Controller",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 37.55
+  },
+  {
+    "id": "11034177847",
+    "category": "Console",
+    "title": "Console xbox one",
+    "price": 35,
+    "totalPrice": 37.45,
+    "reason": "prezzo 65% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11034177847-console-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_006e4_M7TzwJW8s3f2UqAFJjYbxii9/310x430/afa11958.webp?s=8c1af83dae5a5ebb6714c99c2c93ea93e65e8aac",
+    "addedAt": "2026-11-30T15:41:09.476Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~27.55€, sotto soglia"
+  },
+  {
+    "id": "11034220683",
+    "category": "Console",
+    "title": "Xbox One",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11034220683-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0078e_udew2PkdDTXgkQNwQzsJV1Mn/310x430/9d172f13.webp?s=29ea2d0d9d592131ec25a693eb5b4df54aa26a37",
+    "addedAt": "2026-11-30T15:45:16.952Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~21.8€, sotto soglia"
   }
 ]
