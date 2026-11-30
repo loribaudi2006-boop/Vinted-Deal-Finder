@@ -1,21 +1,5 @@
 [
   {
-    "id": "10974564613",
-    "category": "Console",
-    "title": "Nintendo switch",
-    "price": 65,
-    "totalPrice": 68.95,
-    "reason": "prezzo 66% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/10974564613-nintendo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_026f0_8owqnoHku9x4px7BCoSa2fMJ/310x430/82af2cbf.webp?s=39cb40947f8dde94965ccf75a2728324d0ad93a9",
-    "addedAt": "2026-11-26T05:47:57.444Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "10974696797",
     "category": "Console",
     "title": "PlayStation 5",
@@ -20442,8 +20426,11 @@
     "url": "https://www.vinted.it/items/11028707947-fuente-de-alimentacion-ps4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_01677_e7LSsZT4dHZcPRbgHH4USygP/310x430/ab0c7520.webp?s=a9057135587bb0d004775e7fbac87a53d8766c74",
     "addedAt": "2026-11-30T05:16:58.132Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11028717819",
@@ -20455,7 +20442,10 @@
     "url": "https://www.vinted.it/items/11028717819-playstation-4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_00fdd_hZQRNUXr2825fJ5eLcdyp8so/310x430/7a3e04e3.webp?s=f18de6dfaddd8d92d527122c25f01b383c5e67a3",
     "addedAt": "2026-11-30T05:19:01.669Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
