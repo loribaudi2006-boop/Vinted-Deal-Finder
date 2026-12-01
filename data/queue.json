@@ -1,20 +1,5 @@
 [
   {
-    "id": "10994184486",
-    "category": "Console",
-    "title": "Xbox one",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/10994184486-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_01ab6_9M7yDFg9kzWnsr1d1QGJMAY6/310x430/ff15f2cf.webp?s=cbb776e61d013ff9725e1855294937f5d6b16985",
-    "addedAt": "2026-11-27T20:21:34.502Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~21.8€, sotto soglia"
-  },
-  {
     "id": "10994251049",
     "category": "Console",
     "title": "PS4 en tres bonne états juste avec une petite tache blanche",
@@ -19093,5 +19078,23 @@
     "geminiFault": "Controller non originale",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 40
+  },
+  {
+    "id": "11051137915",
+    "category": "Console",
+    "title": "Ps4 lis pas les disque pas de manette pas de câble fonctionne bien",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 77% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11051137915-ps4-lis-pas-les-disque-pas-de-manette-pas-de-cable-fonctionne-bien?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00d46_BCvrfS3ZCC2FGzuVU34w7QTR/310x430/9099407b.webp?s=772cb16955716daecb20ff0efc672559ec4ea8f1",
+    "addedAt": "2026-12-01T20:16:16.974Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Sign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPs4 lis pas les disque pas de manette pas de câble fonctionne bien\nGood·PlayStation·Uploaded a minute ago\n\n€30.00\n\n€32.20incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\na minute ago\nBon état\nShipping\nfrom €5.29\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\ndorian18110202\n0\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 17 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "non legge i dischi, senza manette, senza cavi",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 42.8
   }
 ]
