@@ -19735,8 +19735,11 @@
     "url": "https://www.vinted.it/items/11038862053-nintendo-switch-hac-001-schermo-rotto-supporto-hbs-2804?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_008c5_pNcF359k82S3bGSCFgX2YfB9/310x430/d48be076.webp?s=e9825c3e5ef060296d208d08415f3ba31a4d3b26",
     "addedAt": "2026-12-01T06:19:14.862Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11042062723",
@@ -19761,6 +19764,19 @@
     "url": "https://www.vinted.it/items/11042113526-nintendo-dsi-xl-verde-solo-console-non-testata?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_01a8b_VjbbY58A1saigKNXFrigj3Yt/310x430/8507cf64.webp?s=120f9a08df3b776e64e51b18404cb4c8ec868ef0",
     "addedAt": "2026-12-01T06:45:56.580Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11042159469",
+    "category": "Console",
+    "title": "Nintendo Switch Lite Corail HS écran bleu + boîte",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11042159469-nintendo-switch-lite-corail-hs-ecran-bleu-boite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0088b_FP4D4X4ZmMGFLkzCjY7j4x7H/310x430/663d8a9b.webp?s=95047e307197c8b419c55f1504615d99e37c5588",
+    "addedAt": "2026-12-01T06:58:16.469Z",
     "processed": false,
     "triaged": false
   }
