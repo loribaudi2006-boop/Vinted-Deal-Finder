@@ -19751,8 +19751,11 @@
     "url": "https://www.vinted.it/items/11042062723-ps4-1gb?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_025a2_TG9qduRaMBFzfdN6dnTUNGiP/310x430/a6795472.webp?s=aca163501dd4c7193732521387970ac3425336fe",
     "addedAt": "2026-12-01T06:29:30.632Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11042113526",
@@ -19764,8 +19767,10 @@
     "url": "https://www.vinted.it/items/11042113526-nintendo-dsi-xl-verde-solo-console-non-testata?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_01a8b_VjbbY58A1saigKNXFrigj3Yt/310x430/8507cf64.webp?s=120f9a08df3b776e64e51b18404cb4c8ec868ef0",
     "addedAt": "2026-12-01T06:45:56.580Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25€, sotto soglia"
   },
   {
     "id": "11042159469",
@@ -19777,7 +19782,42 @@
     "url": "https://www.vinted.it/items/11042159469-nintendo-switch-lite-corail-hs-ecran-bleu-boite?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_0088b_FP4D4X4ZmMGFLkzCjY7j4x7H/310x430/663d8a9b.webp?s=95047e307197c8b419c55f1504615d99e37c5588",
     "addedAt": "2026-12-01T06:58:16.469Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "tent\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n2\nRemoved!\n+ 1\nElectronicsVideo games & consolesConsolesNintendo Consoles\nNintendo Switch Lite Corail HS écran bleu + boîte\nVery good·Nintendo·Uploaded 3 min ago\n\n€60.00\n\n€63.70incl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nVery good\nUploaded\n3 min ago\nNintendo Switch Lite Corail (HS / Écran bleu) + Boîte d'origine. Console vendue en l'état pour pièces ou réparation (microsoudure). État esthétique très propre : coque Corail, boutons, joysticks et écran LCD sans fissure ni choc. Panne : la console s'allume mais reste bloquée sur un écran bleu uni (BSOD). Aucun démontage ni tentative de réparation effectuée. Vendue avec sa boîte d'origine, sa cale intérieure et sa notice (sans chargeur). Envoi rapide et soigné ou remise en main propre.\n... more\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nstephsurf40\n177\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 19 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Schermo blu (BSOD), non si avvia, per pezzi o riparazione",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 31.3
+  },
+  {
+    "id": "11042165380",
+    "category": "Console",
+    "title": "Nintendo Switch Lite",
+    "price": 59,
+    "totalPrice": 62.65,
+    "reason": "prezzo 69% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11042165380-nintendo-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01f40_UHADeoC9hTvphBiXSvRE7rHS/310x430/ab0acc1f.webp?s=0ccd519e223d4367eac084971c77a5f5fc8bd6e7",
+    "addedAt": "2026-12-01T07:00:19.645Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~27.35€, sotto soglia"
+  },
+  {
+    "id": "11042184524",
+    "category": "Console",
+    "title": "Nintendo DSi XL Verde - Solo console (non testata)",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "parola chiave: \"non testata\"",
+    "url": "https://www.vinted.it/items/11042184524-nintendo-dsi-xl-verde-solo-console-non-testata?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00efb_iKjq9WxtWFtEqXz7qeScqPhd/310x430/e565e4ea.webp?s=70bebf004d9d1e0c43a1ef987c5101ae354c48d3",
+    "addedAt": "2026-12-01T07:04:28.202Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~11.55€, sotto soglia"
   }
 ]
