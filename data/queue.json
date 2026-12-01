@@ -19615,5 +19615,20 @@
     "geminiFault": "Ventilazione rumorosa sui giochi exigenti",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 66.3
+  },
+  {
+    "id": "11045551247",
+    "category": "Console",
+    "title": "PS4 slim",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11045551247-ps4-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_016c9_EvqpK6W6g9sX1T98F72itmKX/310x430/f534b561.webp?s=186c36b07863574911a1a0f2d5d2121689c09203",
+    "addedAt": "2026-12-01T13:25:46.601Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
