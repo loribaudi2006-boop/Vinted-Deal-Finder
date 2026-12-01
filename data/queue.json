@@ -19790,5 +19790,31 @@
     "geminiFault": "Linker Stick beschädigt, aber voll funktionsfähig",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 45
+  },
+  {
+    "id": "11041349924",
+    "category": "Console",
+    "title": "Playstation 5",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 87% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11041349924-playstation-5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_017f5_5fxu78BByCA4hhGjY6oLV3aD/310x430/f180acd8.webp?s=e8a04c3ca86524894760fcf95f9f216e1a2e0504",
+    "addedAt": "2026-12-01T02:57:05.492Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11041362614",
+    "category": "Console",
+    "title": "Playstation 4",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11041362614-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01a84_7CnW4Wb7EUGFUbdYFdrpUh7s/310x430/30bd2f37.webp?s=29526cf872ad34ad693d6ddde537649c803128a2",
+    "addedAt": "2026-12-01T02:59:09.446Z",
+    "processed": false,
+    "triaged": false
   }
 ]
