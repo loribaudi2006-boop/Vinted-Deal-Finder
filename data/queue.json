@@ -1,20 +1,5 @@
 [
   {
-    "id": "10987706235",
-    "category": "Console",
-    "title": "Xbox one 500g sans câble est  manette",
-    "price": 25,
-    "totalPrice": 26.95,
-    "reason": "prezzo 75% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/10987706235-xbox-one-500g-sans-cable-est-manette?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01cad_UfchrZAMGJKGxvVGrxpXKThZ/310x430/acb8c137.webp?s=5962fa3c308223327c21483396aa5d4a0d8331d6",
-    "addedAt": "2026-11-27T11:01:53.080Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~23.05€, sotto soglia"
-  },
-  {
     "id": "10987798585",
     "category": "Console",
     "title": "PlayStation 4",
@@ -19606,5 +19591,65 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 33.15
+  },
+  {
+    "id": "11043945983",
+    "category": "Console",
+    "title": "Cubiertas PS5 FAT",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 95% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11043945983-cubiertas-ps5-fat?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01681_CasQsQYQjKQfBQHzm3U9EmFr/310x430/f23b3ce5.webp?s=ccac80e8fbd84caf1202145808a9c350188a6598",
+    "addedAt": "2026-12-01T10:59:54.559Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~13.3€, sotto soglia"
+  },
+  {
+    "id": "11043959890",
+    "category": "Console",
+    "title": "Xbox one dv spelen",
+    "price": 43,
+    "totalPrice": 45.85,
+    "reason": "prezzo 57% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11043959890-xbox-one-dv-spelen?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01d01_Fr6Ua1uU2JkauNiHESSGiVNe/310x430/65d76a1b.webp?s=ccc79deca7af2ec4342307d19ec7d33d56f17ce9",
+    "addedAt": "2026-12-01T11:01:58.261Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~24.15€, sotto soglia"
+  },
+  {
+    "id": "11043980451",
+    "category": "Console",
+    "title": "Sólo caja Nintendo Switch Oled negra",
+    "price": 8,
+    "totalPrice": 9.1,
+    "reason": "prezzo 97% sotto il tipico per Switch OLED (~260€)",
+    "url": "https://www.vinted.it/items/11043980451-solo-caja-nintendo-switch-oled-negra?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01153_LpMToqMm5Rbf7SMqYFWyvoZp/310x430/395c11de.webp?s=97a287f2b0b2b6c32355741ba564d0b2f69746d9",
+    "addedAt": "2026-12-01T11:04:01.213Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~5.9€, sotto soglia"
+  },
+  {
+    "id": "11044036353",
+    "category": "Console",
+    "title": "Xbox one",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 60% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11044036353-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0005a_iWTjyYdFPwraFcTizPQX7WvA/310x430/8061f180.webp?s=3f84fe8874031e633729150aabbc34404020e254",
+    "addedAt": "2026-12-01T11:08:07.832Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~20.3€, sotto soglia"
   }
 ]
