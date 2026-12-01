@@ -1,20 +1,5 @@
 [
   {
-    "id": "10986631472",
-    "category": "Console",
-    "title": "Ps5_Sony",
-    "price": 2,
-    "totalPrice": 2.8,
-    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/10986631472-ps5sony?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01bf8_Ydw1XYZ4yBAoueRZLcx2BMdU/310x430/6f83e800.webp?s=3ac84b126021dc7714a61ae201d64db5804a9e5e",
-    "addedAt": "2026-11-27T09:03:54.201Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-2.8€, sotto soglia"
-  },
-  {
     "id": "10986766390",
     "category": "Console",
     "title": "switch 2",
@@ -19750,5 +19735,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 37.35
+  },
+  {
+    "id": "11042815872",
+    "category": "Console",
+    "title": "PlayStation 1 non testata",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "parola chiave: \"non testata\"",
+    "url": "https://www.vinted.it/items/11042815872-playstation-1-non-testata?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01376_kt7fz1RfbxwMGfxLEcB24LEz/310x430/005c185b.webp?s=c27afa176b80ce475abb89e2052b42ad4c848665",
+    "addedAt": "2026-12-01T09:01:38.249Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~13.55€, sotto soglia"
   }
 ]
