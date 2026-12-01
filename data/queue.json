@@ -1,23 +1,5 @@
 [
   {
-    "id": "10995321709",
-    "category": "Console",
-    "title": "Nintendo switch",
-    "price": 66,
-    "totalPrice": 70,
-    "reason": "prezzo 65% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/10995321709-nintendo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01d9e_DhWyLd4CGJ5HVybve5Zf1nY4/310x430/4cb12d7e.webp?s=cbc88f360457aaca9064f2c4cc4cbe6ea6a6584a",
-    "addedAt": "2026-11-27T22:03:40.482Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n3\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Switch Consoles\nSold\nNintendo switch\nVery good·Nintendo Switch·Uploaded a minute ago\n\n€66.00\n\n€70.00incl. Vinted fee\nBrandNintendo Switch\nPlatform\nNintendo Switch\nCondition\nVery good\nUploaded\na minute ago\nJe vends ma Nintendo Switch V2 (révision 2019)\navec Joy-Con bleu néon et rouge néon, accompagnée du jeu Mario Kart 8 Deluxe, de deux volants et de plusieurs accessoires.\nLa Switch V2 bénéficie d'une autonomie améliorée par rapport à la première génération de Nintendo\nSwitch.\n... more\nShipping\n€9.49\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\njuliaa8430\n0\nLast seen 15 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nAd\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 80
-  },
-  {
     "id": "10995602394",
     "category": "Console",
     "title": "Xbox one S",
@@ -19273,5 +19255,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-11.7€, sotto soglia"
+  },
+  {
+    "id": "11052514275",
+    "category": "Console",
+    "title": "Soporte mandos switch negro",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11052514275-soporte-mandos-switch-negro?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01977_JSDtTBBbavj3tcAT85Y7jZMg/310x430/c8ee4cf5.webp?s=d7886de056fcd8f6a31b96535cadf251b2319442",
+    "addedAt": "2026-12-01T22:09:44.147Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~2.8€, sotto soglia"
+  },
+  {
+    "id": "11052537540",
+    "category": "Console",
+    "title": "Ps4 première génération",
+    "price": 57,
+    "totalPrice": 60.55,
+    "reason": "prezzo 56% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11052537540-ps4-premiere-generation?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_007ea_zpQjYYrZFSJFcpZPEZSk8hUe/310x430/b530ca96.webp?s=3186af78dccb6b03eb64c3c9be5ea03914c1ca61",
+    "addedAt": "2026-12-01T22:11:47.478Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25.45€, sotto soglia"
   }
 ]
