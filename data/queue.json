@@ -1,20 +1,5 @@
 [
   {
-    "id": "10994786702",
-    "category": "Console",
-    "title": "Xbox one",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/10994786702-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_00733_nV5w5AwL4XH6xLFBqeZ25mTM/310x430/f3f418f5.webp?s=dbbc75b6e5bf5c73fbc415f7e609672f798d4ee7",
-    "addedAt": "2026-11-27T21:12:08.806Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~16.8€, sotto soglia"
-  },
-  {
     "id": "10994869897",
     "category": "Console",
     "title": "Attention arnaque ! Vend juste \"la photo\" d'une console Nintendo Switch",
@@ -19183,5 +19168,35 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 334.05
+  },
+  {
+    "id": "11051800889",
+    "category": "Console",
+    "title": "Lettore Dischi Ps5 / PlayStation 5",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 84% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11051800889-lettore-dischi-ps5-playstation-5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01bba_CNaejywZ83XG5dojG9FB3bQm/310x430/b4643065.webp?s=8f41dc9483173792c0d5713642553337086fbd1d",
+    "addedAt": "2026-12-01T21:05:49.518Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~20.3€, sotto soglia"
+  },
+  {
+    "id": "11051839647",
+    "category": "Console",
+    "title": "Lettore Dischi Ps5 / PlayStation 5",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 84% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11051839647-lettore-dischi-ps5-playstation-5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0132a_nvxtKY3cfDTQagmdPFxVEHgF/310x430/af1e0173.webp?s=6326d5a79ad3278e1e23c24f88e509df31cb30de",
+    "addedAt": "2026-12-01T21:09:56.825Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~16.3€, sotto soglia"
   }
 ]
