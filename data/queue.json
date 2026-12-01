@@ -1,21 +1,5 @@
 [
   {
-    "id": "10985830642",
-    "category": "Console",
-    "title": "PS4 SLIM",
-    "price": 40,
-    "totalPrice": 42.7,
-    "reason": "prezzo 69% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/10985830642-ps4-slim?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_012d2_KVECuC6cgv5hW4SSXcrbCwTd/310x430/65a2a910.webp?s=02db5b9626f0f3c0f58728491db78f2854f5e941",
-    "addedAt": "2026-11-27T06:11:07.790Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "10985918167",
     "category": "Console",
     "title": "PS4 normal",
@@ -19742,5 +19726,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11033199737",
+    "category": "Console",
+    "title": "Photo ps5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11033199737-photo-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_011be_ofLhFxLPNWw5QcWTkiCYWeN4/310x430/1e63c88e.webp?s=8541de6bc29be7344a1a9bb748ec724e1eda3950",
+    "addedAt": "2026-12-01T06:17:11.678Z",
+    "processed": false,
+    "triaged": false
   }
 ]
