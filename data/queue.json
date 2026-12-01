@@ -1,21 +1,5 @@
 [
   {
-    "id": "10985482319",
-    "category": "Console",
-    "title": "PS4 SLIM",
-    "price": 65,
-    "totalPrice": 68.95,
-    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/10985482319-ps4-slim?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_00a11_rxi1NPTXHnoqkWmeKxTFUXF5/310x430/de8cb72d.webp?s=7ad49c38724c42d7aab36dfb3e973ac3908aeed1",
-    "addedAt": "2026-11-27T03:35:54.649Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "10985514854",
     "category": "Console",
     "title": "Vendo controller ps4 nacon (Pro 3 ) e 4 giochi ps4",
@@ -19769,8 +19753,11 @@
     "url": "https://www.vinted.it/items/11041349924-playstation-5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_017f5_5fxu78BByCA4hhGjY6oLV3aD/310x430/f180acd8.webp?s=e8a04c3ca86524894760fcf95f9f216e1a2e0504",
     "addedAt": "2026-12-01T02:57:05.492Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11041362614",
@@ -19782,7 +19769,10 @@
     "url": "https://www.vinted.it/items/11041362614-playstation-4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_01a84_7CnW4Wb7EUGFUbdYFdrpUh7s/310x430/30bd2f37.webp?s=29526cf872ad34ad693d6ddde537649c803128a2",
     "addedAt": "2026-12-01T02:59:09.446Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
