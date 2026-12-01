@@ -19739,5 +19739,18 @@
     "addedAt": "2026-12-01T06:17:11.678Z",
     "processed": false,
     "triaged": false
+  },
+  {
+    "id": "11038862053",
+    "category": "Console",
+    "title": "Nintendo Switch HAC-001 schermo rotto + supporto HBS-2804",
+    "price": 51,
+    "totalPrice": 54.25,
+    "reason": "parola chiave: \"rotto\" + prezzo 73% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11038862053-nintendo-switch-hac-001-schermo-rotto-supporto-hbs-2804?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_008c5_pNcF359k82S3bGSCFgX2YfB9/310x430/d48be076.webp?s=e9825c3e5ef060296d208d08415f3ba31a4d3b26",
+    "addedAt": "2026-12-01T06:19:14.862Z",
+    "processed": false,
+    "triaged": false
   }
 ]
