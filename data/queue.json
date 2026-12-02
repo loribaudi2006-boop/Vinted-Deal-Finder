@@ -19128,5 +19128,63 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-7.5€, sotto soglia"
+  },
+  {
+    "id": "11055921128",
+    "category": "Console",
+    "title": "toutes pieces ps4 fat",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 99% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11055921128-toutes-pieces-ps4-fat?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_010ef_DUcnoaoAdENyFCdG7DUuKk2m/310x430/676100dd.webp?s=180f94530d25702683df44e683416bf619c9cfef",
+    "addedAt": "2026-12-02T09:23:00.245Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
+  },
+  {
+    "id": "11055936085",
+    "category": "Console",
+    "title": "Boîte de switch",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11055936085-boite-de-switch-edition-animal-crossing?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_01809_v4D2UEzx86Ks77YaFvX2Tiqb/310x430/32aeadc4.webp?s=f6c422b2afa59cff7d091100d420a38e2d4beea8",
+    "addedAt": "2026-12-02T09:25:04.097Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-8.7€, sotto soglia"
+  },
+  {
+    "id": "11055980451",
+    "category": "Console",
+    "title": "Vendo ps4",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11055980451-vendo-ps4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_014c3_hXXaF277cbNqXDQA74bfgGDM/310x430/26ece34c.webp?s=b7923d10a8af9a7639c50ae89dd05ec8580e29d1",
+    "addedAt": "2026-12-02T09:29:12.678Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~30.05€, sotto soglia"
+  },
+  {
+    "id": "11055974489",
+    "category": "Console",
+    "title": "Ps4 Spielkonsole",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11055974489-ps4-spielkonsole?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01931_j7k9NcrqHASnfGmdoDEjFrp7/310x430/e5309035.webp?s=9315b2dd4f91acf45876529e0525b0b38b686791",
+    "addedAt": "2026-12-02T09:29:12.679Z",
+    "processed": false,
+    "triaged": false
   }
 ]
