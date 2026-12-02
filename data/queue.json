@@ -1,20 +1,5 @@
 [
   {
-    "id": "11008740937",
-    "category": "Console",
-    "title": "Support Switch",
-    "price": 25,
-    "totalPrice": 26.95,
-    "reason": "prezzo 87% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11008740937-support-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_0027e_835PbcfHLShSedDHRYjy2J3i/310x430/d6db897e.webp?s=cfd784f624852a8355774b80888e5e29b0e3f1bc",
-    "addedAt": "2026-11-28T21:33:03.983Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-5.95€, sotto soglia"
-  },
-  {
     "id": "11009060817",
     "category": "Console",
     "title": "Ps4 très bon état",
@@ -18849,5 +18834,38 @@
     "geminiFault": "Joycons defective (L3/R buttons broken, blue analog drift), Wi-Fi not working, cosmetic bumps and scratches",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 41.55
+  },
+  {
+    "id": "11064869600",
+    "category": "Console",
+    "title": "Ps5 pro+2 controller",
+    "price": 27,
+    "totalPrice": 29.05,
+    "reason": "prezzo 93% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11064869600-ps5-pro2-controller?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01adc_3mmf56okC7fAKyfGr18XraZU/310x430/d658b81e.webp?s=edb9bb8f5f6e617ac70bd7d19bbd149999741484",
+    "addedAt": "2026-12-02T21:33:02.709Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-29.05€, sotto soglia"
+  },
+  {
+    "id": "11065140845",
+    "category": "Console",
+    "title": "Nintendo o Switch normale + Dock Joy-Con da riparare",
+    "price": 54,
+    "totalPrice": 57.4,
+    "reason": "prezzo 72% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11065140845-nintendo-o-switch-normale-dock-joy-con-da-riparare?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_02410_pA8mxi1rJ1NvHFFpgTFqdJwn/310x430/197f11e3.webp?s=fe9c9cad52f646a12e191dc27ac00290c8d16767",
+    "addedAt": "2026-12-02T21:37:11.179Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Catalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n1\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nNintendo o Switch normale + Dock Joy-Con da riparare\nSatisfactory·Nintendo·Uploaded a minute ago\n\n€54.00\n\n€57.40incl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nSatisfactory\nUploaded\na minute ago\nVendo Nintendo Switch modello normale con Joy-Con rosso e blu + Dock originale per collegarla alla TV.CONDIZIONI\nLEGGERE BENE:\nConsole accesa e funzionante, schermo con qualche graffio leggero da uso\nTutti e due gli stick dei Joy-Con NON funzionano, da riparare / sostituire\nManca lo sportellino della microSD sul retro, come da foto\nVendo così com'è, no reso\nCOSA INCLUDE:\nConsole Nintendo Switch\nJoy-Con rosso + Joy-Con blu\nDock originale Nintendo\nCavo di alimentazione\n... more\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nnicholasv68\n0\nLast seen 18 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Joy-Con con stick non funzionanti, schermo con graffi leggeri, manca sportellino microSD",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 52.6
   }
 ]
