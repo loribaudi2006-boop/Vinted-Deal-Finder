@@ -1,35 +1,5 @@
 [
   {
-    "id": "11009922652",
-    "category": "Console",
-    "title": "Mando para la Nintendo switch",
-    "price": 45,
-    "totalPrice": 47.95,
-    "reason": "prezzo 76% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11009922652-mando-para-la-nintendo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_01a08_V8Jjog7ekVfPKBu4ZdyL5EHG/310x430/db7c2351.webp?s=eb5bd5403b7a6843a3bbbcb735510123518ca0a5",
-    "addedAt": "2026-11-28T23:44:01.037Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-17.95€, sotto soglia"
-  },
-  {
-    "id": "11009923174",
-    "category": "Console",
-    "title": "Boite de ps5",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 87% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11009923174-boite-de-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_015f2_J4PSdpuJH2c1U3yWkZA3XrT7/310x430/77c9663a.webp?s=b7060b2b4f89e20e455977a86a75748c121aa8e8",
-    "addedAt": "2026-11-28T23:46:08.767Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-33.2€, sotto soglia"
-  },
-  {
     "id": "11009985611",
     "category": "Console",
     "title": "Play 4 non fon funzionante ma con altri pezzi funzionanti e controller non funzionante",
@@ -18750,5 +18720,20 @@
     "geminiFault": "Untested, no cables or controllers, condition satisfactory",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 67.3
+  },
+  {
+    "id": "11066169422",
+    "category": "Console",
+    "title": "Ps5 SLIM 1TB",
+    "price": 49.99,
+    "totalPrice": 53.19,
+    "reason": "prezzo 87% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11066169422-ps5-slim-1tb?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_008bc_5oG54KiLUYAqr8qwBFE2Hf1B/310x430/a9629a08.webp?s=eadd2b14dc8320691b35ddf476bde269773f313a",
+    "addedAt": "2026-12-02T23:45:34.468Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
