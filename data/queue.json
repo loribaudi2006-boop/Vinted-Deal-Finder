@@ -19218,7 +19218,10 @@
     "url": "https://www.vinted.it/items/11054083774-sony-playstation-4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00962_HLuMtHLoNaX1Sc5Gg8m2ZNQv/310x430/9d743eae.webp?s=301b98d70e84ab958be77196b3f0a581d2af77d7",
     "addedAt": "2026-12-02T02:21:37.264Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
