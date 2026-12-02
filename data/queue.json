@@ -1,65 +1,5 @@
 [
   {
-    "id": "11006916286",
-    "category": "Console",
-    "title": "XBOX One",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11006916286-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_00613_godG5fF7UkPEHwrsZgi9EfJ7/310x430/9aeff3a5.webp?s=330d42dcbd9b3ee27e16b7ff6c24031ade11be27",
-    "addedAt": "2026-11-28T19:12:00.239Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~16.8€, sotto soglia"
-  },
-  {
-    "id": "11006949527",
-    "category": "Console",
-    "title": "Nintendo switch scatola vuota",
-    "price": 12,
-    "totalPrice": 13.3,
-    "reason": "prezzo 94% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11006949527-nintendo-switch-scatola-vuota?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_00cdf_tR2MdTsJpMLor7XvQAJS2yMK/310x430/9e9b036c.webp?s=b91f827b4419839b0e01b7fb6cc185ff157bddf6",
-    "addedAt": "2026-11-28T19:14:04.451Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-0.3€, sotto soglia"
-  },
-  {
-    "id": "11006940191",
-    "category": "Console",
-    "title": "Sticker Fibra de Carbono para PS5",
-    "price": 10,
-    "totalPrice": 11.2,
-    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11006940191-sticker-fibra-de-carbono-para-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_00e57_uU9K2KMDXMi14C5HJUNJDg5y/310x430/941968ad.webp?s=c9b1e08d4a7c3f61bebcf44104fdb4008bd7e492",
-    "addedAt": "2026-11-28T19:14:04.451Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-6.2€, sotto soglia"
-  },
-  {
-    "id": "11005870986",
-    "category": "Console",
-    "title": "Caja Vacía Nintendo Switch",
-    "price": 14,
-    "totalPrice": 15.4,
-    "reason": "prezzo 93% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11005870986-caja-vacia-nintendo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_021b5_4ib9UxJQw6HGTCdVMrkpqX3q/310x430/087917d4.webp?s=0f3529a0bd435434b17814b88bd8bd32aef487fc",
-    "addedAt": "2026-11-28T19:16:08.901Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-0.4€, sotto soglia"
-  },
-  {
     "id": "11007036011",
     "category": "Console",
     "title": "Jeu PS5 Spider-Man Miles Morales",
@@ -18446,7 +18386,24 @@
     "url": "https://www.vinted.it/items/11063194420-support-camera-kinect-xbox-one-bigben-neuf?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_00aad_2ncwXJFwszkbNXq6nba9NHaH/310x430/780e66b5.webp?s=29a87dd13353f36ee4312be0edaaa07f2349d3c1",
     "addedAt": "2026-12-02T19:09:54.680Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~6.95€, sotto soglia"
+  },
+  {
+    "id": "11063312391",
+    "category": "Console",
+    "title": "Cerco PlayStation 5 (non comprate)",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11063312391-cerco-playstation-5-non-comprate?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_0080f_CgtaeqbDHCFJVokSEDVWAqq1/310x430/1fcd9b85.webp?s=6e73343db596fd9fbabeb948beceafb2d6c6955f",
+    "addedAt": "2026-12-02T19:18:14.432Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
   }
 ]
