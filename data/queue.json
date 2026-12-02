@@ -19175,5 +19175,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11054560733",
+    "category": "Console",
+    "title": "Xbox one",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "prezzo 55% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11054560733-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_017ee_avcdL9YePewts5rYamYjCkQb/310x430/ad6e25e6.webp?s=cb5eb0e60cc3a68a73a6c5d9474feafe505ce69f",
+    "addedAt": "2026-12-02T04:09:31.202Z",
+    "processed": false,
+    "triaged": false
   }
 ]
