@@ -19202,8 +19202,11 @@
     "url": "https://www.vinted.it/items/11054743663-frontal-ps5-avengers?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_019d9_gf8V7Jn5KkJE2JgMgvWfsUbo/310x430/fc684e27.webp?s=0b17260c19b3fd26611886fd81076632395d0cc5",
     "addedAt": "2026-12-02T05:09:26.771Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11054748094",
@@ -19215,8 +19218,11 @@
     "url": "https://www.vinted.it/items/11054748094-playstation-4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_001b7_Jyau8M6SfZLkcANmbqGccYJw/310x430/4c5ff507.webp?s=450f70b98bbe5273335b7427927854a888601849",
     "addedAt": "2026-12-02T05:11:30.768Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11054782793",
