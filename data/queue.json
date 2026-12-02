@@ -1,38 +1,5 @@
 [
   {
-    "id": "11000402164",
-    "category": "Console",
-    "title": "Arnaque PS5",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11000402164-arnaque-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_008ed_vyDzoJyTD572uJZiydPUy1gL/310x430/a46c3492.webp?s=9c60e935f6fcd9c787bad7994b2ef217d43d6f3f",
-    "addedAt": "2026-11-28T11:50:58.590Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-2€, sotto soglia"
-  },
-  {
-    "id": "11000436322",
-    "category": "Console",
-    "title": "PS5  neuf",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 84% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11000436322-ps5-neuf?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_00a89_P5XZdFPfjyEDkzN13XHTHfG7/310x430/c1e4cda5.webp?s=0d882a2a8dcb50d02ce1ddbfd85c01f23f6cf4dc",
-    "addedAt": "2026-11-28T11:53:02.502Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesPlay Consoles\nPS5 neuf\nVery good·Play·Uploaded just now\n\n€60.00\n\n€63.70incl. Vinted fee\nBrandPlay\nPlatform\nPlayStation 5\nCondition\nVery good\nUploaded\nJust now\nTout propr c’est une photo plusieurs photos du coup\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\newend22\n0\nLast seen 3 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "",
-    "geminiBaitPriceSuspected": true,
-    "geminiRoughMargin": 276.3
-  },
-  {
     "id": "11000577146",
     "category": "Console",
     "title": "Ps4pro",
@@ -19017,5 +18984,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 332.05
+  },
+  {
+    "id": "11057511929",
+    "category": "Console",
+    "title": "Psp street e1004 non testata/non funzionante",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "parola chiave: \"non funzionante\"",
+    "url": "https://www.vinted.it/items/11057511929-psp-street-e1004-non-testatanon-funzionante?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_023d5_mxZ7SbT78VgS1vW2DKbAFLpG/310x430/e83f8b8c.webp?s=c80d1698bd412581b39c8a5712ff36628dde76d6",
+    "addedAt": "2026-12-02T11:56:52.526Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~27.8€, sotto soglia"
   }
 ]
