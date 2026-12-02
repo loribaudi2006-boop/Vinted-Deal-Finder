@@ -1,35 +1,5 @@
 [
   {
-    "id": "11005163327",
-    "category": "Console",
-    "title": "Vendo PS4",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11005163327-vendo-ps4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00886_tRjYmcDiCLvVBrx28GjZF5N5/310x430/7822b951.webp?s=4688f02eb81d00d655eca2f092c0147dac072ae3",
-    "addedAt": "2026-11-28T17:11:33.013Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~21.55€, sotto soglia"
-  },
-  {
-    "id": "11005190763",
-    "category": "Console",
-    "title": "Je vends ma Ps5",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11005190763-je-vends-ma-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_01a75_uDXBnpB56Jx8mQkP7GM7bU5k/310x430/4a3e8b42.webp?s=fddd89a0a515b987a9e1677762d9427fb5559826",
-    "addedAt": "2026-11-28T17:13:37.188Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
     "id": "11005328849",
     "category": "Console",
     "title": "Ps4 tres bon etat nettoyer",
@@ -18456,5 +18426,35 @@
     "geminiFault": "joystick droit ne fonctionne pas",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 57.3
+  },
+  {
+    "id": "11061471990",
+    "category": "Console",
+    "title": "Câble HDMI officiel Nintendo (Switch / Wii U)",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11061471990-cable-hdmi-officiel-nintendo-switch-wii-u?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_023ce_TvEX86HfdeLKQ6A2oqUjMTpP/310x430/b0fdddf8.webp?s=f6bf0e9b3882034c40490b659f86387473eee793",
+    "addedAt": "2026-12-02T17:08:13.494Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3€, sotto soglia"
+  },
+  {
+    "id": "11061595398",
+    "category": "Console",
+    "title": "Dragon switch",
+    "price": 4,
+    "totalPrice": 4.9,
+    "reason": "prezzo 98% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11061595398-dragon-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01b49_7rZgbxzTxnASsHa1z1SiTaTT/310x430/6f962bda.webp?s=7e1f609c3ccfe3f30bf7e737a110895e7a9acaa2",
+    "addedAt": "2026-12-02T17:16:27.477Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
