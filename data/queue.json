@@ -1,50 +1,5 @@
 [
   {
-    "id": "11009457388",
-    "category": "Console",
-    "title": "PS4 fat",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11009457388-ps4-fat?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_01e7c_6Fp274qrTMmjgHj4TD2okhMR/310x430/1b4c0084.webp?s=c57aee870b7bca1e9a1f02e90362a0b5229e6202",
-    "addedAt": "2026-11-28T22:44:02.668Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~21.8€, sotto soglia"
-  },
-  {
-    "id": "11009456367",
-    "category": "Console",
-    "title": "Kit accessori originali Nintendo Switch: Joy-Con Grip + 2 Laccetti (Straps)",
-    "price": 30,
-    "totalPrice": 32.2,
-    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11009456367-kit-accessori-originali-nintendo-switch-joy-con-grip-2-laccetti-straps?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_002f7_pQ71vF2RhkvZyRKc9GeM4Wcb/310x430/3f1a6991.webp?s=9b68788dc090371de2d83ba8838944e85a0a0161",
-    "addedAt": "2026-11-28T22:44:02.668Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-12.2€, sotto soglia"
-  },
-  {
-    "id": "11009473442",
-    "category": "Console",
-    "title": "Arnaque ps5",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11009473442-arnaque-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_0254c_XEjzEx1peusAe1yyzoj9niiU/310x430/f9f6d215.webp?s=e9d60775b84aeeebc235f0b06995c8638ca030e3",
-    "addedAt": "2026-11-28T22:46:06.632Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-2€, sotto soglia"
-  },
-  {
     "id": "11009563763",
     "category": "Console",
     "title": "PS4 com um comando e gta5",
@@ -18762,5 +18717,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~17.85€, sotto soglia"
+  },
+  {
+    "id": "11065776525",
+    "category": "Console",
+    "title": "Switch 2 dock",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11065776525-switch-2-dock?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_006c0_eF8Y1twcfbNxxwhii3sq8KXb/310x430/9a99d871.webp?s=90c0fda45331cfd1a0b730d7c87ed16b1535bb9f",
+    "addedAt": "2026-12-02T22:45:33.748Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-32.2€, sotto soglia"
   }
 ]
