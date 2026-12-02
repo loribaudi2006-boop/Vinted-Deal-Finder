@@ -19217,5 +19217,18 @@
     "addedAt": "2026-12-02T05:11:30.768Z",
     "processed": false,
     "triaged": false
+  },
+  {
+    "id": "11054782793",
+    "category": "Console",
+    "title": "Lecteur de CD PS5",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 89% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11054782793-lecteur-de-cd-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00bad_w5Gcu2Hx4S9VKPmRMpEURamH/310x430/3b87e9f3.webp?s=c79f20a9cc868dc9be0ecdbd2c34350a50943b34",
+    "addedAt": "2026-12-02T05:23:53.829Z",
+    "processed": false,
+    "triaged": false
   }
 ]
