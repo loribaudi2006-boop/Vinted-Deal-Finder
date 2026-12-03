@@ -1,37 +1,5 @@
 [
   {
-    "id": "11011061196",
-    "category": "Console",
-    "title": "Xbox One",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11011061196-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_02176_zRQBijKbZrMnNpDpPoUAB7fJ/310x430/f035e467.webp?s=aa1702ec6ac38a65be88302fe7727f07eafbe2f0",
-    "addedAt": "2026-11-29T03:23:25.811Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
-    "id": "11011056345",
-    "category": "Console",
-    "title": "PlayStation 4",
-    "price": 45,
-    "totalPrice": 47.95,
-    "reason": "prezzo 65% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11011056345-playstation-4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00667_yCALteefhxv8T7UeVrkutobU/310x430/47618a8c.webp?s=4c84b0501dd408dceda48560903a82b04c07ad3d",
-    "addedAt": "2026-11-29T03:23:25.811Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11011275236",
     "category": "Console",
     "title": "PlayStation 4",
