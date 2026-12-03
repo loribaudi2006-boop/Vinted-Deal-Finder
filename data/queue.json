@@ -1,50 +1,5 @@
 [
   {
-    "id": "11020984985",
-    "category": "Console",
-    "title": "Rangements pour switch",
-    "price": 10,
-    "totalPrice": 11.2,
-    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11020984985-rangements-pour-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_0022b_DQScd6cumbjRSqAD1a1LPw4Q/310x430/e91938a5.webp?s=2f59c1cac478677618ae179c943963dca33d2511",
-    "addedAt": "2026-11-29T17:15:02.100Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~2.8€, sotto soglia"
-  },
-  {
-    "id": "11021008743",
-    "category": "Console",
-    "title": "Verticale stand ps5 slim",
-    "price": 8,
-    "totalPrice": 9.1,
-    "reason": "prezzo 98% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11021008743-verticale-stand-ps5-slim?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_0057a_sBz2vW2a3x3Uk4qnq9BSUfMh/310x430/7d0d1ede.webp?s=a04da1949a877b822a9cbb284be445c88391f5ae",
-    "addedAt": "2026-11-29T17:17:05.478Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~5.9€, sotto soglia"
-  },
-  {
-    "id": "11021099399",
-    "category": "Console",
-    "title": "PlayStation 4",
-    "price": 45,
-    "totalPrice": 47.95,
-    "reason": "prezzo 65% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11021099399-playstation-4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_018df_32WEiLqbssC1ujV6wFTBEBmd/310x430/9fc2e688.webp?s=1bc9821c2df18247f9acb6abb740bab6858801e8",
-    "addedAt": "2026-11-29T17:23:15.879Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-47.95€, sotto soglia"
-  },
-  {
     "id": "11021265313",
     "category": "Console",
     "title": "Boite switch",
@@ -16948,5 +16903,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~15€, sotto soglia"
+  },
+  {
+    "id": "11074060838",
+    "category": "Console",
+    "title": "Base mando ps5 GTA VI",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 92% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11074060838-base-mando-ps5-gta-vi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_006c7_eMvfaXUePcXWAkixr5QP6iCm/310x430/ea9b7594.webp?s=2ccaa34e6392fd49ac95425be0848cad49d160d5",
+    "addedAt": "2026-12-03T17:16:02.843Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-20€, sotto soglia"
   }
 ]
