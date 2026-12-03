@@ -1,20 +1,5 @@
 [
   {
-    "id": "11019013771",
-    "category": "Console",
-    "title": "Vend boîte Nintendo switch 1 vide",
-    "price": 6,
-    "totalPrice": 7,
-    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11019013771-vend-boite-nintendo-switch-1-vide?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_01f3a_zrnxfgviJxJuDHQn9yTQZFAz/310x430/883e3573.webp?s=7572b4d5ade4a653369f541d70f352af74eebe5d",
-    "addedAt": "2026-11-29T15:35:02.668Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~0€, sotto soglia"
-  },
-  {
     "id": "11019220077",
     "category": "Console",
     "title": "Cagnotte PS5",
@@ -17242,5 +17227,23 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 35
+  },
+  {
+    "id": "11072868191",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11072868191-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_022ef_BtWiWKZ3Cd7yBe1RgiY6gFUt/310x430/84fbdbfb.webp?s=f0784cea020c58535b91f6f022e9027fba1f3156",
+    "addedAt": "2026-12-03T15:41:14.657Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlayStation 4\nVery good·PlayStation·Uploaded just now\n\n€65.00\n\n€68.95incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nVery good\nUploaded\nJust now\nVerkaufe meine alte PlayStation 4 + Controller und zwei Spiele.\n- funktioniert einwandfrei\n- ein Controller ist leicht beschädigt aber voll funktionsfähig\n- alle Kabel sind mit dabei\n... more\nShipping\nfrom €7.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\ntoni1953\n10\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 10 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Un controller è leicht beschädigt (leggermente danneggiato) ma perfettamente funzionante",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 45.05
   }
 ]
