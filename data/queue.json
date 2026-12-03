@@ -1,20 +1,5 @@
 [
   {
-    "id": "11013031032",
-    "category": "Console",
-    "title": "PlayStation 4+ 2 controller (leggere la descrizione)",
-    "price": 20,
-    "totalPrice": 21.7,
-    "reason": "prezzo 85% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11013031032-playstation-4-2-controller-leggere-la-descrizione?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_02553_wt3ofHHKGMrjjhZqVgkoCs8w/310x430/cc29acf3.webp?s=8de1fbcb8aad853ff5ee7e384666d9ab14512255",
-    "addedAt": "2026-11-29T09:51:24.883Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-21.7€, sotto soglia"
-  },
-  {
     "id": "11013111134",
     "category": "Console",
     "title": "Ventole raffreddamento ps5 slim",
@@ -18322,5 +18307,50 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~2.55€, sotto soglia"
+  },
+  {
+    "id": "11068218829",
+    "category": "Console",
+    "title": "Boite switch 2",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11068218829-boite-switch-2?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_015d0_zcZ6AbeAmeNb81fo6sgHvM1o/310x430/57035a68.webp?s=c200aa8ee8df5e25a916be5edaed993af67481d4",
+    "addedAt": "2026-12-03T09:51:01.727Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-16.45€, sotto soglia"
+  },
+  {
+    "id": "11069014303",
+    "category": "Console",
+    "title": "Nintendo Switch Lite Rose",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 66% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11069014303-nintendo-switch-lite-rose?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01d5b_WJR3PhZxiq27hn8WuJj4EwYm/310x430/0071d67e.webp?s=5378633a69ccb02afce816c79e473e2e417f8c8c",
+    "addedAt": "2026-12-03T09:53:05.723Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11068996514",
+    "category": "Console",
+    "title": "Nintendo DS “non si accende/pezzi di ricambio”",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "parola chiave: \"non si accende\"",
+    "url": "https://www.vinted.it/items/11068996514-nintendo-ds-non-si-accendepezzi-di-ricambio?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0041f_PToaB39vhkouDEefFGLLkRsk/310x430/4fb8fa1c.webp?s=d8a49e6196b74e1d217d4368defb34b3878bc6a2",
+    "addedAt": "2026-12-03T09:53:05.724Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~2.8€, sotto soglia"
   }
 ]
