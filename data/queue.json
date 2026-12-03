@@ -18512,7 +18512,10 @@
     "url": "https://www.vinted.it/items/11067403662-playstation-4-slim-com-comando?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_00a61_kthTUdG5VkHE1gCCMvAU3WgQ/310x430/738b0d67.webp?s=d41745021e9fcbfb54dc241e5e3895eafdf8af24",
     "addedAt": "2026-12-03T04:03:33.276Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
