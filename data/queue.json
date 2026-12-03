@@ -18453,5 +18453,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11067718746",
+    "category": "Console",
+    "title": "CERCO Playstation 5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11067718746-cerco-playstation-5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01151_2g8eBR1QyHg3dgN4MqsQENFw/310x430/10f7b307.webp?s=8b839f7bdd7f72a5a76ce3afcc17dd1cf160b30b",
+    "addedAt": "2026-12-03T05:55:21.160Z",
+    "processed": false,
+    "triaged": false
   }
 ]
