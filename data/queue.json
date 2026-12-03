@@ -18560,8 +18560,11 @@
     "url": "https://www.vinted.it/items/11066882972-scatola-ps5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_01539_z7dsrAvvG3nS1Efn9gGcswpp/310x430/2c8e4f51.webp?s=166fb2ff01a51069921fda85bbcf98f733844fc6",
     "addedAt": "2026-12-03T02:01:30.575Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11066953185",
@@ -18573,6 +18576,19 @@
     "url": "https://www.vinted.it/items/11066953185-xbox-one?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_01ab1_HzWkHh2XwhmX38HBmusYjJTC/310x430/777fb865.webp?s=cf5909dae720a23474d2ab65c9bb7548fe22b223",
     "addedAt": "2026-12-03T02:15:59.112Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11066996959",
+    "category": "Console",
+    "title": "Xbox One",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11066996959-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01d8c_XqCggwrs6g9HU9ALmHoi4t4o/310x430/5d34b262.webp?s=67103ba97e233d7178f391f9308365f6a4f2e8b5",
+    "addedAt": "2026-12-03T02:24:15.443Z",
     "processed": false,
     "triaged": false
   }
