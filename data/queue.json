@@ -1,50 +1,5 @@
 [
   {
-    "id": "11026066765",
-    "category": "Console",
-    "title": "PS5 : Attention Aux Arnaques !",
-    "price": 5,
-    "totalPrice": 5.95,
-    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11026066765-ps5-attention-aux-arnaques?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_01b7f_FHqCY9U2ErofSNoP5xZboCna/310x430/4332af1b.webp?s=aefac03844d95a68b01ea7bd988ebb4ce95f29da",
-    "addedAt": "2026-11-29T22:07:39.091Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-5.95€, sotto soglia"
-  },
-  {
-    "id": "11026079347",
-    "category": "Console",
-    "title": "Câble RF switch Nintendo",
-    "price": 25,
-    "totalPrice": 26.95,
-    "reason": "prezzo 87% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11026079347-cable-rf-switch-nintendo?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_0054f_WhGx2B4RS8XDdzh6oxoz8wmF/310x430/1a033e72.webp?s=fddd8c02c6ad833a356eaf1386d6061fc6687c67",
-    "addedAt": "2026-11-29T22:09:42.315Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-18.95€, sotto soglia"
-  },
-  {
-    "id": "11026153420",
-    "category": "Console",
-    "title": "Cover ps5 slim",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 87% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11026153420-cover-ps5-slim?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_0095e_ybJNXrfwoBiMG7uGgGnVFcxq/310x430/0688346d.webp?s=c1661cfb40b10f5d218e40a17b08f9ba9f248963",
-    "addedAt": "2026-11-29T22:15:52.546Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-23.2€, sotto soglia"
-  },
-  {
     "id": "11026286587",
     "category": "Console",
     "title": "Ps4 wow",
@@ -16363,5 +16318,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~27.05€, sotto soglia"
+  },
+  {
+    "id": "11077751475",
+    "category": "Console",
+    "title": "Console Xbox One Loose",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11077751475-console-xbox-one-loose?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_01004_RFx9ZzqXZFMVeT66D33CURb8/310x430/73d40769.webp?s=f2289c0d66223281e8c0b1154584761b4d47557f",
+    "addedAt": "2026-12-03T22:10:33.034Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15€, sotto soglia"
   }
 ]
