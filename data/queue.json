@@ -1,20 +1,5 @@
 [
   {
-    "id": "11015531205",
-    "category": "Console",
-    "title": "Caja vacía Nintendo Switch lite",
-    "price": 7,
-    "totalPrice": 8.05,
-    "reason": "prezzo 96% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11015531205-caja-vacia-nintendo-switch-lite?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01228_wjiXrgGANpxk4ZANwmKSwgwN/310x430/81e97c44.webp?s=83d1ed2e4af4a820352d20046195b466421a010e",
-    "addedAt": "2026-11-29T12:27:32.825Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-8.05€, sotto soglia"
-  },
-  {
     "id": "11015889767",
     "category": "Console",
     "title": "Xbox one",
@@ -17989,5 +17974,23 @@
     "geminiFault": "sans manette sans boîtier sans chargeur (solo console/schermo)",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.3
+  },
+  {
+    "id": "11070661831",
+    "category": "Console",
+    "title": "Nintendo Switch",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 71% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11070661831-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01e81_vqv9XaSspKkGFfZwBt48rCei/310x430/ac0fb0a6.webp?s=f749dbd4483b704a3d613eea8e3fc8178feed04e",
+    "addedAt": "2026-12-03T12:35:02.394Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n2\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nNintendo Switch\nSatisfactory·Nintendo·Uploaded a minute ago\n\n€55.00\n\n€58.45incl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nSatisfactory\nUploaded\na minute ago\nJe mets en vente cette Nintendo Switch avec les Joy-Con. Elle est fissurée sur l'écran mais la tactile marche sans problème. Je n'ai ni boîte ni chargeur et support. Vendue à l'état.\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nsami_sda\n1\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 7 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Schermo fissurato ma touch funzionante, senza scatola, caricatore e dock",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 31.55
   }
 ]
