@@ -18517,5 +18517,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 51.05
+  },
+  {
+    "id": "11068434422",
+    "category": "Console",
+    "title": "Nintendo switch doos",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11068434422-nintendo-switch-doos?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00e07_dLdhQxPhEvZcLqtLknK5qBEf/310x430/a65ab739.webp?s=b265a4c3f70c96260a02041a2afca9718f45d32e",
+    "addedAt": "2026-12-03T08:42:40.339Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-10€, sotto soglia"
   }
 ]
