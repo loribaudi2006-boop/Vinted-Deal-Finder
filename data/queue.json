@@ -1,21 +1,5 @@
 [
   {
-    "id": "11010734197",
-    "category": "Console",
-    "title": "PlayStation 5 mit fortnite acc",
-    "price": 20,
-    "totalPrice": 21.7,
-    "reason": "prezzo 95% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11010734197-playstation-5-mit-fortnite-acc?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_00b1a_8TVnEggy3bWUYfydp2cSD5RU/310x430/b0947bd1.webp?s=ec720771c9ccb9238d6a828b202c5cfa4907ef9f",
-    "addedAt": "2026-11-29T02:13:05.243Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11010969778",
     "category": "Console",
     "title": "Sony PlayStation 4 (Original / \"Fat\")",
@@ -18576,6 +18560,19 @@
     "url": "https://www.vinted.it/items/11066882972-scatola-ps5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_01539_z7dsrAvvG3nS1Efn9gGcswpp/310x430/2c8e4f51.webp?s=166fb2ff01a51069921fda85bbcf98f733844fc6",
     "addedAt": "2026-12-03T02:01:30.575Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11066953185",
+    "category": "Console",
+    "title": "Xbox One",
+    "price": 48,
+    "totalPrice": 51.1,
+    "reason": "prezzo 52% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11066953185-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01ab1_HzWkHh2XwhmX38HBmusYjJTC/310x430/777fb865.webp?s=cf5909dae720a23474d2ab65c9bb7548fe22b223",
+    "addedAt": "2026-12-03T02:15:59.112Z",
     "processed": false,
     "triaged": false
   }
