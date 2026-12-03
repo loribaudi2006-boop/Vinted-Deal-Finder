@@ -1,20 +1,5 @@
 [
   {
-    "id": "11009308671",
-    "category": "Console",
-    "title": "PS5 avec photo",
-    "price": 10,
-    "totalPrice": 11.2,
-    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11009308671-ps5-avec-photo?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_0001b_car86R9mtXsz2znCBdx1W25K/310x430/54bc883e.webp?s=25d6c8c105ac063e99014ac4f54bd07e6cfeff94",
-    "addedAt": "2026-11-29T07:43:03.376Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-11.2€, sotto soglia"
-  },
-  {
     "id": "11011977788",
     "category": "Console",
     "title": "SWITCH cable + Genki",
@@ -18550,5 +18535,38 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 41.55
+  },
+  {
+    "id": "11068081581",
+    "category": "Console",
+    "title": "Recherche ps5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11068081581-recherche-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_017e8_gJCdem2M3ubApto7dhCPfu1r/310x430/4fbf5fa6.webp?s=89e8f98e124b4ee4c57f8cb1909720cb5eb1d8d7",
+    "addedAt": "2026-12-03T07:38:18.256Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesSony Consoles\nRecherche ps5\nVery good·Sony·Uploaded a minute ago\n\n€1.00\n\n€1.75incl. Vinted fee\nBrandSony\nPlatform\nPlayStation 5\nCondition\nVery good\nUploaded\na minute ago\nRecherche ps5 dans le département 66\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nludo-celine\n44\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 2 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": true,
+    "geminiRoughMargin": 340
+  },
+  {
+    "id": "11068100866",
+    "category": "Console",
+    "title": "Playstation 4",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11068100866-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00373_y1krJt1CJQT7XRzPrJc2nxAW/310x430/055c3524.webp?s=6894591dd27a2c90cf5782da71265bcdce33fd50",
+    "addedAt": "2026-12-03T07:42:26.609Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~26.3€, sotto soglia"
   }
 ]
