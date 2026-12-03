@@ -18480,8 +18480,11 @@
     "url": "https://www.vinted.it/items/11067758777-vend-ps4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_0096f_E5hKQERPawbT2STqG2DF7rsL/310x430/92946f51.webp?s=475cbf8f039446b3de9c2d9a94252aa9de48497c",
     "addedAt": "2026-12-03T06:07:46.559Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11067804890",
@@ -18506,6 +18509,19 @@
     "url": "https://www.vinted.it/items/11067814270-switch-nouvelle-jamais-utilise?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_01362_EPUYwbwphyVGJWX6qC32Mcg1/310x430/9265a702.webp?s=4579fa9a385efd6fa3bd3dcc9fe7ff3963bdaa4b",
     "addedAt": "2026-12-03T06:26:54.101Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11067836635",
+    "category": "Console",
+    "title": "Switch nouvelle jamais utilisé",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11067836635-switch-nouvelle-jamais-utilise?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01d11_Ue5JxmUBQ8G6UD7Kp7NXSjyD/310x430/ba208a95.webp?s=94d0afd6ca815fb2b5c7bac6d9fab1c5bf91f7ae",
+    "addedAt": "2026-12-03T06:35:11.040Z",
     "processed": false,
     "triaged": false
   }
