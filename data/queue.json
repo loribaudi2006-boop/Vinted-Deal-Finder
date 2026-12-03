@@ -18576,8 +18576,11 @@
     "url": "https://www.vinted.it/items/11066953185-xbox-one?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_01ab1_HzWkHh2XwhmX38HBmusYjJTC/310x430/777fb865.webp?s=cf5909dae720a23474d2ab65c9bb7548fe22b223",
     "addedAt": "2026-12-03T02:15:59.112Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11066996959",
