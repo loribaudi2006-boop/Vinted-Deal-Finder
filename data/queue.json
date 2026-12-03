@@ -18464,8 +18464,11 @@
     "url": "https://www.vinted.it/items/11067718746-cerco-playstation-5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_01151_2g8eBR1QyHg3dgN4MqsQENFw/310x430/10f7b307.webp?s=8b839f7bdd7f72a5a76ce3afcc17dd1cf160b30b",
     "addedAt": "2026-12-03T05:55:21.160Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11067758777",
@@ -18490,6 +18493,19 @@
     "url": "https://www.vinted.it/items/11067804890-xbox-one-avec-manette-et-cable?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_026bf_sstJ1VTG98ev5mDaYAXCbFNx/310x430/c6d9a7eb.webp?s=4b41d69b96a3ea03369a95e41c1509d3dc841a2a",
     "addedAt": "2026-12-03T06:22:44.968Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11067814270",
+    "category": "Console",
+    "title": "Switch nouvelle jamais utilisé",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11067814270-switch-nouvelle-jamais-utilise?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01362_EPUYwbwphyVGJWX6qC32Mcg1/310x430/9265a702.webp?s=4579fa9a385efd6fa3bd3dcc9fe7ff3963bdaa4b",
+    "addedAt": "2026-12-03T06:26:54.101Z",
     "processed": false,
     "triaged": false
   }
