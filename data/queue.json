@@ -1,21 +1,5 @@
 [
   {
-    "id": "11028028778",
-    "category": "Console",
-    "title": "ps4 ps4",
-    "price": 40,
-    "totalPrice": 42.7,
-    "reason": "prezzo 69% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11028028778-ps4-ps4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_002e7_Kb4YsQZ4btaani7uCHeYvGEz/310x430/26cc7c62.webp?s=22de7b493c2f47c323f5ac3d388269c26ae55020",
-    "addedAt": "2026-11-30T02:26:38.547Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11028514873",
     "category": "Console",
     "title": "Ps5 à vendre !!",
@@ -16425,7 +16409,10 @@
     "url": "https://www.vinted.it/items/11079081655-ps4-slim?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_025d6_Vt8eBTAiemdi9T6LmGfDhmd9/310x430/5b4ee8ac.webp?s=bb4a7c0d15c6d82f4e45093c1090eade94f068d7",
     "addedAt": "2026-12-04T01:59:42.910Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
