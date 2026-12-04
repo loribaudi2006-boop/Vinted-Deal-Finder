@@ -1,65 +1,5 @@
 [
   {
-    "id": "11036439092",
-    "category": "Console",
-    "title": "Accessori + scatola Nintendo switch OLED",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "prezzo 79% sotto il tipico per Switch OLED (~260€)",
-    "url": "https://www.vinted.it/items/11036439092-accessori-scatola-nintendo-switch-oled?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_00866_x3Gka1KigtJEFTMCWoVTk6q1/310x430/222121cc.webp?s=bfc93209915c4edc15f449421e49363d913b463b",
-    "addedAt": "2026-11-30T18:22:49.273Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~11.55€, sotto soglia"
-  },
-  {
-    "id": "11036541281",
-    "category": "Console",
-    "title": "Boîte vide Nintendo switch",
-    "price": 5,
-    "totalPrice": 5.95,
-    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11036541281-boite-vide-nintendo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_013f1_CctL28gWwY8Lcub6ohSXmqZ8/310x430/241126c9.webp?s=2d981364db6c5013bd95a240b5e43088f9880f6c",
-    "addedAt": "2026-11-30T18:28:59.395Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~3.05€, sotto soglia"
-  },
-  {
-    "id": "11036530641",
-    "category": "Console",
-    "title": "Sony ps4",
-    "price": 62,
-    "totalPrice": 65.8,
-    "reason": "prezzo 52% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11036530641-sony-ps4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_0234d_hnSY2ywszpUBGU7TBtEkqyJ6/310x430/0cb5e053.webp?s=d084a35a84c7c5a2f0791a0c8b1f59481a7270d1",
-    "addedAt": "2026-11-30T18:28:59.395Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~24.2€, sotto soglia"
-  },
-  {
-    "id": "11036514487",
-    "category": "Console",
-    "title": "Ps4 como nueva",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11036514487-ps4-como-nueva?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_02533_3p1xRbJciTqr5XbezHyLQLQF/310x430/3c2a03e4.webp?s=2b86414ec1d7134c364d986c57a277e4ce842c03",
-    "addedAt": "2026-11-30T18:28:59.395Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~21.55€, sotto soglia"
-  },
-  {
     "id": "11036546847",
     "category": "Console",
     "title": "PlayStation 4 #ps4 #console",
@@ -15853,7 +15793,9 @@
     "url": "https://www.vinted.it/items/11086806465-cerco-xbox-series-s?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_0134c_7jC3R5f9nJuA5K91YmsrExTv/310x430/89124f6c.webp?s=cf14aedd8d69e0929eeadf9cffbf51e198eb85a0",
     "addedAt": "2026-12-04T18:20:29.654Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
