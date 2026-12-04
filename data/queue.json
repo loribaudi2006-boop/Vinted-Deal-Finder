@@ -16354,5 +16354,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 110
+  },
+  {
+    "id": "11078506310",
+    "category": "Console",
+    "title": "Nintendo Switch Hülle",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "prezzo 87% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11078506310-nintendo-switch-hulle?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_012a7_uo2bwt5u2Pp8YbgnKq9woDS2/310x430/04aeb7ef.webp?s=a1baa214c26d3b5aff9d1b3bf74022490c8f4b65",
+    "addedAt": "2026-12-04T00:03:57.853Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-13€, sotto soglia"
   }
 ]
