@@ -16351,5 +16351,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~15.3€, sotto soglia"
+  },
+  {
+    "id": "11078747359",
+    "category": "Console",
+    "title": "Xbox One S ( Farbe weiß )",
+    "price": 49.49,
+    "totalPrice": 52.66,
+    "reason": "prezzo 51% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11078747359-xbox-one-s-farbe-weiss?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00302_idgTqkdEkw8qH1YNepZTh22T/310x430/7d89a6f9.webp?s=20213e00da5f507afc8422e78b80c159784b4446",
+    "addedAt": "2026-12-04T00:51:20.477Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~20€, sotto soglia"
   }
 ]
