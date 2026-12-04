@@ -16378,7 +16378,39 @@
     "url": "https://www.vinted.it/items/11081888853-sony-playstation-4-fat-500gb-cuh-1004a?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_006b1_fi5WbwSYXfRivQkgeNS2ysTC/310x430/a832a178.webp?s=945c93b0b30e53645202ec33631a40258ded0f1a",
     "addedAt": "2026-12-04T11:08:40.494Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~16.3€, sotto soglia"
+  },
+  {
+    "id": "11081927179",
+    "category": "Console",
+    "title": "Cerco giochi Nintendo Switch (anche in blocco)",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 99% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11081927179-cerco-giochi-nintendo-switch-anche-in-blocco?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_023bc_9JDACTm19ygMPLZ2NxbJHJ4K/310x430/a4881bda.webp?s=afd2dd9ad33d848f5d5db513c753faca5a736280",
+    "addedAt": "2026-12-04T11:12:47.870Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11081949513",
+    "category": "Console",
+    "title": "xbox one",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11081949513-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01995_eYznwguFatYtFp5LY99Uw71n/310x430/61914659.webp?s=acb9ce302e5696179e14f867980bf779a49a9f4a",
+    "addedAt": "2026-12-04T11:14:51.369Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~16.8€, sotto soglia"
   }
 ]
