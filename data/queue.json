@@ -1,20 +1,5 @@
 [
   {
-    "id": "11031236966",
-    "category": "Console",
-    "title": "Verkaufe PS4 Konsole",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11031236966-verkaufe-ps4-konsole?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_0231c_Nyxm8tA9rvzPxQ3mhbuBu2DW/310x430/7113d9f0.webp?s=9f5ecfb654ec8091d6a04dd8b55e57bfeccfe4d4",
-    "addedAt": "2026-11-30T11:43:29.661Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~21.8€, sotto soglia"
-  },
-  {
     "id": "11031297569",
     "category": "Console",
     "title": "Conjunto Capa protetora One Piece Switch Oled",
@@ -16358,5 +16343,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 33.65
+  },
+  {
+    "id": "11082219303",
+    "category": "Console",
+    "title": "Lot of PS4 games",
+    "price": 23,
+    "totalPrice": 24.85,
+    "reason": "prezzo 82% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11082219303-lot-of-ps4-games?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_026e8_sT1UzhC13rnTsyNv6iXGjwZP/310x430/c585da21.webp?s=e5d660039f6f81bfa180ab5acf8ba0073b69efa5",
+    "addedAt": "2026-12-04T11:41:38.830Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15.15€, sotto soglia"
   }
 ]
