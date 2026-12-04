@@ -16256,5 +16256,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 45.65
+  },
+  {
+    "id": "11084325890",
+    "category": "Console",
+    "title": "PS5 pro",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 84% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11084325890-ps5-pro?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0245b_ubeQhbYuwjFw9fHtCecMdAEF/310x430/f6fcf790.webp?s=e0d9ef04974c4a01bcc680692cce654590490ab7",
+    "addedAt": "2026-12-04T15:23:30.502Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-33.7€, sotto soglia"
   }
 ]
