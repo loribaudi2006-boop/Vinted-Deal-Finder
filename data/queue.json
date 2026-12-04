@@ -1,20 +1,5 @@
 [
   {
-    "id": "11033596627",
-    "category": "Console",
-    "title": "Xbox one",
-    "price": 30,
-    "totalPrice": 32.2,
-    "reason": "prezzo 70% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11033596627-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_0086a_xJSfW99rg9roCwb5SDvX4Cg4/310x430/d4769afa.webp?s=4bd34e1d70e8ef98c8f16760951daef1c79009c0",
-    "addedAt": "2026-11-30T14:57:47.660Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~27.8€, sotto soglia"
-  },
-  {
     "id": "11033799461",
     "category": "Console",
     "title": "Spullen voor de Nintendo Switch",
@@ -16202,5 +16187,38 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~20.2€, sotto soglia"
+  },
+  {
+    "id": "11084357357",
+    "category": "Console",
+    "title": "Ps4 Negra",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 69% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11084357357-ps4-negra?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01552_PcdechvfEpsFo9rbg2QAAmHH/310x430/bdd56027.webp?s=81b879295bb421b8c34c2e92c5d27df61bfa69b0",
+    "addedAt": "2026-12-04T14:56:46.395Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nSold\nPs4 Negra\nGood·PlayStation·Uploaded just now\n\n€40.00\n\n€42.70incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\nJust now\nTiene algún rayajo\n\nFunciona bien\nShipping\nfrom €5.49\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nchollo35\n1\nLast seen 7 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n\nPlayStation\n\nGood\n\n€100.00\n€105.70\nincl.\n1\n\nPlayStation\n\nGood\n\n€120.00\n€126.70\nincl.\n1\n\nPlayStation\n\nGood\n\n€200.00\n€210.70\nincl.\n1\n\nPlayStation\n\nGood\n\n€100.00\n€105.70\nincl.\n\nPlayStation\n\nGood\n\n€110.00\n€116.20\nincl.\n\nPlayStation\n\nGood\n\n€48.00\n€51.10\nincl.\n1\n\nPlayStation\n\nGood\n\n€150.00\n€158.20\nincl.\n1\n\nPlayStation\n\nGood\n\n€200.00\n€210.70\nincl.\n4\n\nPlayStation\n\nGood\n\n€75.00\n€79.45\nincl.\n3\n\nPlayStation\n\nGood\n\n€150.00\n€158.20\nincl.\n2\n\nPlayStation\n\nGood\n\n€72.00\n€76.30\nincl.\n\nPlayStation\n\nGood\n\n€175.00\n€184.45\nincl.\n\nPlayStation\n\nGood\n\n€139.00\n€146.65\nincl.\n6\n\nPlayStation\n\nGood\n\n€100.00\n€105.70\nincl.\n\nPlayStation\n\nGood\n\n€90.00\n€95.20\nincl.\n14\n\nPlayStation\n\nGood\n\n€95.00\n€100.45\nincl.\n\nPlayStation\n\nGood\n\n€95.00\n€100.45\nincl.\n\nPlayStation\n\nGood\n\n€120.00\n€126.70\nincl.\n2\n\nPlayStation\n\nGood\n\n€120.00\n€126.70\nincl.\n2\n\nPlayStation\n\nGood\n\n€99.00\n€104.65\nincl.\n5\n\nPlayStation\n\nGood\n\n€200.00\n€210.70\nincl.\n10\n\nPlayStation\n\nGood\n\n€150.00\n€158.20\nincl.\n10\n\nPlayStation\n\nGood\n\n€200.00\n€210.70\nincl.\n4\n\nPlayStation\n\nGood\n\n€160.00\n€168.70\nincl.\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nE",
+    "geminiFault": "Tiene algún rayajo",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 42.3
+  },
+  {
+    "id": "11084353890",
+    "category": "Console",
+    "title": "Je recherche Ps5 pro",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11084353890-je-recherche-ps5-pro?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01f83_YaRGA3iiRwNvTBifuTCKb813/310x430/27bdeb1e.webp?s=6f64241515eb43d4ca94c6671d6b8698858a7dc9",
+    "addedAt": "2026-12-04T14:56:46.395Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-1.75€, sotto soglia"
   }
 ]
