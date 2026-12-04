@@ -1,38 +1,5 @@
 [
   {
-    "id": "11029630807",
-    "category": "Console",
-    "title": "PlayStation 4",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11029630807-playstation-4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_00049_BGfGmxbBjRUimHzMhULn6zde/310x430/ba9f2700.webp?s=c307578b9c64ce678d09059af9a542bf1c9dbd7c",
-    "addedAt": "2026-11-30T09:01:44.444Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n3\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlayStation 4\nGood·PlayStation·Uploaded 2 min ago\n\n€55.00\n\n€58.45incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\n2 min ago\nIch verkaufe eine relativ gut erhaltene PS 4 mit Kabel für PS/Strom und PS/Kontroler.\n\nFunktioniert einwandfrei.\nShipping\nfrom €7.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nichwilldaskleinere\n8\nLast seen 39 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nCookie Settings\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 36.55
-  },
-  {
-    "id": "11029690616",
-    "category": "Console",
-    "title": "Xbox one fat",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11029690616-xbox-one-fat?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_01463_o37a5CMgK9TT5uQEPus8RttN/310x430/8da71b57.webp?s=9580fc1ae7a2857de1e55ed5b3cc3429deccdcaa",
-    "addedAt": "2026-11-30T09:07:54.897Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~21.8€, sotto soglia"
-  },
-  {
     "id": "11029782247",
     "category": "Console",
     "title": "Boîte de switch",
@@ -16484,5 +16451,33 @@
     "geminiFault": "sans manette (senza controller)",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.8
+  },
+  {
+    "id": "11075736354",
+    "category": "Console",
+    "title": "Console Xbox One – Microsoft Xbox",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 60% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11075736354-console-xbox-one-microsoft-xbox?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01e3f_VU7xS63YWeZwS9vKGjUfZaRp/310x430/baf5573c.webp?s=284aba2b0497538218b892d699848199ed23c3ac",
+    "addedAt": "2026-12-04T09:06:58.914Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~22.3€, sotto soglia"
+  },
+  {
+    "id": "11080786607",
+    "category": "Console",
+    "title": "Playstation 3 non funzionante",
+    "price": 43,
+    "totalPrice": 45.85,
+    "reason": "parola chiave: \"non funzionante\"",
+    "url": "https://www.vinted.it/items/11080786607-playstation-3-non-funzionante?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0086e_NemzwvjHVxfuvhVREWLwUkqS/310x430/21bb2729.webp?s=60ff3e20bd6ee4919db24343d7c15764be4ee6f7",
+    "addedAt": "2026-12-04T09:06:58.914Z",
+    "processed": false,
+    "triaged": false
   }
 ]
