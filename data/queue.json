@@ -1,21 +1,5 @@
 [
   {
-    "id": "11027597171",
-    "category": "Console",
-    "title": "Ps4 ohne Controller",
-    "price": 10,
-    "totalPrice": 11.2,
-    "reason": "prezzo 92% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11027597171-ps4-ohne-controller?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_0050e_N8PFfijCfXTvXDwA8CvUAvWa/310x430/564bafa2.webp?s=ad81f0e45fd48664f6d72aa201330a0700c7e725",
-    "addedAt": "2026-11-30T01:12:15.041Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11028028778",
     "category": "Console",
     "title": "ps4 ps4",
@@ -16377,6 +16361,45 @@
     "url": "https://www.vinted.it/items/11078809523-ps4-slim?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_025d6_Vt8eBTAiemdi9T6LmGfDhmd9/310x430/5b4ee8ac.webp?s=bb4a7c0d15c6d82f4e45093c1090eade94f068d7",
     "addedAt": "2026-12-04T01:03:42.165Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11078877215",
+    "category": "Console",
+    "title": "PlayStation 4 2 T",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 69% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11078877215-playstation-4-2-t?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_02693_Xe2uZxPCkaW1vDfxLiAEJP95/310x430/b0984aff.webp?s=5eeda468aea444e5c1c39084a0682bb7d35fc973",
+    "addedAt": "2026-12-04T01:20:22.559Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11078895549",
+    "category": "Console",
+    "title": "PlayStation 5 Edición Limitada 30º Aniversario (no se vende a 1 euro)",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11078895549-playstation-5-edicion-limitada-30o-aniversario-no-se-vende-a-1-euro?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01777_jj6Pzg2wjv3e6kYj4J5Zyoct/310x430/6bc81bcd.webp?s=cdb1ae7224bdc00d682528bf96a705dac69e4966",
+    "addedAt": "2026-12-04T01:22:26.864Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11078925653",
+    "category": "Console",
+    "title": "PlayStation 4 2 T não liga",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11078925653-playstation-4-2-t-nao-liga?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0112e_jV1vqjDMXVPYtYx1hVF8J4d1/310x430/ea68ea99.webp?s=66b04485cae009fe44a8ad02b816f941d5aeb223",
+    "addedAt": "2026-12-04T01:28:39.171Z",
     "processed": false,
     "triaged": false
   }
