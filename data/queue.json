@@ -16361,8 +16361,11 @@
     "url": "https://www.vinted.it/items/11078809523-ps4-slim?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_025d6_Vt8eBTAiemdi9T6LmGfDhmd9/310x430/5b4ee8ac.webp?s=bb4a7c0d15c6d82f4e45093c1090eade94f068d7",
     "addedAt": "2026-12-04T01:03:42.165Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11078877215",
