@@ -16377,8 +16377,11 @@
     "url": "https://www.vinted.it/items/11078877215-playstation-4-2-t?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_02693_Xe2uZxPCkaW1vDfxLiAEJP95/310x430/b0984aff.webp?s=5eeda468aea444e5c1c39084a0682bb7d35fc973",
     "addedAt": "2026-12-04T01:20:22.559Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11078895549",
@@ -16390,8 +16393,11 @@
     "url": "https://www.vinted.it/items/11078895549-playstation-5-edicion-limitada-30o-aniversario-no-se-vende-a-1-euro?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_01777_jj6Pzg2wjv3e6kYj4J5Zyoct/310x430/6bc81bcd.webp?s=cdb1ae7224bdc00d682528bf96a705dac69e4966",
     "addedAt": "2026-12-04T01:22:26.864Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11078925653",
@@ -16403,6 +16409,22 @@
     "url": "https://www.vinted.it/items/11078925653-playstation-4-2-t-nao-liga?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_0112e_jV1vqjDMXVPYtYx1hVF8J4d1/310x430/ea68ea99.webp?s=66b04485cae009fe44a8ad02b816f941d5aeb223",
     "addedAt": "2026-12-04T01:28:39.171Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11079081655",
+    "category": "Console",
+    "title": "Ps4 slim",
+    "price": 35,
+    "totalPrice": 37.45,
+    "reason": "prezzo 73% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11079081655-ps4-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_025d6_Vt8eBTAiemdi9T6LmGfDhmd9/310x430/5b4ee8ac.webp?s=bb4a7c0d15c6d82f4e45093c1090eade94f068d7",
+    "addedAt": "2026-12-04T01:59:42.910Z",
     "processed": false,
     "triaged": false
   }
