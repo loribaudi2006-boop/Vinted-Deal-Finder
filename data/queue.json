@@ -16412,5 +16412,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~16.8€, sotto soglia"
+  },
+  {
+    "id": "11082059576",
+    "category": "Console",
+    "title": "Playstation 5 - Unità Disco",
+    "price": 59.99,
+    "totalPrice": 63.69,
+    "reason": "prezzo 84% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11082059576-playstation-5-unita-disco?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0105f_8YKVzWSAJ7u47dV5cT2jQ5PD/310x430/5908bed6.webp?s=8b38e879b8d7e42ee22db2fb09605ab36f38617d",
+    "addedAt": "2026-12-04T11:27:13.160Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~20.31€, sotto soglia"
   }
 ]
