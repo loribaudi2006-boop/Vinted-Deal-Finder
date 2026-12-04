@@ -1,20 +1,5 @@
 [
   {
-    "id": "11030211020",
-    "category": "Console",
-    "title": "Xbox one",
-    "price": 30,
-    "totalPrice": 32.2,
-    "reason": "prezzo 70% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11030211020-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00478_nzpt2PNDXaEcq6MgUmkTJyjQ/310x430/838c26cb.webp?s=c94879e5a302f83798074cb99405079e02a9eb80",
-    "addedAt": "2026-11-30T10:07:42.438Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~22.8€, sotto soglia"
-  },
-  {
     "id": "11030310559",
     "category": "Console",
     "title": "ps3 rotto lettore dischi",
@@ -16547,5 +16532,23 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~24.95€, sotto soglia"
+  },
+  {
+    "id": "11081211111",
+    "category": "Console",
+    "title": "PlayStation 4 ricambi",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 77% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11081211111-playstation-4-ricambi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_00888_Z7xBnTL2JMbvUsYLMR34bEu4/310x430/a5b21a81.webp?s=c3b3b045f270ae1ed416e7b7eb6ad67f2503ede6",
+    "addedAt": "2026-12-04T09:58:37.622Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlayStation 4 ricambi\nSatisfactory·PlayStation·Uploaded a minute ago\n\n€30.00\n\n€32.20incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nSatisfactory\nUploaded\na minute ago\nPlayStation 4 ricambi\nAccende e dà errore\nNell aggiornamento\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\niovendovoicompra\n462\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 2 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n\ndrone y58\n\nGood\n\n€15.00\n€16.45\nincl.\n1\n\nDiverse\n\n39–42 mm · Good\n\n€40.00\n€42.70\nincl.\n3\n\nClementoni\n\nSatisfactory\n\n€5.00\n€5.95\nincl.\n17\n\ncinturino orologio\n\nUp to 30 mm · Good\n\n€5.00\n€5.95\nincl.\n8\n\nLenovo Yoga Smart Tab\n\nSatisfactory\n\n€15.00\n€16.45\nincl.\n\nSports\n\nGood\n\n€15.00\n€16.45\nincl.\n4\n\nPorta floppy disk più floppy disk\n\nGood\n\n€10.00\n€11.20\nincl.\n1\n\nTablet 7 pollici\n\nGood\n\n€15.00\n€16.45\nincl.\n2\n\nAcer\n\nGood\n\n€15.00\n€16.45\nincl.\n4\n\ndj hero ps3\n\nGood\n\n€5.00\n€5.95\nincl.\n1\n\nCASIO\n\nGood\n\n€25.00\n€26.95\nincl.\n3\n\norologio da tasca meccanico\n\n39–42 mm · Good\n\n€30.00\n€32.20\nincl.\n4\n\nSandisk\n\nSatisfactory\n\n€15.00\n€16.45\nincl.\n4\n\nSmart Watch\n\nNew without tags\n\n€5.00\n€5.95\nincl.\n2\n\ngta 5 playstation 3\n\nGood\n\n€5.00\n€5.95\nincl.\n1\n\nMauî\n\nGood\n\n€10.00\n€11.20\nincl.\n7\n\nSamsung\n\nGood\n\n€50.00\n€53.20\nincl.\n\n4) monete antiche\n\nGood\n\n€30.00\n€32.20\nincl.\n11\n\nPanasonic\n\nSatisfactory\n\n€25.00\n€26.95\nincl.\n2\n\nOrologio da taschino da sistemare\n\nUp to 30 mm · Satisfactory\n\n€20.00\n€21.70\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centr",
+    "geminiFault": "Accende e dà errore nell'aggiornamento",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 37.8
   }
 ]
