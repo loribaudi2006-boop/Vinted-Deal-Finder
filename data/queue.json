@@ -15134,5 +15134,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~8€, sotto soglia"
+  },
+  {
+    "id": "11089786307",
+    "category": "Console",
+    "title": "PS5 caja con cartones i plasticos no incluye la consola.",
+    "price": 12,
+    "totalPrice": 13.3,
+    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11089786307-ps5-caja-con-cartones-i-plasticos-no-incluye-la-consola?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01152_DYoFqTfGFZMRtE7nR2QUZoti/310x430/5d20179b.webp?s=68228d371da8a4bfff3e7a5f75ad2dcd82ac1f4d",
+    "addedAt": "2026-12-04T23:09:51.232Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~8.7€, sotto soglia"
   }
 ]
