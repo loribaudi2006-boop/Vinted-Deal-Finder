@@ -15222,8 +15222,11 @@
     "url": "https://www.vinted.it/items/11091048459-nintendo-switch-lite-pink?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_02576_1GPayieT4f6bXks74jnmz6Dr/310x430/93d00813.webp?s=19aa2d6b9792201f638d026fd59fcacad64c7eff",
     "addedAt": "2026-12-05T03:44:26.431Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11091114870",
