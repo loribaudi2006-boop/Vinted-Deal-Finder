@@ -1,20 +1,5 @@
 [
   {
-    "id": "11049268685",
-    "category": "Console",
-    "title": "Console PS4",
-    "price": 65,
-    "totalPrice": 68.95,
-    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11049268685-console-ps4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_011f2_Ywi9v2aJUoNsVsgGFLLH6QgA/310x430/c94a7d31.webp?s=f3182aab368fa0a4d21442696ce9f29a10914912",
-    "addedAt": "2026-12-01T18:06:37.905Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~30.05€, sotto soglia"
-  },
-  {
     "id": "11049383155",
     "category": "Console",
     "title": "Switch Lite",
@@ -15504,5 +15489,23 @@
     "geminiFault": "non funzionante",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.8
+  },
+  {
+    "id": "11099235177",
+    "category": "Console",
+    "title": "PS4 noir",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11099235177-ps4-noir?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0049a_zQuZVXmsfkupSJ7dWdxMWLTa/310x430/c659e889.webp?s=6e64f557170824834eb0d3eebe5f26c864e8c80f",
+    "addedAt": "2026-12-05T18:00:16.725Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n2\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPS4 noir\nGood·PlayStation·Uploaded a minute ago\n\n€60.00\n\n€63.70incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\na minute ago\nPS4, noir qui fonctionne câble fourni, plus deux manettes\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nadm.kllm33\n30\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 2 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 40
   }
 ]
