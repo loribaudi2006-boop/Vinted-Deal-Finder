@@ -15190,6 +15190,22 @@
     "url": "https://www.vinted.it/items/11090429535-chargeur-multifonctions-pour-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_0071c_b25zCrsyCTrMGk6K5hbrWf3F/310x430/dec6bfeb.webp?s=93d2a52c49546ad71173457c96281ad814f0cea7",
     "addedAt": "2026-12-05T01:12:53.112Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11090582821",
+    "category": "Console",
+    "title": "Nintendo Switch Pokemon Let's Go Pikachu und Evoli Frontplate",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "prezzo 87% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11090582821-nintendo-switch-pokemon-lets-go-pikachu-und-evoli-frontplate?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00eb2_oeL5FhRCyYh8zyXknMMGj3bj/310x430/6a4a1894.webp?s=b0b0d28f6f712d2bea5cd5759f73055852628941",
+    "addedAt": "2026-12-05T01:47:44.730Z",
     "processed": false,
     "triaged": false
   }
