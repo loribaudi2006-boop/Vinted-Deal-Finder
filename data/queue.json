@@ -1,20 +1,5 @@
 [
   {
-    "id": "11042815872",
-    "category": "Console",
-    "title": "PlayStation 1 non testata",
-    "price": 15,
-    "totalPrice": 16.45,
-    "reason": "parola chiave: \"non testata\"",
-    "url": "https://www.vinted.it/items/11042815872-playstation-1-non-testata?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01376_kt7fz1RfbxwMGfxLEcB24LEz/310x430/005c185b.webp?s=c27afa176b80ce475abb89e2052b42ad4c848665",
-    "addedAt": "2026-12-01T09:01:38.249Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~13.55€, sotto soglia"
-  },
-  {
     "id": "11042968588",
     "category": "Console",
     "title": "Scatola originale ps4",
@@ -15315,5 +15300,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~13.05€, sotto soglia"
+  },
+  {
+    "id": "11092294154",
+    "category": "Console",
+    "title": "Spiderman Miles Morales PS5",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 95% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11092294154-spiderman-miles-morales-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_001ce_Nmq9tdzWKnKWeVhMztETStm1/310x430/b1a9a8a4.webp?s=5b787227eb48f8d9a9a29988e3403e90f4683344",
+    "addedAt": "2026-12-05T09:01:31.854Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~0€, sotto soglia"
   }
 ]
