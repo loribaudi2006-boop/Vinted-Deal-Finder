@@ -1,20 +1,5 @@
 [
   {
-    "id": "11052368604",
-    "category": "Console",
-    "title": "Nintendo Switch Spiel FC24",
-    "price": 20,
-    "totalPrice": 21.7,
-    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11052368604-nintendo-switch-spiel-fc24?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01c9f_CvSirdJrATytUe7kvR952DZg/310x430/7acebcf6.webp?s=958f04d97d24f587c8bb6c390dbffea9ad54371d",
-    "addedAt": "2026-12-01T21:55:18.186Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-1.7€, sotto soglia"
-  },
-  {
     "id": "11052391071",
     "category": "Console",
     "title": "Nintendo Switch Spiel FC26",
@@ -15468,5 +15453,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 50
+  },
+  {
+    "id": "11102116629",
+    "category": "Console",
+    "title": "Mando ps5+ FC 26",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 86% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11102116629-mando-ps5-fc-26?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_025fd_CSMYK9tcNG85EvYVayvLR8QP/310x430/83e07387.webp?s=f3291615d8b41de6db1c9a70f39753409155adf5",
+    "addedAt": "2026-12-05T21:51:51.962Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-13.45€, sotto soglia"
   }
 ]
