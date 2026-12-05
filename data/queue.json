@@ -15576,5 +15576,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-6.7€, sotto soglia"
+  },
+  {
+    "id": "11103002845",
+    "category": "Console",
+    "title": "support nintendo switch",
+    "price": 29,
+    "totalPrice": 31.15,
+    "reason": "prezzo 85% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11103002845-support-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_02556_Xrod2XxSgcTAFGRnBBCQbbNU/310x430/3c962f8c.webp?s=e326ebf36b23ceebe56c6000fbf8d00ec6a53b8a",
+    "addedAt": "2026-12-05T23:41:03.943Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~10€, sotto soglia"
   }
 ]
