@@ -15131,5 +15131,20 @@
     "geminiFault": "display graffiato, mancano i cavi della Dock",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 41.55
+  },
+  {
+    "id": "11090254330",
+    "category": "Console",
+    "title": "Soporte Mando Xbox Series X / S",
+    "price": 12,
+    "totalPrice": 13.3,
+    "reason": "prezzo 97% sotto il tipico per Xbox Series X (~380€)",
+    "url": "https://www.vinted.it/items/11090254330-soporte-mando-xbox-series-x-s?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0156c_jhXJnTm5KZ5Tczja66pJzMt5/310x430/ac1e252c.webp?s=3c0a350d62dcc0a44a20476359623e26bd7c4fac",
+    "addedAt": "2026-12-05T00:33:55.935Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-0.3€, sotto soglia"
   }
 ]
