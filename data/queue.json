@@ -1,35 +1,5 @@
 [
   {
-    "id": "11047692873",
-    "category": "Console",
-    "title": "Xbox One S (Mit Laufwerk)",
-    "price": 40,
-    "totalPrice": 42.7,
-    "reason": "prezzo 60% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11047692873-xbox-one-s-mit-laufwerk?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_02280_PT2rmhQm3p7V8ahMujjPcugv/310x430/08025140.webp?s=753a747a628df7511a5f1b6dc48f522d089e47a2",
-    "addedAt": "2026-12-01T16:14:43.836Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
-    "id": "11047683176",
-    "category": "Console",
-    "title": "Console Nintendo Wii Mini Rosso/Nero (PAL) con scatola e alimentatore - Non testata",
-    "price": 39.9,
-    "totalPrice": 42.6,
-    "reason": "parola chiave: \"non testata\"",
-    "url": "https://www.vinted.it/items/11047683176-console-nintendo-wii-mini-rossonero-pal-con-scatola-e-alimentatore-non-testata?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_01b11_XZwcywNGFeG4BUuvfoSqWtQa/310x430/6deea89a.webp?s=7cdbe088ae649e9d5ae8ccdccad47a7fa28e20b0",
-    "addedAt": "2026-12-01T16:14:43.837Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~10€, sotto soglia"
-  },
-  {
     "id": "11047801832",
     "category": "Console",
     "title": "Xbox One S (Laufwerk)",
@@ -15636,5 +15606,50 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~25€, sotto soglia"
+  },
+  {
+    "id": "11097714566",
+    "category": "Console",
+    "title": "Xbox one",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "prezzo 75% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11097714566-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00dbe_uLTbBPLaDurN7NEdJ9a8Zn2E/310x430/ab172100.webp?s=d19d3fa07dc9752f5c6ac228442cb2330142ab42",
+    "addedAt": "2026-12-05T16:09:29.577Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~20.05€, sotto soglia"
+  },
+  {
+    "id": "11097811252",
+    "category": "Console",
+    "title": "Suche X Box Series S Aus Berlin",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per Xbox Series S (~200€)",
+    "url": "https://www.vinted.it/items/11097811252-suche-x-box-series-s-aus-berlin?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00559_vCNpjcqCW3vpju5Rygr9z3yn/310x430/44fe2f96.webp?s=e8dd13fa3e8392d766d82fe9d5c36323d68f9128",
+    "addedAt": "2026-12-05T16:15:42.403Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~130€, sotto soglia"
+  },
+  {
+    "id": "11097785802",
+    "category": "Console",
+    "title": "Console Xbox 360 E nera non funzionante + Hard Disk 250GB + alimentatore",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "parola chiave: \"non funzionante\"",
+    "url": "https://www.vinted.it/items/11097785802-console-xbox-360-e-nera-non-funzionante-hard-disk-250gb-alimentatore?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0216d_i1vXzm69HvvEzKEsUBvWVfT7/310x430/de834402.webp?s=4990803db6995eeda0a37f6ab8c219a75d974f03",
+    "addedAt": "2026-12-05T16:15:42.403Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~28.05€, sotto soglia"
   }
 ]
