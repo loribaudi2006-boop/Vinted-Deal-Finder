@@ -1,20 +1,5 @@
 [
   {
-    "id": "11042313350",
-    "category": "Console",
-    "title": "Console Xbox one",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11042313350-console-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_02632_WmpbURF7ashSaqa3EPXcunTk/310x430/df2a7950.webp?s=81e6508334160c2445f523d8a53684deec39332b",
-    "addedAt": "2026-12-01T07:37:21.853Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~16.8€, sotto soglia"
-  },
-  {
     "id": "11042437936",
     "category": "Console",
     "title": "Ps4 + jeu offert",
@@ -15219,5 +15204,35 @@
     "geminiFault": "il bianco è annerito/ingiallito in alcuni punti (verfärbt)",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 31.05
+  },
+  {
+    "id": "11091749576",
+    "category": "Console",
+    "title": "Mario et Luigi l'épopée fraternelle boîte vide jeu Nintendo Switch",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11091749576-mario-et-luigi-lepopee-fraternelle-boite-vide-jeu-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01903_1gTd4eWmQ2M22LscqpHqPXsG/310x430/cb8f30cb.webp?s=c6fdd42895fd5579e891b70cec86b5b6f1324748",
+    "addedAt": "2026-12-05T07:34:15.633Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-6.2€, sotto soglia"
+  },
+  {
+    "id": "11091762363",
+    "category": "Console",
+    "title": "Stray jeu ps4 boite vide sans jeu",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 96% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11091762363-stray-jeu-ps4-boite-vide-sans-jeu?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_01aad_f9hZFVDW9d41T4me16qByaTM/310x430/5611ef5a.webp?s=b810c22c4db94df37cac64096f96c0689386831b",
+    "addedAt": "2026-12-05T07:36:19.681Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.05€, sotto soglia"
   }
 ]
