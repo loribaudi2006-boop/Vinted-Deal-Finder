@@ -15234,5 +15234,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~3.05€, sotto soglia"
+  },
+  {
+    "id": "11091787943",
+    "category": "Console",
+    "title": "Nintendo Switch Originalverpackung leer Karton mit Innenverpackung",
+    "price": 8,
+    "totalPrice": 9.1,
+    "reason": "prezzo 96% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11091787943-nintendo-switch-originalverpackung-leer-karton-mit-innenverpackung?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01549_vYFUhx9YtKN59qp3xYFFJF2q/310x430/6429f07b.webp?s=ea096d2cb720d44d80075a040d585b0931dec88d",
+    "addedAt": "2026-12-05T07:42:31.698Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.9€, sotto soglia"
   }
 ]
