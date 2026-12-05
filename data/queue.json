@@ -15222,8 +15222,11 @@
     "url": "https://www.vinted.it/items/11090657384-joystickgiochi-xbox-one?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_02145_oCpPZ59CEJ1vEgeaYXWf4HG7/310x430/bbdf1cd4.webp?s=c1ef900b8ad8d6e1700e04412a9d977215402280",
     "addedAt": "2026-12-05T02:17:31.516Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11090620647",
@@ -15235,7 +15238,10 @@
     "url": "https://www.vinted.it/items/11090620647-base-de-refrigeracao-ps5-com-rgb-carregador-duplo-de-comandos-e-suporte-jogos?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_00d23_98NgzaL3WQLu9sFDrYX6Hbzc/310x430/f7a1ce05.webp?s=c3e15339ca63c56a22ed885195aae38e930da83a",
     "addedAt": "2026-12-05T02:17:31.516Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
