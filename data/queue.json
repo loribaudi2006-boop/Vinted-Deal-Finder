@@ -15231,5 +15231,38 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~17.8€, sotto soglia"
+  },
+  {
+    "id": "11092751982",
+    "category": "Console",
+    "title": "nintendo switch lite",
+    "price": 37.5,
+    "totalPrice": 40.08,
+    "reason": "prezzo 80% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11092751982-nintendo-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00a68_esFkcztJKFLwGRdATAbCCtB3/310x430/d8b44c9d.webp?s=522940d8d09775d366feb5141824419164d39b65",
+    "addedAt": "2026-12-05T09:51:14.578Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11092845655",
+    "category": "Console",
+    "title": "Ps5 1to",
+    "price": 51,
+    "totalPrice": 54.25,
+    "reason": "prezzo 87% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11092845655-ps5-1to?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00283_bApva5MiBT9SttyUYThMZ4Ha/310x430/47578259.webp?s=d3a511525983456f6a31ed803eae0870047e52c0",
+    "addedAt": "2026-12-05T09:59:31.079Z",
+    "processed": false,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n1\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPs5 1to\nVery good·PlayStation·Uploaded just now\n\n€51.00\n\n€54.25incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 5\nCondition\nVery good\nUploaded\nJust now\nPs5 1to\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nlnybrd_7\n22\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 4 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 285.75
   }
 ]
