@@ -1,50 +1,5 @@
 [
   {
-    "id": "11051800889",
-    "category": "Console",
-    "title": "Lettore Dischi Ps5 / PlayStation 5",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 84% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11051800889-lettore-dischi-ps5-playstation-5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_01bba_CNaejywZ83XG5dojG9FB3bQm/310x430/b4643065.webp?s=8f41dc9483173792c0d5713642553337086fbd1d",
-    "addedAt": "2026-12-01T21:05:49.518Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~20.3€, sotto soglia"
-  },
-  {
-    "id": "11051839647",
-    "category": "Console",
-    "title": "Lettore Dischi Ps5 / PlayStation 5",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 84% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11051839647-lettore-dischi-ps5-playstation-5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_0132a_nvxtKY3cfDTQagmdPFxVEHgF/310x430/af1e0173.webp?s=6326d5a79ad3278e1e23c24f88e509df31cb30de",
-    "addedAt": "2026-12-01T21:09:56.825Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~16.3€, sotto soglia"
-  },
-  {
-    "id": "11051896479",
-    "category": "Console",
-    "title": "Switch",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11051896479-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_007d8_KuWazwch5GyXXB16tCa269sb/310x430/d76b7eb6.webp?s=e880e4ea532af2cf3b330e2f20a05dab142f003e",
-    "addedAt": "2026-12-01T21:14:03.876Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
     "id": "11051990427",
     "category": "Console",
     "title": "Lobezno ps5",
@@ -15546,5 +15501,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 46.3
+  },
+  {
+    "id": "11101659225",
+    "category": "Console",
+    "title": "Ps5 boite",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11101659225-ps5-boite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0159a_hSyfAQfu4Jwn2aWKsFLEW7M7/310x430/94396392.webp?s=3d28410b16f788f0948623baa65452897ccb4120",
+    "addedAt": "2026-12-05T21:10:39.016Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
