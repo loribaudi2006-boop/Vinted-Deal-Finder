@@ -1,20 +1,5 @@
 [
   {
-    "id": "11042968588",
-    "category": "Console",
-    "title": "Scatola originale ps4",
-    "price": 5,
-    "totalPrice": 5.95,
-    "reason": "prezzo 96% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11042968588-scatola-originale-ps4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_026f1_o6xfjKzb46sixUtFWm1U3by6/310x430/f4f76150.webp?s=693a77f3fb386bf8fcac998dd8b77b3416ca9049",
-    "addedAt": "2026-12-01T09:20:08.898Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~8.05€, sotto soglia"
-  },
-  {
     "id": "11043023750",
     "category": "Console",
     "title": "Service crack ps4",
@@ -15315,5 +15300,36 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~0€, sotto soglia"
+  },
+  {
+    "id": "11092413498",
+    "category": "Console",
+    "title": "Ps4 slim",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11092413498-ps4-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00c26_rPNGJCEmvuxatYZU1Xy7zNoW/310x430/5c991e04.webp?s=01a7395e9352c4672285459a6e35d03871a965ee",
+    "addedAt": "2026-12-05T09:16:01.721Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n1\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPs4 slim\nVery good·PlayStation·Uploaded just now\n\n€65.00\n\n€68.95incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nVery good\nUploaded\nJust now\nTrès bonne état\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nibrahimb487\n0\nLast seen 11 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 31.05
+  },
+  {
+    "id": "11092445611",
+    "category": "Console",
+    "title": "Cerco ps5 disco",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11092445611-cerco-ps5-disco?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00800_2oP7kZvyDYJ94RkoGfkkmvtm/310x430/029febe3.webp?s=e8465ff40fa18ef3ea104400b1edb29edf0a68f9",
+    "addedAt": "2026-12-05T09:20:10.143Z",
+    "processed": false,
+    "triaged": false
   }
 ]
