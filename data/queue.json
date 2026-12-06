@@ -15602,7 +15602,10 @@
     "url": "https://www.vinted.it/items/11103510380-console-sony-playstation-3-fat-40gb-modello-cechg04-solo-console-non-testata?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_0078a_GkcLdEe4QZk7z19kBrdfQGED/310x430/b9b6c1f5.webp?s=30dbb2090cd5b1ea82ddf0f80ec33eec2369d531",
     "addedAt": "2026-12-06T01:13:44.846Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
