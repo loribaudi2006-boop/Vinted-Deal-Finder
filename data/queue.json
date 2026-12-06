@@ -1,38 +1,5 @@
 [
   {
-    "id": "11055136983",
-    "category": "Console",
-    "title": "Switch",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11055136983-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_01715_tVtQQCDP4M1zE3C4whhCDJTL/310x430/786c4fa4.webp?s=e25bd3b2a7e9ebfd1e3338dc23b52c9758fb0384",
-    "addedAt": "2026-12-02T07:14:29.015Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n2\nRemoved!\n+ 3\nElectronicsVideo games & consolesConsolesNintendo Consoles\nSwitch\nSatisfactory·Nintendo·Uploaded a minute ago\n\n€50.00\n\n€53.20incl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nSatisfactory\nUploaded\na minute ago\nSwitch qui marche bleu et rouge.\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nisshac7878\n1\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 7 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 66.8
-  },
-  {
-    "id": "11055153944",
-    "category": "Console",
-    "title": "Xbox one S - bon état",
-    "price": 45,
-    "totalPrice": 47.95,
-    "reason": "prezzo 55% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11055153944-xbox-one-s-bon-etat?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_001a4_wvacdpcUQWUJGpHSYhQN196V/310x430/c58cf9f9.webp?s=7bf0f71612bb35945fcc7fe06ceb9fa7446dd57c",
-    "addedAt": "2026-12-02T07:18:37.868Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~27.05€, sotto soglia"
-  },
-  {
     "id": "11055174826",
     "category": "Console",
     "title": "Xbox one",
@@ -15607,5 +15574,20 @@
     "geminiFault": "Venduta senza manette, tracce d'usure legate al tempo",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 45
+  },
+  {
+    "id": "11104821192",
+    "category": "Console",
+    "title": "Câble alimentation xbox one",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 85% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11104821192-cable-alimentation-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00f13_vY95j5PZEMvPsweqsr8cZfK1/310x430/092eef84.webp?s=e185113559b49c142724ca97c26f5d40f111c7ca",
+    "addedAt": "2026-12-06T07:22:41.003Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-3.45€, sotto soglia"
   }
 ]
