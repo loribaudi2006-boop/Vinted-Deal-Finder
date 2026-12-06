@@ -15607,5 +15607,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11101436164",
+    "category": "Console",
+    "title": "Hülle für Nintendo Switch",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11101436164-hulle-fur-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_002ab_uGT4VnEGhBaZsnApvdf5Epgg/310x430/8f81c1ee.webp?s=e47ea7a702912356f3675cfe3dbfcceaeecce604",
+    "addedAt": "2026-12-06T06:41:18.800Z",
+    "processed": false,
+    "triaged": false
   }
 ]
