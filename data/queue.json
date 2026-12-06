@@ -15591,5 +15591,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11092042635",
+    "category": "Console",
+    "title": "Componenti Nintendo Switch 1",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11092042635-componenti-nintendo-switch-1?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0152f_APU5YZVUpz9x2BTskNg64Ydf/310x430/6c903ccb.webp?s=3e75dfe32fb46194b0be8ae671dbe638a2ec4ce2",
+    "addedAt": "2026-12-06T05:28:52.821Z",
+    "processed": false,
+    "triaged": false
   }
 ]
