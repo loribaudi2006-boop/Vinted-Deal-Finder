@@ -1,35 +1,5 @@
 [
   {
-    "id": "11055062366",
-    "category": "Console",
-    "title": "Ps3 rotta",
-    "price": 15,
-    "totalPrice": 16.45,
-    "reason": "parola chiave: \"rotta\"",
-    "url": "https://www.vinted.it/items/11055062366-ps3-rotta?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_00bc2_AU3jiCgFycHDSYaYALLiug8x/310x430/8ea07b1b.webp?s=63d11a7db52dd8e541df2da0e0410f173292b52e",
-    "addedAt": "2026-12-02T06:55:51.100Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~20€, sotto soglia"
-  },
-  {
-    "id": "11055078377",
-    "category": "Console",
-    "title": "Nintendo switch mitgliedschaft",
-    "price": 10,
-    "totalPrice": 11.2,
-    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11055078377-nintendo-switch-mitgliedschaft?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_01e61_AEUrYWr7jJEAgp6z7NgaYfs5/310x430/f78e794e.webp?s=1a1bf1f69d065fd1ec39059c8fd3a35339752508",
-    "addedAt": "2026-12-02T07:02:03.553Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
     "id": "11055110425",
     "category": "Console",
     "title": "Switch",
@@ -15618,7 +15588,9 @@
     "url": "https://www.vinted.it/items/11101436164-hulle-fur-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_002ab_uGT4VnEGhBaZsnApvdf5Epgg/310x430/8f81c1ee.webp?s=e47ea7a702912356f3675cfe3dbfcceaeecce604",
     "addedAt": "2026-12-06T06:41:18.800Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.8€, sotto soglia"
   }
 ]
