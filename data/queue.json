@@ -15650,7 +15650,10 @@
     "url": "https://www.vinted.it/items/11104107640-carcasas-personalizadas-para-ps5-slim-varios-colores?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_014f0_89fuWY1V1D9ktjtuBYCqqSjg/310x430/0f973b81.webp?s=28ce6c14efba47519e651c9c17c81d25a16e6274",
     "addedAt": "2026-12-06T03:26:54.135Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
