@@ -1,23 +1,5 @@
 [
   {
-    "id": "11061132748",
-    "category": "Console",
-    "title": "Switch",
-    "price": 53,
-    "totalPrice": 56.35,
-    "reason": "prezzo 72% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11061132748-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_01263_qLAdYccnkr173vDfijSMHrxM/310x430/ca15d8d0.webp?s=2bee25333aebe11d11fa12f2eb090a8a0c6e7f86",
-    "addedAt": "2026-12-02T16:43:31.751Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n1\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nSwitch\nSatisfactory·Nintendo·Uploaded a minute ago\n\n€53.00\n\n€56.35incl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nSatisfactory\nUploaded\na minute ago\nIl y a la boîte là charge le dec et le ticket\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nnathan19a\n0\nLast seen 4 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nCookie Settings\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 83.65
-  },
-  {
     "id": "11061223897",
     "category": "Console",
     "title": "Accesori Nintendo switch e console senza joy con perfettamente funzionante",
@@ -16294,5 +16276,50 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~11.25€, sotto soglia"
+  },
+  {
+    "id": "11112327217",
+    "category": "Console",
+    "title": "Xbox one",
+    "price": 35,
+    "totalPrice": 37.45,
+    "reason": "prezzo 65% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11112327217-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00c21_xJBSaLWPfa7MMp87rFAfVVM9/310x430/bae81712.webp?s=f09271862196707fc6ae8c0c07ad5d55d65e4b73",
+    "addedAt": "2026-12-06T16:35:09.525Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~12.55€, sotto soglia"
+  },
+  {
+    "id": "11112330685",
+    "category": "Console",
+    "title": "Xbox 360 (per ricambi)",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "parola chiave: \"per ricambi\"",
+    "url": "https://www.vinted.it/items/11112330685-xbox-360-per-ricambi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00884_V6T8U12KS54QwgYQWZuJgvVz/310x430/3baa26f1.webp?s=39c30b2f2f9391cfcb9086d490670985e49886e6",
+    "addedAt": "2026-12-06T16:37:13.939Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15.3€, sotto soglia"
+  },
+  {
+    "id": "11112385599",
+    "category": "Console",
+    "title": "Xbox one",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 70% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11112385599-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01f4c_iosKpr5fUhsLSXb6w2AxudpL/310x430/9206fbc5.webp?s=3c3106acc9556c9e8e8468f47b81dd8dfc77867d",
+    "addedAt": "2026-12-06T16:39:18.097Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~27.8€, sotto soglia"
   }
 ]
