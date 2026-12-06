@@ -16405,5 +16405,48 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 300
+  },
+  {
+    "id": "11118478644",
+    "category": "Console",
+    "title": "Xbox one en très bonne état elle fonctionne parfaitement",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11118478644-xbox-one-en-tres-bonne-etat-elle-fonctionne-parfaitement?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0126b_k8b21UTjA6froaM3vJuCJeW8/310x430/e1126aa8.webp?s=30369c8e88c7c0a6ca702d6eade9b93f9872e2f4",
+    "addedAt": "2026-12-06T23:22:13.908Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~16.8€, sotto soglia"
+  },
+  {
+    "id": "11118471921",
+    "category": "Console",
+    "title": "Ventilateur de refroidissement dobe RGB pour PS5",
+    "price": 12,
+    "totalPrice": 13.3,
+    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11118471921-ventilateur-de-refroidissement-dobe-rgb-pour-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00841_3rRhiij77jB9LWz32QwVMTms/310x430/6bbfc71a.webp?s=a9455f98ff5ec05f369da7cca59d34db545c1cff",
+    "addedAt": "2026-12-06T23:22:13.908Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~8.7€, sotto soglia"
+  },
+  {
+    "id": "11118471073",
+    "category": "Console",
+    "title": "Ps5 slim 500gb",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 83% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11118471073-ps5-slim-500gb?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_008d3_8thX3NDQvQC5FbgXHPgioGBP/310x430/aa2fb040.webp?s=8f9e90cd775035d7dbc08a0f45ad6bf33074bb63",
+    "addedAt": "2026-12-06T23:22:13.908Z",
+    "processed": false,
+    "triaged": false
   }
 ]
