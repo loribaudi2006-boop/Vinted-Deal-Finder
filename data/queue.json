@@ -15623,5 +15623,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11104035773",
+    "category": "Console",
+    "title": "Consola Nintendo Switch (solo tablet + Joy-Con derecho)",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11104035773-consola-nintendo-switch-solo-tablet-joy-con-derecho?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01d3b_A5LYvknRtvvMB1zQHkYD7cdW/310x430/ea619ce8.webp?s=49f4db684d8bc3478ac8616899b2994c636e54d1",
+    "addedAt": "2026-12-06T03:14:30.561Z",
+    "processed": false,
+    "triaged": false
   }
 ]
