@@ -1,21 +1,5 @@
 [
   {
-    "id": "11054655661",
-    "category": "Console",
-    "title": "Console Sony Playstation 4 Ps4 Fat",
-    "price": 49,
-    "totalPrice": 52.15,
-    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11054655661-console-sony-playstation-4-ps4-fat?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00cca_yv3c1AXXtsZfuD3BB45aZAJj/310x430/b6b58873.webp?s=22113edd5de4b60d1fcd2b0238e8da4bfccd9755",
-    "addedAt": "2026-12-02T04:40:30.116Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11054743663",
     "category": "Console",
     "title": "Frontal ps5 avengers",
@@ -15650,7 +15634,10 @@
     "url": "https://www.vinted.it/items/11104254080-capa-playstation-5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_01c2f_s3wgmc8RaRa7mHztzhfi3DEx/310x430/0781bcfb.webp?s=0536afae56852258154132d2f5eb86a407795a8e",
     "addedAt": "2026-12-06T04:06:11.471Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
