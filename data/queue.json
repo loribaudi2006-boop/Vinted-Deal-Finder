@@ -1,21 +1,5 @@
 [
   {
-    "id": "11066996959",
-    "category": "Console",
-    "title": "Xbox One",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11066996959-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01d8c_XqCggwrs6g9HU9ALmHoi4t4o/310x430/5d34b262.webp?s=67103ba97e233d7178f391f9308365f6a4f2e8b5",
-    "addedAt": "2026-12-03T02:24:15.443Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11067403662",
     "category": "Console",
     "title": "Playstation 4 Slim com comando",
@@ -16347,7 +16331,10 @@
     "url": "https://www.vinted.it/items/11119477360-ventola-xbox-one-s?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_01741_xd51yn3a6NHC5cpw8qFeNemT/310x430/64f7851a.webp?s=31f296049f1b6568adf7b81431c7ee49dab1255d",
     "addedAt": "2026-12-07T01:59:45.933Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
