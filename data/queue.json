@@ -16336,5 +16336,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11119672186",
+    "category": "Console",
+    "title": "Nintendo switch konsole station",
+    "price": 38,
+    "totalPrice": 40.6,
+    "reason": "prezzo 80% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11119672186-nintendo-switch-konsole-station?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_016d8_JsxNJjUhH6pGq1yRugLPXr5F/310x430/e60280c3.webp?s=2ee949fcdb1926889e525399cb5abab3f67084d9",
+    "addedAt": "2026-12-07T02:37:05.513Z",
+    "processed": false,
+    "triaged": false
   }
 ]
