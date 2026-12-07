@@ -17089,5 +17089,35 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 32.3
+  },
+  {
+    "id": "11129729900",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11129729900-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_009d4_M4LugaynuBPhvdQdZqBfuaU6/310x430/e3d3106d.webp?s=06e232eff77612d6fca038ae985fff03e5274fb6",
+    "addedAt": "2026-12-07T20:23:31.747Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~30.05€, sotto soglia"
+  },
+  {
+    "id": "11129721701",
+    "category": "Console",
+    "title": "Xbox one",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "prezzo 75% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11129721701-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_025a5_Au4aAwnb9TcaHYp9kv5D1eXk/310x430/b091d2a9.webp?s=0f118953b4181dfe2e822486fcc841363e350f2f",
+    "addedAt": "2026-12-07T20:23:31.747Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25.05€, sotto soglia"
   }
 ]
