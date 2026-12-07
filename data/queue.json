@@ -1,21 +1,5 @@
 [
   {
-    "id": "11067403662",
-    "category": "Console",
-    "title": "Playstation 4 Slim com comando",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11067403662-playstation-4-slim-com-comando?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_00a61_kthTUdG5VkHE1gCCMvAU3WgQ/310x430/738b0d67.webp?s=d41745021e9fcbfb54dc241e5e3895eafdf8af24",
-    "addedAt": "2026-12-03T04:03:33.276Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11067718746",
     "category": "Console",
     "title": "CERCO Playstation 5",
@@ -16363,7 +16347,10 @@
     "url": "https://www.vinted.it/items/11119900721-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00416_Q9FTQfAKg1Rx28yoEJ6hMUQ4/310x430/de28dc1f.webp?s=90d36d916d3682fe95c478997261ade354a6c8cc",
     "addedAt": "2026-12-07T03:24:46.806Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
