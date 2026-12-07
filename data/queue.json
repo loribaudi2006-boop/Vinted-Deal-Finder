@@ -17026,5 +17026,38 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~25.05€, sotto soglia"
+  },
+  {
+    "id": "11128930678",
+    "category": "Console",
+    "title": "Cover PS5 slim / pro a tema GTA VI",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 96% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11128930678-cover-ps5-slim-pro-a-tema-gta-vi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_009d4_utGrBXkJKQyeuypVXrMGPrFk/310x430/091adb90.webp?s=f26b37c890896cc82fe13e033a68ac8321ba2422",
+    "addedAt": "2026-12-07T19:27:31.526Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~6.55€, sotto soglia"
+  },
+  {
+    "id": "11128964968",
+    "category": "Console",
+    "title": "PlayStation 4 (prima versione)",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11128964968-playstation-4-prima-versione?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00c87_inrNGYrCqqPeQPnWyiAhqJ8S/310x430/9b73b829.webp?s=8c729514a79bd02aa23eff7d97fa233fbd7a97cc",
+    "addedAt": "2026-12-07T19:29:35.679Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n1\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlayStation 4 (prima versione)\nSatisfactory·PlayStation·Uploaded just now\n\n€50.00\n\n€53.20incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nSatisfactory\nUploaded\nJust now\nPrima versione di Ps4 in condizioni discrete, solo la scocca è graffiata e il resto è perfettamente funzionante, pulita recentemente con cambio di pasta termica incluso. Assieme ad essa all'interno è presente il CD di Fifa 22 altrettanto funzionante e sono inclusi due controller funzionanti, con qualche difetto sempre e solo alla scocca e i due cavi di base, quello di alimentazione e l'HDMI. Nulla è acquistabile separatamente, vendo per inutilizzo.\n... more\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nmatiocx\n14\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 4 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n\nOriginal Marines\n\n7 years / 122 cm · Very good\n\n€30.00\n€32.20\nincl.\n25\n\n\"Gulliver's Travels\" di Jonathan Swift\n\nNew without tags\n\n€3.00\n€3.85\nincl.\n10\n\nAlesya\n\n38 · Very good\n\n€10.00\n€11.20\nincl.\n1\n\nThe Adventure of Dai. Dragon Quest (Vol. 1) ITA - Riku Sanjo\n\nVery good\n\n€2.00\n€2.80\nincl.\n\nBarrus\n\nNew without tags\n\n€7.00\n€8.05\nincl.\n20\n\nStivali\n\n38 · New without tags\n\n€15.00\n€16.45\nincl.\n8\n\nMiss Kobayashi's Dragon Maid Vol. 1 Ediz. variant - Coolkyoushinjya\n\nNew without tags\n\n€2.00\n€2.80\nincl.\n9\n\n\"The Strange Case of Dr Jekyll and Mr Hyde\" di R.L. Stevenson (Macmillan Collector's Library)\n\nGood\n\n€3.00\n€3.85\nincl.\n\n\"Cittadini e cittadine oggi\" libro educazione civica\n\nVery good\n\n€4.00\n€4.90\nincl.\n\n\"Per filo e per segno\" libro di grammatica\n\nVery good\n\n€10.00\n€11.20\nincl.\n\nRurouni Kenshin Vol. 1 Perfect Edition ITA - Nobuhiro Watsuki\n\nGood\n\n€3.00\n€3.85\nincl.\n\nAd Trend\n\nGood\n\n€50.00\n€53.20\nincl.\n\nNum",
+    "geminiFault": "Scocca graffiata sia sulla console che sui controller",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 45
   }
 ]
