@@ -1,20 +1,5 @@
 [
   {
-    "id": "11067836635",
-    "category": "Console",
-    "title": "Switch nouvelle jamais utilisé",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11067836635-switch-nouvelle-jamais-utilise?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_01d11_Ue5JxmUBQ8G6UD7Kp7NXSjyD/310x430/ba208a95.webp?s=94d0afd6ca815fb2b5c7bac6d9fab1c5bf91f7ae",
-    "addedAt": "2026-12-03T06:35:11.040Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
     "id": "11067897389",
     "category": "Console",
     "title": "Fast & furious crossroads jeu Xbox one",
@@ -16315,7 +16300,10 @@
     "url": "https://www.vinted.it/items/11120407781-carton-vide-ps5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_01cf9_BodV7q1GBMZqvjXG7NZjrp8n/310x430/19493a69.webp?s=4a068b2cc9cbb2fc11b94756800354b1b6208b79",
     "addedAt": "2026-12-07T06:09:03.355Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
