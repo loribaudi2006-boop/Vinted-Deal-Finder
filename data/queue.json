@@ -1,21 +1,5 @@
 [
   {
-    "id": "11067758777",
-    "category": "Console",
-    "title": "Vend ps4",
-    "price": 40,
-    "totalPrice": 42.7,
-    "reason": "prezzo 69% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11067758777-vend-ps4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_0096f_E5hKQERPawbT2STqG2DF7rsL/310x430/92946f51.webp?s=475cbf8f039446b3de9c2d9a94252aa9de48497c",
-    "addedAt": "2026-12-03T06:07:46.559Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11067804890",
     "category": "Console",
     "title": "Xbox One avec manette et câble",
@@ -16347,6 +16331,19 @@
     "url": "https://www.vinted.it/items/11120375979-nintendo-switch-hs-pour-pieces-ou-reparation?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_022aa_WaA34hjBgsUcMvR1Y1v9ot4k/310x430/96b10d10.webp?s=1d15a2d9afa0e08b1fb0c4c377b45c00e6f23130",
     "addedAt": "2026-12-07T05:58:42.689Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11120407781",
+    "category": "Console",
+    "title": "Carton vide ps5",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 92% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11120407781-carton-vide-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01cf9_BodV7q1GBMZqvjXG7NZjrp8n/310x430/19493a69.webp?s=4a068b2cc9cbb2fc11b94756800354b1b6208b79",
+    "addedAt": "2026-12-07T06:09:03.355Z",
     "processed": false,
     "triaged": false
   }
