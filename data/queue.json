@@ -16272,5 +16272,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.3
+  },
+  {
+    "id": "11121485837",
+    "category": "Console",
+    "title": "Xbox one",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11121485837-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00610_Chto2rNmD2VQRnSTBkGTWRrJ/310x430/5f6c15f9.webp?s=60421b7a78c6a4d4b2f362cde4228b35f1260f74",
+    "addedAt": "2026-12-07T09:40:16.700Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~20.8€, sotto soglia"
   }
 ]
