@@ -1,20 +1,5 @@
 [
   {
-    "id": "11077751475",
-    "category": "Console",
-    "title": "Console Xbox One Loose",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11077751475-console-xbox-one-loose?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_01004_RFx9ZzqXZFMVeT66D33CURb8/310x430/73d40769.webp?s=f2289c0d66223281e8c0b1154584761b4d47557f",
-    "addedAt": "2026-12-03T22:10:33.034Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~15€, sotto soglia"
-  },
-  {
     "id": "11077840168",
     "category": "Console",
     "title": "PS4 + Controller",
@@ -16992,7 +16977,12 @@
     "url": "https://www.vinted.it/items/11130707234-ps5-standard?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_00adc_xAfAy4pYxYo4LPFhetYpEren/310x430/78ec62cc.webp?s=85cf5648170b769bd2de60ac7f0b695b4a01314b",
     "addedAt": "2026-12-07T22:02:58.251Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n6\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPs5 Standard\nVery good·PlayStation·Uploaded 24 min ago\n\n€1.00\n\n€1.75incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 5\nCondition\nVery good\nUploaded\n24 min ago\nEnvoi rapide et soigné sous 24h 📦\nÉtat comme neuf ✅\nContacter moi au 06 41 40 16 66 ✉️\nEnvoyez un message avant d’acheter ‼️\nN’hésitez pas si vous avez des questions ☺️\nArticle authentique 👍🏼\nTous les câbles, ainsi que la manette sont présents\naucun bug ni problème n’est présent ni sur la manette ni sur la console\nFC 27 est vendu avec\nJ’ai égaré le ticket de caisse\n... more\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nrom_r7\n0\nLast seen 33 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": true,
+    "geminiRoughMargin": 345
   }
 ]
