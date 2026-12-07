@@ -1,37 +1,5 @@
 [
   {
-    "id": "11067804890",
-    "category": "Console",
-    "title": "Xbox One avec manette et câble",
-    "price": 35,
-    "totalPrice": 37.45,
-    "reason": "prezzo 65% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11067804890-xbox-one-avec-manette-et-cable?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_026bf_sstJ1VTG98ev5mDaYAXCbFNx/310x430/c6d9a7eb.webp?s=4b41d69b96a3ea03369a95e41c1509d3dc841a2a",
-    "addedAt": "2026-12-03T06:22:44.968Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
-    "id": "11067814270",
-    "category": "Console",
-    "title": "Switch nouvelle jamais utilisé",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11067814270-switch-nouvelle-jamais-utilise?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_01362_EPUYwbwphyVGJWX6qC32Mcg1/310x430/9265a702.webp?s=4579fa9a385efd6fa3bd3dcc9fe7ff3963bdaa4b",
-    "addedAt": "2026-12-03T06:26:54.101Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11067836635",
     "category": "Console",
     "title": "Switch nouvelle jamais utilisé",
@@ -16331,8 +16299,11 @@
     "url": "https://www.vinted.it/items/11120375979-nintendo-switch-hs-pour-pieces-ou-reparation?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_022aa_WaA34hjBgsUcMvR1Y1v9ot4k/310x430/96b10d10.webp?s=1d15a2d9afa0e08b1fb0c4c377b45c00e6f23130",
     "addedAt": "2026-12-07T05:58:42.689Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11120407781",
