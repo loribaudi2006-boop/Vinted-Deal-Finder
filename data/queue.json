@@ -1,21 +1,5 @@
 [
   {
-    "id": "11066882972",
-    "category": "Console",
-    "title": "Scatola ps5",
-    "price": 30,
-    "totalPrice": 32.2,
-    "reason": "prezzo 92% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11066882972-scatola-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_01539_z7dsrAvvG3nS1Efn9gGcswpp/310x430/2c8e4f51.webp?s=166fb2ff01a51069921fda85bbcf98f733844fc6",
-    "addedAt": "2026-12-03T02:01:30.575Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11066953185",
     "category": "Console",
     "title": "Xbox One",
@@ -16363,6 +16347,22 @@
     "url": "https://www.vinted.it/items/11119324488-nintendo-switch-bien-lire?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_01f0a_m9z1DP9mou4VA6Uu5do57vvo/310x430/644163ed.webp?s=f0fb433852fcbe3fbcff232a82389b341d2db392",
     "addedAt": "2026-12-07T01:32:49.878Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11119477360",
+    "category": "Console",
+    "title": "Ventola Xbox One s",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 90% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11119477360-ventola-xbox-one-s?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01741_xd51yn3a6NHC5cpw8qFeNemT/310x430/64f7851a.webp?s=31f296049f1b6568adf7b81431c7ee49dab1255d",
+    "addedAt": "2026-12-07T01:59:45.933Z",
     "processed": false,
     "triaged": false
   }
