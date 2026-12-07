@@ -1,23 +1,5 @@
 [
   {
-    "id": "11077840168",
-    "category": "Console",
-    "title": "PS4 + Controller",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11077840168-ps4-controller?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_00fe3_MucLW3D9nNy2FXpByFG1A6xZ/310x430/ea35bc32.webp?s=49e935338831ee4b78df607ed58a4a4a83b80146",
-    "addedAt": "2026-12-03T22:20:53.325Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n2\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPS4 + Controller\nGood·PlayStation·Uploaded a minute ago\n\n€50.00\n\n€53.20incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\na minute ago\nPlayStation 4 funzionante con controller e cavi.\nLa console legge i dischi solo se posizionata in verticale (probabilmente la testina interna é stata spostata un po'), per il resto funziona perfettamente.\n... more\nShipping\nfrom €5.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\namidrip\n100\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 22 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n7\n\nWall E\n\nVery good\n\n€3.00\n€3.85\nincl.\n\nMarcovaldo\n\nGood\n\n€2.00\n€2.80\nincl.\n\nIl giardino segreto - Frances Hodgson Burnett\n\nGood\n\n€2.00\n€2.80\nincl.\n3\n\nIl fantasma del villino - Beatrice Solinas Donghi\n\nGood\n\n€3.00\n€3.85\nincl.\n\nBanda nera - tutto per una foto\n\nGood\n\n€5.00\n€5.95\nincl.\n\nL'amico ritrovato + Arrivederci ragazzi\n\nGood\n\n€5.00\n€5.95\nincl.\n1\n\nSnowboarding (PS1)\n\nVery good\n\n€5.00\n€5.95\nincl.\n3\n\nNaruto Shippuden Ultimate Ninja Storm Generations + Ninja Storm 4\n\nVery good\n\n€6.00\n€7.00\nincl.\n1\n\nDead Island (Solo disco)\n\nVery good\n\n€2.00\n€2.80\nincl.\n1\n\nSlam Dunk Vol. 1\n\nVery good\n\n€3.00\n€3.85\nincl.\n1\n\nSims 2 (PSP)\n\nVery good\n\n€2.50\n€3.33\nincl.\n\nTokyo Revengers 1-11\n\nVery good\n\n€20.00\n€21.70\nincl.\n2\n\nDestiny (PS4)\n\nVery good\n\n€3.00\n€3.85\nincl.\n4\n\nFifa 15 (Xbox 360)\n\nVery good\n\n€3.00\n€3.85\nincl.\n\nKinect adventures! (Xbox360)\n\nVery good\n\n€3.00\n€3.85\nincl.\n4\n\nTitanfall (Xbox 360)\n\nVery good\n\n€4.00\n€4.90\nincl.\n\nFifa 13 (PS3)\n\nVery good\n\n€3.00\n€3.85\nincl.\n\nFifa 19 (Xbox One)\n\nVery good\n\n€3.00\n€3.85\nincl.\n1\n\nWii Fit\n\nVery good\n\n€3.00\n€3.85\nincl.\n\nFifa 21 (Xbox One)\n\nVery good\n\n€3.00\n€3.85\ninc",
-    "geminiFault": "La console legge i dischi solo se posizionata in verticale (problema alla testina del lettore)",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 36.8
-  },
-  {
     "id": "11077863093",
     "category": "Console",
     "title": "Nintendo Switch Lite",
@@ -16984,5 +16966,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 345
+  },
+  {
+    "id": "11131054560",
+    "category": "Console",
+    "title": "Alimentation xbox one Microsoft officiel",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "prezzo 75% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11131054560-alimentation-xbox-one-microsoft-officiel?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0047e_pWncuijW2EetAQUhTmjxx4NN/310x430/7ceadc23.webp?s=0b5fbe98be1ff56c43d46ccb8d4e97ffa87c6c63",
+    "addedAt": "2026-12-07T22:13:19.099Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-4.95€, sotto soglia"
   }
 ]
