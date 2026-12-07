@@ -1,20 +1,5 @@
 [
   {
-    "id": "11068100866",
-    "category": "Console",
-    "title": "Playstation 4",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11068100866-playstation-4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00373_y1krJt1CJQT7XRzPrJc2nxAW/310x430/055c3524.webp?s=6894591dd27a2c90cf5782da71265bcdce33fd50",
-    "addedAt": "2026-12-03T07:42:26.609Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~26.3€, sotto soglia"
-  },
-  {
     "id": "11068132591",
     "category": "Console",
     "title": "Base PS4",
@@ -16317,5 +16302,20 @@
     "geminiFault": "Non si accende dopo una caduta, coque posteriore aperta, non funziona",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.3
+  },
+  {
+    "id": "11120740311",
+    "category": "Console",
+    "title": "Nintendo switch 2 - Pareja Volantes Joy-Con",
+    "price": 8.99,
+    "totalPrice": 10.14,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11120740311-nintendo-switch-2-pareja-volantes-joy-con?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_014b6_zAt2cVmDRrQ1nR6iZQX79edz/310x430/ab775fd4.webp?s=91fa9dbb2862d6d1098f0ee48531f42bea0fddba",
+    "addedAt": "2026-12-07T07:48:28.713Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-0.14€, sotto soglia"
   }
 ]
