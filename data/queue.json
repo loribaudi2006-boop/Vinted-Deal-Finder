@@ -1,20 +1,5 @@
 [
   {
-    "id": "11071264732",
-    "category": "Console",
-    "title": "Console Xbox One con cavi e alimentatore",
-    "price": 48,
-    "totalPrice": 51.1,
-    "reason": "prezzo 52% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11071264732-console-xbox-one-con-cavi-e-alimentatore?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_016bc_RhmESiWoJ6dS8farFXNFGXHy/310x430/1dc14c44.webp?s=610dd0cc5be36ad6e1f74a2c74b782f65622ce9a",
-    "addedAt": "2026-12-03T13:29:29.023Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~23.9€, sotto soglia"
-  },
-  {
     "id": "11071371931",
     "category": "Console",
     "title": "PS4 con hard disk da 512 Gb.",
@@ -16445,8 +16430,10 @@
     "url": "https://www.vinted.it/items/11123957034-playstation-4-5-giochi?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_001b8_ME5qvMzCBtZ845N69AYMfK9Q/310x430/f977ec10.webp?s=0387a4eb1366500f5308987c765b6bd2caf765d6",
     "addedAt": "2026-12-07T13:24:04.107Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25€, sotto soglia"
   },
   {
     "id": "11123943354",
@@ -16458,7 +16445,60 @@
     "url": "https://www.vinted.it/items/11123943354-ps3-guasta?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_026c2_Trgzhu3sMRxzhH97gk7XVYo1/310x430/2edaacfd.webp?s=beba2b576262ab96c55df140fa8ce8ef0dd1d3e8",
     "addedAt": "2026-12-07T13:24:04.107Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPs3 guasta\nSatisfactory·PlayStation·Uploaded 2 min ago\n\n€20.00\n\n€21.70incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 3\nCondition\nSatisfactory\nUploaded\n2 min ago\nPs3 slim modello CECH-2004A: si accende e si spegne subito, emettendo tre bip e luce rossa lampeggiante. Power supply e ventola funzionanti, testate su un'altra console.\nController modello CECHZC1E, la batteria non funziona e allo stick destro manca un pezzo di plastica\n... more\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nalessiov527\n9\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 9 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "YLOD (si accende e si spegne subito, tre bip e luce rossa lampeggiante); controller con batteria esausta e stick destro danneggiato",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 38.3
+  },
+  {
+    "id": "11123997910",
+    "category": "Console",
+    "title": "Xbox one limited ed",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11123997910-xbox-one-limited-ed?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00405_y2MbUz2Aok3kx2GpffXhFewk/310x430/1610fcab.webp?s=3c0355ff11cfac04a39d948279357a3243c84f32",
+    "addedAt": "2026-12-07T13:28:11.969Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25€, sotto soglia"
+  },
+  {
+    "id": "11124025310",
+    "category": "Console",
+    "title": "PS4 500gb + Joystick + Giochi",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11124025310-ps4-500gb-joystick-giochi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_015a2_SKnE8s8FR2u9Tw97UzXa6Bs1/310x430/b1ad7e27.webp?s=4a480406e5764e8135d8b0e9952fbbc4ddab0a29",
+    "addedAt": "2026-12-07T13:30:16.056Z",
     "processed": false,
-    "triaged": false
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\n+ 3\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPS4 500gb + Joystick + Giochi\nVery good·PlayStation·Uploaded a minute ago\n\n€60.00\n\n€63.70incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nVery good\nUploaded\na minute ago\nCome da titolo vendo lotto composto da:\n\n- PlayStation 4 500gb\n- Joystick originale Sony\n- 4 giochi per PS4\n- Cavo di alimentazione\n\nSu richiesta posso includere nel lotto anche un cavo HDMI.\n\nLa console presenta solo qualche graffio superficiale ma funziona perfettamente ed è in ottime condizioni.\n\nLa spedizione sarà rapida e ben protetta.\n\nContattatemi per ulteriori informazioni.\n... more\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nalessandro_0677\n320\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 22 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "graffi superficiali",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 56.3
+  },
+  {
+    "id": "11124051807",
+    "category": "Console",
+    "title": "Ps4 noire",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11124051807-ps4-noire?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_01d3c_LuoLAv45ff5UgDs5zP6gis5E/310x430/bc8454f3.webp?s=d12f617c9c1d0bfecc5770bd2267085d06b31fb5",
+    "addedAt": "2026-12-07T13:32:19.995Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
