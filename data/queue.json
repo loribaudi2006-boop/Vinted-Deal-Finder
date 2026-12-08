@@ -16888,5 +16888,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-10€, sotto soglia"
+  },
+  {
+    "id": "11133727948",
+    "category": "Console",
+    "title": "Boîte de switch",
+    "price": 19,
+    "totalPrice": 20.65,
+    "reason": "prezzo 90% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11133727948-boite-de-switch-edition-animal-crossing?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_0253e_3xaiRyaR75V9nkBhaK3rxABY/310x430/001b9543.webp?s=c73267a3a3dfddc02ef39435dffb9561bb3c1e18",
+    "addedAt": "2026-12-08T07:31:08.834Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-8.15€, sotto soglia"
   }
 ]
