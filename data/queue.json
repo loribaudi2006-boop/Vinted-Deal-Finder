@@ -16840,5 +16840,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11132701665",
+    "category": "Console",
+    "title": "PS5 pro + 6 jeux + 2 manettes + support recharge",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11132701665-ps5-pro-6-jeux-2-manettes-support-recharge?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00c25_3HmSEprc1RguZfc4udW3xJh4/310x430/f841157b.webp?s=2cfde1ad19c95129c7c88c765981bcdfecd50055",
+    "addedAt": "2026-12-08T02:34:15.954Z",
+    "processed": false,
+    "triaged": false
   }
 ]
