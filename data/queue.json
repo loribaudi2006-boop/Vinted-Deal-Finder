@@ -1,20 +1,5 @@
 [
   {
-    "id": "11080132853",
-    "category": "Console",
-    "title": "Xbox One",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11080132853-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_011fe_6ymWtDMRuheqCUYge2hXVUMb/310x430/93faa0a6.webp?s=201658b0bc4ff40d974135b62cd9003a19c9ba30",
-    "addedAt": "2026-12-04T07:06:19.321Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~16.8€, sotto soglia"
-  },
-  {
     "id": "11080233871",
     "category": "Console",
     "title": "PlayStation 4 PS4 non funzionante – Per ricambi o riparazione",
@@ -16888,5 +16873,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11133651019",
+    "category": "Console",
+    "title": "Supporto da parete progettato su misura per PlayStation 5 Slim versione con lettore disco",
+    "price": 22,
+    "totalPrice": 23.8,
+    "reason": "prezzo 94% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11133651019-supporto-da-parete-progettato-su-misura-per-playstation-5-slim-versione-con-lettore-disco?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_018f5_WEi5EfVhf5kLxnE5rSNFAuzR/310x430/d0a59887.webp?s=41e9cb88f1a29aed7168ca753241e20b18bdcd4d",
+    "addedAt": "2026-12-08T07:12:34.235Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-10€, sotto soglia"
   }
 ]
