@@ -16868,8 +16868,11 @@
     "url": "https://www.vinted.it/items/11133511720-nitendo-switch-konsole?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_0223b_BieVGc1kmHpoCst5E1CjiGMa/310x430/99fd9af3.webp?s=7269915e9ea011c28a4d2f597d2d0bfcd7b9a703",
     "addedAt": "2026-12-08T06:29:12.032Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11133523016",
@@ -16881,7 +16884,9 @@
     "url": "https://www.vinted.it/items/11133523016-nitendo-switch-konsole?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_016e2_8PAgUsCJ2QU2VhXNqXBwdjEx/310x430/70053529.webp?s=3df545c6969e08212ad2d6611a030938003d9cc9",
     "addedAt": "2026-12-08T06:31:15.750Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
