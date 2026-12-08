@@ -16835,8 +16835,11 @@
     "url": "https://www.vinted.it/items/11132217598-suporte-horizontal-ps5-fat-standard?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_005e9_PzAb2c865o9bWzWtDtSMTT8m/310x430/4edcba38.webp?s=c09913824cea7fd5396d3a0fee0ba92924df62e2",
     "addedAt": "2026-12-08T01:05:29.754Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11132256868",
@@ -16848,7 +16851,10 @@
     "url": "https://www.vinted.it/items/11132256868-ps4-slim?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_01b96_pUu1iyegW6nDjjsA3qtfGQYZ/310x430/42f1ec0e.webp?s=194ee3554f7ff6c11c53f286bdce0b863c2bbde8",
     "addedAt": "2026-12-08T01:11:41.790Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
