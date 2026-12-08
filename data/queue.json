@@ -17560,5 +17560,38 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 56.8
+  },
+  {
+    "id": "11144306131",
+    "category": "Console",
+    "title": "Alimentation Microsoft original xbox one",
+    "price": 28,
+    "totalPrice": 30.1,
+    "reason": "prezzo 72% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11144306131-alimentation-microsoft-original-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00ad5_QDWdHCJhe6WEpzykU5XGbcND/310x430/bfad25bd.webp?s=ccc49ab6c49e72ebce3d7d45cbe615ee0d139952",
+    "addedAt": "2026-12-08T22:20:09.906Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-10.1€, sotto soglia"
+  },
+  {
+    "id": "11144299104",
+    "category": "Console",
+    "title": "PS5 extra esition vaselline",
+    "price": 59.99,
+    "totalPrice": 63.69,
+    "reason": "prezzo 84% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11144299104-ps5-extra-esition-vaselline?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_007ed_tk14PabKwsdhLDVCA7Gk68Vb/310x430/e58e08c2.webp?s=7f19daeedfedfa99e37527069d1fd3a85133a488",
+    "addedAt": "2026-12-08T22:20:09.906Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n1\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPS5 extra esition vaselline\nVery good·PlayStation·Uploaded 2 min ago\n\n€59.99\n\n€63.69incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 5\nCondition\nVery good\nUploaded\n2 min ago\nVendo PS5 Slim com leitor de discos, cor branca, a funcionar a 100%.\n\nEstado: usada, com alguns riscos de uso visíveis nas fotos. Nada que afete o funcionamento, só mesmo marcas estéticas de uso normal.\n\nInclui:\n- Consola PS5 Slim com leitor de discos\n- Cabo de alimentação\n- Cabo HDMI\n\nQualquer dúvida é só perguntar!\nEnvio rápido e bem embalado.\nAdesivos removiveis\n... more\nShipping\nfrom €6.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nrodrigo_garces\n0\nLast seen 25 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n\nPlayStation\n\nVery good\n\n€650.00\n€683.20\nincl.\n\nPlayStation\n\nVery good\n\n€300.00\n€315.70\nincl.\n2\n\nPlayStation\n\nVery good\n\n€350.00\n€368.20\nincl.\n4\n\nPlayStation\n\nVery good\n\n€299.99\n€315.69\nincl.\n\nPlayStation\n\nVery good\n\n€730.00\n€767.20\nincl.\n2\n\nPlayStation\n\nVery good\n\n€500.00\n€525.70\nincl.\n1\n\nPlayStation\n\nVery good\n\n€310.00\n€326.20\nincl.\n\nPlayStation\n\nVery good\n\n€900.00\n€945.70\nincl.\n5\n\nPlayStation\n\nVery good\n\n€319.99\n€336.69\nincl.\n\nPlayStation\n\nVery good\n\n€1200.00\n€1260.70\nincl.\n11\n\nPlayStation\n\nVery good\n\n€250.00\n€263.20\nincl.\n5\n\nPlayStation\n\nVery good\n\n€280.00\n€294.70\nincl.\n\nPlayStation\n\nVery good\n\n€1000.00\n€1050.70\nincl.\n5\n\nPlayStation\n\nVery good\n\n€1.00\n€1.75\nincl.\n7\n\nPlayStation\n\nVery good\n\n€400.00\n€420.70\nincl.\n1\n\nPlayStation\n\nVery good\n\n€800.00\n€840.70\nincl.\n\nPlayStation\n\nVery good\n\n€850.00\n€893.20\nincl.\n3\n\nPlayStation\n\nVery good\n\n€600.00\n€630.70\nincl.\n\nPlayStation\n\nVery good\n\n€780.00\n€819.70\nincl.\n1\n\nPlayStation\n\nVery good\n\n€180.00\n€189.70\nincl.\n\nPlayStation\n\nVery good\n\n€730.00\n€767.20\nincl.\n\nPlayStation\n\nVery good\n\n€700.00\n€7",
+    "geminiFault": "alcuni rischi di uso visibili nelle foto, marche estetiche di uso normal",
+    "geminiBaitPriceSuspected": true,
+    "geminiRoughMargin": 270
   }
 ]
