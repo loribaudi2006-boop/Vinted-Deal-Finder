@@ -1,20 +1,5 @@
 [
   {
-    "id": "11089087446",
-    "category": "Console",
-    "title": "Xbox one",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11089087446-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_01fe6_oVDqNZ1Ws5wDnUBtur2KeBfQ/310x430/0f7f9574.webp?s=d2975ac9b1912233f61507a8232823eeaea4b514",
-    "addedAt": "2026-12-04T21:39:35.464Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
     "id": "11089134650",
     "category": "Console",
     "title": "Switch controller set",
@@ -17497,5 +17482,35 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 51.55
+  },
+  {
+    "id": "11143901795",
+    "category": "Console",
+    "title": "Play 4 bonne état a vendre car mon fils a  une ps5 et il ne s en sert plus !!",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 83% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11143901795-play-4-bonne-etat-a-vendre-car-mon-fils-a-une-ps5-et-il-ne-s-en-sert-plus?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_006fc_yCD4XgjeZUxxTmfDpwHZWHjw/310x430/2cfb908f.webp?s=5f39cf9ef9e1e7309481a9f1928c547e133ca794",
+    "addedAt": "2026-12-08T21:39:05.152Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~30.05€, sotto soglia"
+  },
+  {
+    "id": "11143829079",
+    "category": "Console",
+    "title": "protezioni nintendo switch lite",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11143829079-protezioni-nintendo-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00ebf_iHBPU3gNMFkKAamy5FPkbgtu/310x430/3c8799f2.webp?s=11b7ec7db0cd38c9c635fb22c694388429a76a1f",
+    "addedAt": "2026-12-08T21:39:05.153Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-6.7€, sotto soglia"
   }
 ]
