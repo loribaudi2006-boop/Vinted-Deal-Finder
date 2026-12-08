@@ -1,20 +1,5 @@
 [
   {
-    "id": "11087408120",
-    "category": "Console",
-    "title": "Ventilateur xbox one",
-    "price": 5,
-    "totalPrice": 5.95,
-    "reason": "prezzo 95% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11087408120-ventilateur-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_01ac4_B5QLFadFtadaMWhEMB9dmoVP/310x430/1a02a60e.webp?s=c42119d51906f662cd24b720f507f57780e2b9b1",
-    "addedAt": "2026-12-04T19:09:49.875Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~6.05€, sotto soglia"
-  },
-  {
     "id": "11087506753",
     "category": "Console",
     "title": "Nintendo Game Boy Classic DMG-01 Grigio Schermo con Linee Non Funzionante",
@@ -17172,8 +17157,10 @@
     "url": "https://www.vinted.it/items/11141734034-xbox-one?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_00cbb_DnKZjZWuV3p1bbVxaakPHErM/310x430/9129bb0c.webp?s=3e01e8e1a5b32939cf1f5a287fb8153761e7813d",
     "addedAt": "2026-12-08T18:59:39.209Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~12.55€, sotto soglia"
   },
   {
     "id": "11141714806",
@@ -17207,5 +17194,71 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11141803340",
+    "category": "Console",
+    "title": "Playstation 4",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11141803340-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_008a3_6mTM8cBjDedEeWeRZEepvsgP/310x430/80820243.webp?s=fffa88a10996aef847209b56c9ff53d3b492a83e",
+    "addedAt": "2026-12-08T19:04:49.656Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n2\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlaystation 4\nGood·PlayStation·Uploaded a minute ago\n\n€60.00\n\n€63.70incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\na minute ago\nVendo in buone condizioni questa playstation 4 funzionante. Presenti evidenti segni di usura dato dal fatto che è stata utilizzata parecchie volte. La playstation è stata, ovviamente, formattata. Prezzo trattabile e per info, contattatemi!\n... more\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nfrancydbl\n4\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 22 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n\nadidas\n\nSatisfactory\n\n€1.75\n€2.54\nincl.\n\nUniversal\n\nVery good\n\n€15.00\n€16.45\nincl.\n\nGoogle\n\nVery good\n\n€15.00\n€16.45\nincl.\n\nSMOG\n\nS · Good\n\n€7.00\n€8.05\nincl.\n\nHip Hop\n\n30–38 mm · Good\n\n€20.00\n€21.70\nincl.\n\nCanon\n\nVery good\n\n€20.00\n€21.70\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "evidenti segni di usura",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 36.3
+  },
+  {
+    "id": "11141801102",
+    "category": "Console",
+    "title": "PlayStation 4 + GTA5",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11141801102-playstation-4-gta5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_009a3_iZ7WjCn6sAksc7SuLco6gGzy/310x430/21a2309b.webp?s=136416ba9ba77bb98ddafada6db080d172799b8e",
+    "addedAt": "2026-12-08T19:04:49.656Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n2\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlayStation 4 + GTA5\nGood·PlayStation·Uploaded 5 min ago\n\n€65.00\n\n€68.95incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\n5 min ago\nVendo PlayStation 4 funzionante con due joystick + GTA5. Il joystick che si vede in foto in alto (quello wireless) purtroppo non si accende. L’altro con cavo invece funziona perfettamente. Vendo senza scatola originale.\n... more\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nfrancodie\n4\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 16 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n1\n\nPlayStation\n\nGood\n\n€110.00\n€116.20\nincl.\n6\n\nPlayStation\n\nGood\n\n€60.00\n€63.70\nincl.\n1\n\nPlayStation\n\nGood\n\n€130.00\n€137.20\nincl.\n1\n\nPlayStation\n\nGood\n\n€150.00\n€158.20\nincl.\n1\n\nPlayStation\n\nGood\n\n€85.00\n€89.95\nincl.\n2\n\nPlayStation\n\nGood\n\n€140.00\n€147.70\nincl.\n\nPlayStation\n\nGood\n\n€120.00\n€126.70\nincl.\n3\n\nPlayStation\n\nGood\n\n€110.00\n€116.20\nincl.\n9\n\nPlayStation\n\nGood\n\n€75.00\n€79.45\nincl.\n1\n\nPlayStation\n\nGood\n\n€140.00\n€147.70\nincl.\n5\n\nPlayStation\n\nGood\n\n€45.00\n€47.95\nincl.\n\nPlayStation\n\nGood\n\n€120.00\n€126.70\nincl.\n\nPlayStation\n\nGood\n\n€150.00\n€158.20\nincl.\n\nPlayStation\n\nGood\n\n€170.00\n€179.20\nincl.\n\nPlayStation\n\nGood\n\n€162.00\n€170.80\nincl.\n\nPlayStation\n\nGood\n\n€100.00\n€105.70\nincl.\n1\n\nPlayStation\n\nGood\n\n€170.00\n€179.20\nincl.\n\nPlayStation\n\nGood\n\n€5.00\n€5.95\nincl.\n\nPlayStation\n\nGood\n\n€210.00\n€221.20\nincl.\n2\n\nPlayStation\n\nGood\n\n€85.00\n€89.95\nincl.\n\nPlayStation\n\nGood\n\n€97.00\n€102.55\nincl.\n\nPlayStation\n\nGood\n\n€149.00\n€157.15\nincl.\n\nPlayStation\n\nGood\n\n€139.00\n€146.65\nincl.\n1\n\nPlayStation\n\nGood\n\n€185.00\n€194.95\nincl.\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nIn",
+    "geminiFault": "Un joystick wireless non si accende",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 45
+  },
+  {
+    "id": "11141831933",
+    "category": "Console",
+    "title": "Supporto cuffie ps5 slim",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11141831933-supporto-cuffie-ps5-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_019aa_HCwQiWiMZbFcR7mCQGHZ4gXB/310x430/e222282d.webp?s=940b7dac5df3f77bfa3555b4b13e93f54732b446",
+    "addedAt": "2026-12-08T19:06:53.504Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.8€, sotto soglia"
+  },
+  {
+    "id": "11141854731",
+    "category": "Console",
+    "title": "Boite Vide Switch 1",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11141854731-boite-vide-switch-1?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_010e9_rECzZQLBsnv6EWJiWPg58Ufe/310x430/68807625.webp?s=5971bf4aa23db21a3c2b1c995a2acda91f6aa268",
+    "addedAt": "2026-12-08T19:08:56.942Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-6€, sotto soglia"
   }
 ]
