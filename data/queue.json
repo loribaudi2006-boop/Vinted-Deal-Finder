@@ -16851,8 +16851,11 @@
     "url": "https://www.vinted.it/items/11133372714-ps4-fat?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_011a2_GjyiRcET3odASotuM7YZtLFp/310x430/9be2e587.webp?s=7608dbc8d719f766d0e726682b4d453c78075c68",
     "addedAt": "2026-12-08T05:39:38.139Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11133412937",
