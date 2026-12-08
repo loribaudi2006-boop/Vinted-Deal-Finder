@@ -17593,5 +17593,18 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-28.2€, sotto soglia"
+  },
+  {
+    "id": "11144654578",
+    "category": "Console",
+    "title": "Disco PlayStation 5",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 84% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11144654578-disco-playstation-5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00cfc_G7kRyXW2XqPyLCLg3puZzNNF/310x430/298e7976.webp?s=6497f9f8eb02783cc87efbc01bc7d60e5caa2273",
+    "addedAt": "2026-12-08T23:03:19.940Z",
+    "processed": false,
+    "triaged": false
   }
 ]
