@@ -1,20 +1,5 @@
 [
   {
-    "id": "11089786307",
-    "category": "Console",
-    "title": "PS5 caja con cartones i plasticos no incluye la consola.",
-    "price": 12,
-    "totalPrice": 13.3,
-    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11089786307-ps5-caja-con-cartones-i-plasticos-no-incluye-la-consola?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_01152_DYoFqTfGFZMRtE7nR2QUZoti/310x430/5d20179b.webp?s=68228d371da8a4bfff3e7a5f75ad2dcd82ac1f4d",
-    "addedAt": "2026-12-04T23:09:51.232Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~8.7€, sotto soglia"
-  },
-  {
     "id": "11089966434",
     "category": "Console",
     "title": "Switch",
@@ -17604,7 +17589,24 @@
     "url": "https://www.vinted.it/items/11144654578-disco-playstation-5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00cfc_G7kRyXW2XqPyLCLg3puZzNNF/310x430/298e7976.webp?s=6497f9f8eb02783cc87efbc01bc7d60e5caa2273",
     "addedAt": "2026-12-08T23:03:19.940Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~30.3€, sotto soglia"
+  },
+  {
+    "id": "11144790048",
+    "category": "Console",
+    "title": "Stereo Game Set 6 in 1 für Nintendo  Switch",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11144790048-stereo-game-set-6-in-1-fur-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0054d_gkj1e968vDmnr8WLifS43Ben/310x430/ffd579b8.webp?s=0812625589c20cc09dae0f1a1a7d8dc1d11e3e28",
+    "addedAt": "2026-12-08T23:24:36.346Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2.45€, sotto soglia"
   }
 ]
