@@ -1,35 +1,5 @@
 [
   {
-    "id": "11075736354",
-    "category": "Console",
-    "title": "Console Xbox One – Microsoft Xbox",
-    "price": 40,
-    "totalPrice": 42.7,
-    "reason": "prezzo 60% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11075736354-console-xbox-one-microsoft-xbox?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01e3f_VU7xS63YWeZwS9vKGjUfZaRp/310x430/baf5573c.webp?s=284aba2b0497538218b892d699848199ed23c3ac",
-    "addedAt": "2026-12-04T09:06:58.914Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~22.3€, sotto soglia"
-  },
-  {
-    "id": "11080786607",
-    "category": "Console",
-    "title": "Playstation 3 non funzionante",
-    "price": 43,
-    "totalPrice": 45.85,
-    "reason": "parola chiave: \"non funzionante\"",
-    "url": "https://www.vinted.it/items/11080786607-playstation-3-non-funzionante?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_0086e_NemzwvjHVxfuvhVREWLwUkqS/310x430/21bb2729.webp?s=60ff3e20bd6ee4919db24343d7c15764be4ee6f7",
-    "addedAt": "2026-12-04T09:06:58.914Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-10.85€, sotto soglia"
-  },
-  {
     "id": "11080861880",
     "category": "Console",
     "title": "Playstation 4",
