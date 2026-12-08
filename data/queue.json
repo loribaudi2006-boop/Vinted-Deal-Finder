@@ -16678,5 +16678,20 @@
     "geminiFault": "La descrizione chiede aiuto per ripetizioni scolastiche anziché descrivere la console, tipico segnale di truffa o prezzo civetta.",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 300
+  },
+  {
+    "id": "11135002299",
+    "category": "Console",
+    "title": "Nintendo Switch Lite Reparar/Piezas",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 71% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11135002299-nintendo-switch-lite-repararpiezas?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_0208a_vDZXniz9xDb6KD6LkR4WZy6W/310x430/35478884.webp?s=2133da3933941c475156f411429ab76c61342cc9",
+    "addedAt": "2026-12-08T10:20:54.516Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~16.55€, sotto soglia"
   }
 ]
