@@ -16885,5 +16885,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~20.05€, sotto soglia"
+  },
+  {
+    "id": "11131925839",
+    "category": "Console",
+    "title": "Piedi appoggio ps5 pro con disco",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11131925839-piedi-appoggio-ps5-pro-con-disco?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01b03_t7XwfcJerUqAq25Cowvn9rpS/310x430/d604b3e3.webp?s=cdb70d5df5c8bfe31af6bcb87828d0cf9b2f5a34",
+    "addedAt": "2026-12-08T00:13:53.312Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.8€, sotto soglia"
   }
 ]
