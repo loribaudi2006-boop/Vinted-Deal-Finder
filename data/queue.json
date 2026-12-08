@@ -16759,5 +16759,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~15.8€, sotto soglia"
+  },
+  {
+    "id": "11134252194",
+    "category": "Console",
+    "title": "Xbox one 500mb",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11134252194-xbox-one-500mb?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_02514_os9cfkUsaNQRGYzpuvkPkK4X/310x430/73732be0.webp?s=e2bde83e60f1bf007302ae0eab9f2efd3a244d48",
+    "addedAt": "2026-12-08T09:00:20.924Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~21.8€, sotto soglia"
   }
 ]
