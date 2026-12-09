@@ -17229,5 +17229,33 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-38.45€, sotto soglia"
+  },
+  {
+    "id": "11150775666",
+    "category": "Console",
+    "title": "Busco PS5 Slim (leer descripción)",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11150775666-busco-ps5-slim-leer-descripcion?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_021c4_heRpcnTj6L8rTjLyoJb9Q345/310x430/9e3e866d.webp?s=a07ff90ae0b1703afed2e682eac07eecec09ecab",
+    "addedAt": "2026-12-09T14:27:06.851Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
+  },
+  {
+    "id": "11150762911",
+    "category": "Console",
+    "title": "Nintendo switch 1 accessories",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11150762911-nintendo-switch-1-accessories?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_024f1_gWt6WNoQtGY3HBSLVsbjdFKa/310x430/07b78eb4.webp?s=528e81762e83f9ebd7d63a50310dc2cbab0a4b38",
+    "addedAt": "2026-12-09T14:27:06.851Z",
+    "processed": false,
+    "triaged": false
   }
 ]
