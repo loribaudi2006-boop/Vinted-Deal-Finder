@@ -17403,5 +17403,48 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-2.4€, sotto soglia"
+  },
+  {
+    "id": "11148175296",
+    "category": "Console",
+    "title": "Console xbox one s",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11148175296-console-xbox-one-s?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01477_M7rCDW4Sm5s5impuDAq4PYog/310x430/21e772a1.webp?s=642b0cd39563ce23bc089fc946ea712cb255e1fc",
+    "addedAt": "2026-12-09T10:36:58.926Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~21.8€, sotto soglia"
+  },
+  {
+    "id": "11148225412",
+    "category": "Console",
+    "title": "Pochette simple pour SWITCH lapins cretins",
+    "price": 9,
+    "totalPrice": 10.15,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11148225412-pochette-simple-pour-switch-lapins-cretins?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_002aa_PbS2Er9WsSt6bEPenKRXWsBh/310x430/5cac3ee2.webp?s=f8846d8f2b0882f33c05cc708c4d9d75a4a3bae1",
+    "addedAt": "2026-12-09T10:41:06.414Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~2.85€, sotto soglia"
+  },
+  {
+    "id": "11148269713",
+    "category": "Console",
+    "title": "PS4 con controller dualshock 4 v1",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "prezzo 65% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11148269713-ps4-con-controller-dualshock-4-v1?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01086_xaXYu7WjWZpotfe7rZjR3GcC/310x430/9be544ad.webp?s=dc01422e8d0fc12590f92e055be7138e1a4ec11c",
+    "addedAt": "2026-12-09T10:45:13.381Z",
+    "processed": false,
+    "triaged": false
   }
 ]
