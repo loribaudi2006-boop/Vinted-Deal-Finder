@@ -1,35 +1,5 @@
 [
   {
-    "id": "11094950134",
-    "category": "Console",
-    "title": "Xbox One Konsole funktioniert einwandfrei für Bastler",
-    "price": 40,
-    "totalPrice": 42.7,
-    "reason": "prezzo 60% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11094950134-xbox-one-konsole-funktioniert-einwandfrei-fur-bastler?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_0130d_Xgyv9ZT5Em6KtzRa732j7hcN/310x430/a6eb5a74.webp?s=10ec8e95ca6cac5ad07309aa560ef8f2f4d53a11",
-    "addedAt": "2026-12-05T12:51:38.727Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~15.3€, sotto soglia"
-  },
-  {
-    "id": "11094961326",
-    "category": "Console",
-    "title": "Doc switch oled + câble hdmi et chargeur switch",
-    "price": 45,
-    "totalPrice": 47.95,
-    "reason": "prezzo 83% sotto il tipico per Switch OLED (~260€)",
-    "url": "https://www.vinted.it/items/11094961326-doc-switch-oled-cable-hdmi-et-chargeur-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01379_yVJ9rwGff3jyuYBiiPCotKs6/310x430/68bed845.webp?s=d00d2d3d29599f8db97c159b81822b078a3728ca",
-    "addedAt": "2026-12-05T12:53:42.787Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~8.05€, sotto soglia"
-  },
-  {
     "id": "11095103448",
     "category": "Console",
     "title": "PS5 Slim Édition Digitale ( ne pas acheter)",
@@ -17277,5 +17247,35 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 50
+  },
+  {
+    "id": "11149571069",
+    "category": "Console",
+    "title": "NexiGo Horizontalständer für PS5 Slim / PS5 Pro 🎮",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 95% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11149571069-nexigo-horizontalstander-fur-ps5-slim-ps5-pro?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_004cb_j17yauZk7ZbwGAmko2wnC96G/310x430/b7b73c5d.webp?s=e9ef84899a034964da4cc15097d9002ada4080c2",
+    "addedAt": "2026-12-09T12:47:56.558Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-9€, sotto soglia"
+  },
+  {
+    "id": "11149595884",
+    "category": "Console",
+    "title": "Ps5 con gioco incluso",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 87% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11149595884-ps5-con-gioco-incluso?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01f51_fzbXtpXnrLfcJz4boTxrzcBZ/310x430/c4a3f58a.webp?s=c149b73d693e01f7a99ae59e2cc77e819d805514",
+    "addedAt": "2026-12-09T12:50:01.217Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~250€, sotto soglia"
   }
 ]
