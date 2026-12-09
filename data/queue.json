@@ -1,50 +1,5 @@
 [
   {
-    "id": "11097714566",
-    "category": "Console",
-    "title": "Xbox one",
-    "price": 25,
-    "totalPrice": 26.95,
-    "reason": "prezzo 75% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11097714566-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00dbe_uLTbBPLaDurN7NEdJ9a8Zn2E/310x430/ab172100.webp?s=d19d3fa07dc9752f5c6ac228442cb2330142ab42",
-    "addedAt": "2026-12-05T16:09:29.577Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~20.05€, sotto soglia"
-  },
-  {
-    "id": "11097811252",
-    "category": "Console",
-    "title": "Suche X Box Series S Aus Berlin",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per Xbox Series S (~200€)",
-    "url": "https://www.vinted.it/items/11097811252-suche-x-box-series-s-aus-berlin?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_00559_vCNpjcqCW3vpju5Rygr9z3yn/310x430/44fe2f96.webp?s=e8dd13fa3e8392d766d82fe9d5c36323d68f9128",
-    "addedAt": "2026-12-05T16:15:42.403Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~130€, sotto soglia"
-  },
-  {
-    "id": "11097785802",
-    "category": "Console",
-    "title": "Console Xbox 360 E nera non funzionante + Hard Disk 250GB + alimentatore",
-    "price": 25,
-    "totalPrice": 26.95,
-    "reason": "parola chiave: \"non funzionante\"",
-    "url": "https://www.vinted.it/items/11097785802-console-xbox-360-e-nera-non-funzionante-hard-disk-250gb-alimentatore?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_0216d_i1vXzm69HvvEzKEsUBvWVfT7/310x430/de834402.webp?s=4990803db6995eeda0a37f6ab8c219a75d974f03",
-    "addedAt": "2026-12-05T16:15:42.403Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~28.05€, sotto soglia"
-  },
-  {
     "id": "11097863253",
     "category": "Console",
     "title": "PlayStation 4 + giochi",
@@ -16970,8 +16925,10 @@
     "url": "https://www.vinted.it/items/11152059758-playstation-4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_006a5_ytcknmMbDz1JW4yJzQPoyJXa/310x430/e8fd102c.webp?s=0fe86b6da48f7cd29231f68a550dcbcd8a02bf08",
     "addedAt": "2026-12-09T16:06:17.904Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~21.3€, sotto soglia"
   },
   {
     "id": "11152083879",
@@ -16983,7 +16940,39 @@
     "url": "https://www.vinted.it/items/11152083879-nintendo-3ds-bianco-danneggiato?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_01393_Ryv75kdMMr5CuTX11KmyJdRR/310x430/71cb7247.webp?s=5ab30b6f747f9bf8229138660931ad34aded39a6",
     "addedAt": "2026-12-09T16:08:21.521Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25.3€, sotto soglia"
+  },
+  {
+    "id": "11152091213",
+    "category": "Console",
+    "title": "Support ps5 RgB",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11152091213-support-ps5-rgb?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_0178a_fCMjzXvR2gBsknmmbFQYoP2g/310x430/a6e29bbe.webp?s=86aff01e020cf494529b145e6cf6f83129d55fbe",
+    "addedAt": "2026-12-09T16:10:25.302Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~11.8€, sotto soglia"
+  },
+  {
+    "id": "11152172112",
+    "category": "Console",
+    "title": "Reparación y mantenimiento de PS4 y Ps5",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 95% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11152172112-reparacion-y-mantenimiento-de-ps4-y-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_018bf_eTLnN62Z8xEdDH7pfYEaP5Xf/310x430/f85e5743.webp?s=854dba64d311ad57f2b1eb863479c6863920e2c8",
+    "addedAt": "2026-12-09T16:16:37.556Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-21.7€, sotto soglia"
   }
 ]
