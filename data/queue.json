@@ -1,35 +1,5 @@
 [
   {
-    "id": "11092097067",
-    "category": "Console",
-    "title": "Console Nintendo DS Lite Silver Argento (USG-001) - Non testata",
-    "price": 25,
-    "totalPrice": 26.95,
-    "reason": "parola chiave: \"non testata\"",
-    "url": "https://www.vinted.it/items/11092097067-console-nintendo-ds-lite-silver-argento-usg-001-non-testata?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_021a7_Hdo12roEJCis7ZKVZ5whDu3B/310x430/49992047.webp?s=b19f9bc3c0f40ded1311750a93feb487ac9cd0c4",
-    "addedAt": "2026-12-05T08:36:41.794Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~10.05€, sotto soglia"
-  },
-  {
-    "id": "11092109690",
-    "category": "Console",
-    "title": "Cover Frontal PS5 Slim GTA 6",
-    "price": 15,
-    "totalPrice": 16.45,
-    "reason": "prezzo 96% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11092109690-cover-frontal-ps5-slim-gta-6?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_01953_AFk9duXLBCGXoioc6h4JABg8/310x430/cdc1ebe0.webp?s=341eec518bbbd11261a7e78fbc9dfdd60cb74eb9",
-    "addedAt": "2026-12-05T08:38:46.041Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~6.55€, sotto soglia"
-  },
-  {
     "id": "11092165619",
     "category": "Console",
     "title": "PlayStation 4",
@@ -17358,5 +17328,35 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 345
+  },
+  {
+    "id": "11147185283",
+    "category": "Console",
+    "title": "boites VIDES Nintendo Switch",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11147185283-boites-vides-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00482_XkoSudbSdKHr1KuoErUjTNxn/310x430/2eefb859.webp?s=3a084d622013e11d89a62573a45791f825d744f2",
+    "addedAt": "2026-12-09T08:42:15.933Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11147176832",
+    "category": "Console",
+    "title": "Mando inalámbrico DualSense PS5",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 83% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11147176832-mando-inalambrico-dualsense-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00a45_H8aGvCpccYkL5cxY85BweazP/310x430/d6c2a6da.webp?s=01c7a2af0eda984abcedefa297fa9d60e510f4c1",
+    "addedAt": "2026-12-09T08:42:15.933Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-23.95€, sotto soglia"
   }
 ]
