@@ -17310,5 +17310,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 300
+  },
+  {
+    "id": "11147404985",
+    "category": "Console",
+    "title": "PlayStation 3 fat con problemi",
+    "price": 14.99,
+    "totalPrice": 16.44,
+    "reason": "parola chiave: \"problemi\"",
+    "url": "https://www.vinted.it/items/11147404985-playstation-3-fat-con-problemi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00355_rPuhUeCmbGJ1L2e7M7FUTxPt/310x430/1d5769e1.webp?s=9ee70a1df923161588f817b165857a728b064097",
+    "addedAt": "2026-12-09T09:13:13.194Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~28.56€, sotto soglia"
   }
 ]
