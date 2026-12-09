@@ -17492,5 +17492,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11146233880",
+    "category": "Console",
+    "title": "Volano con pedali per PS4/5",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 77% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11146233880-volano-con-pedali-per-ps45?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_0020d_FLdmBfYnpJhf1ncQ6Lcu9dxp/310x430/db0fff31.webp?s=262f3eec4aea195e17d9c14948e29a9431d31864",
+    "addedAt": "2026-12-09T04:24:35.889Z",
+    "processed": false,
+    "triaged": false
   }
 ]
