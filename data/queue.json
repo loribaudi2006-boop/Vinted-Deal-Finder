@@ -17255,6 +17255,21 @@
     "url": "https://www.vinted.it/items/11150762911-nintendo-switch-1-accessories?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_024f1_gWt6WNoQtGY3HBSLVsbjdFKa/310x430/07b78eb4.webp?s=528e81762e83f9ebd7d63a50310dc2cbab0a4b38",
     "addedAt": "2026-12-09T14:27:06.851Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~23.55€, sotto soglia"
+  },
+  {
+    "id": "11150903675",
+    "category": "Console",
+    "title": "Façade PS5 (1ère génération)",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 89% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11150903675-facade-ps5-1ere-generation?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01baa_roHDgkcqHXQenEi9hUHShjSf/310x430/52eb6321.webp?s=00d5c96c2c3b6f7385b6833b43b7b935fab9e1ef",
+    "addedAt": "2026-12-09T14:37:29.440Z",
     "processed": false,
     "triaged": false
   }
