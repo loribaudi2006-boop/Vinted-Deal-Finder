@@ -1,35 +1,5 @@
 [
   {
-    "id": "11091762363",
-    "category": "Console",
-    "title": "Stray jeu ps4 boite vide sans jeu",
-    "price": 5,
-    "totalPrice": 5.95,
-    "reason": "prezzo 96% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11091762363-stray-jeu-ps4-boite-vide-sans-jeu?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_01aad_f9hZFVDW9d41T4me16qByaTM/310x430/5611ef5a.webp?s=b810c22c4db94df37cac64096f96c0689386831b",
-    "addedAt": "2026-12-05T07:36:19.681Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~3.05€, sotto soglia"
-  },
-  {
-    "id": "11091787943",
-    "category": "Console",
-    "title": "Nintendo Switch Originalverpackung leer Karton mit Innenverpackung",
-    "price": 8,
-    "totalPrice": 9.1,
-    "reason": "prezzo 96% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11091787943-nintendo-switch-originalverpackung-leer-karton-mit-innenverpackung?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01549_vYFUhx9YtKN59qp3xYFFJF2q/310x430/6429f07b.webp?s=ea096d2cb720d44d80075a040d585b0931dec88d",
-    "addedAt": "2026-12-05T07:42:31.698Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~3.9€, sotto soglia"
-  },
-  {
     "id": "11091827959",
     "category": "Console",
     "title": "PS4 ( 4 Jahre alt )",
@@ -17424,5 +17394,35 @@
     "geminiFault": "Manca la dock station (persa durante un trasloco)",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 41.05
+  },
+  {
+    "id": "11146830213",
+    "category": "Console",
+    "title": "Coque Spiderman pour PS5 Fat ce",
+    "price": 59.99,
+    "totalPrice": 63.69,
+    "reason": "prezzo 84% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11146830213-coque-spiderman-pour-ps5-fat-ce?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_024fe_5QqDgyf8pHQESuy2HbEWhES7/310x430/7129a155.webp?s=20e878f4abb86127beedf938b28375576dfcf0b5",
+    "addedAt": "2026-12-09T07:38:27.976Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-33.69€, sotto soglia"
+  },
+  {
+    "id": "11146838531",
+    "category": "Console",
+    "title": "Coque Noir ps5 fat cd",
+    "price": 55.99,
+    "totalPrice": 59.49,
+    "reason": "prezzo 85% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11146838531-coque-noir-ps5-fat-cd?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_001ba_T37DwyZtgCAG6XM1ijgkHDW4/310x430/b3295ff2.webp?s=1b51843e85eee7ec7d9d79da870c4486db246622",
+    "addedAt": "2026-12-09T07:40:31.272Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-30.49€, sotto soglia"
   }
 ]
