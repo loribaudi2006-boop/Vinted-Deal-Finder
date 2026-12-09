@@ -1,20 +1,5 @@
 [
   {
-    "id": "11100829994",
-    "category": "Console",
-    "title": "Gioco simile Nintendo switch",
-    "price": 25,
-    "totalPrice": 26.95,
-    "reason": "prezzo 87% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11100829994-gioco-simile-nintendo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00a8b_XdCkgosa8RtJraUUtmDE7gKe/310x430/c52df8f1.webp?s=e30926d84240d170069b95765872e217ebb8e898",
-    "addedAt": "2026-12-05T20:03:36.123Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-15€, sotto soglia"
-  },
-  {
     "id": "11100940475",
     "category": "Console",
     "title": "Ps4 (sin mando)",
@@ -17091,5 +17076,65 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~10.05€, sotto soglia"
+  },
+  {
+    "id": "11155250322",
+    "category": "Console",
+    "title": "Nintendo Switch Zubehör",
+    "price": 12,
+    "totalPrice": 13.3,
+    "reason": "prezzo 94% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11155250322-nintendo-switch-zubehor?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_01c0c_4GBW9FsM3L8qBtnkWSFUZgJA/310x430/727b157e.webp?s=1aa0b1d10fc4d6e11ad2a2b37ffe9c3d746cd38e",
+    "addedAt": "2026-12-09T19:58:00.177Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~9.7€, sotto soglia"
+  },
+  {
+    "id": "11155242349",
+    "category": "Console",
+    "title": "Ps5 avec manette",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11155242349-ps5-avec-manette?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00d0a_Tex6PcHmyTH68Pnrs1c8JpSs/310x430/9ffc1772.webp?s=5fe0bb98e5c7b2a2f6eb4c25eafa50adcfbc5d25",
+    "addedAt": "2026-12-09T19:58:00.177Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~300€, sotto soglia"
+  },
+  {
+    "id": "11155297271",
+    "category": "Console",
+    "title": "Console switch lite grise",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11155297271-console-switch-lite-grise?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_007ac_Rdfxayhkp9RqFGVCR5GkDERw/310x430/6824f51c.webp?s=e7b370f0377fb475be8e2bf54cf5943cb0746373",
+    "addedAt": "2026-12-09T20:02:07.547Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11155338317",
+    "category": "Console",
+    "title": "Nintendo switch 1. Leer Verpackung",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11155338317-nintendo-switch-1-leer-verpackung?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00842_jVKbQUSDqABsFpktmSBi3S3W/310x430/d25d2e7b.webp?s=c7165cfaafb9ed997dceb0a1b7e28c4b3b7e46c5",
+    "addedAt": "2026-12-09T20:04:10.678Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.8€, sotto soglia"
   }
 ]
