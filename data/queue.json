@@ -1,20 +1,5 @@
 [
   {
-    "id": "11094579490",
-    "category": "Console",
-    "title": "Nintendo Switch jaune",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11094579490-nintendo-switch-jaune?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_014f7_JLgMZJfDUzUw3TUX9T9J1W6d/310x430/c8f1a103.webp?s=932c568014d6b350765f4be6d5894f7ed22f6696",
-    "addedAt": "2026-12-05T12:24:40.667Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~26.3€, sotto soglia"
-  },
-  {
     "id": "11094731902",
     "category": "Console",
     "title": "PS4 Konsole",
@@ -17367,5 +17352,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 395
+  },
+  {
+    "id": "11149315461",
+    "category": "Console",
+    "title": "Façade PS5 au couleurs de GTA 6",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 86% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11149315461-facade-ps5-au-couleurs-de-gta-6?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01e43_hAyzW35gKcL173FjPTqvUR7L/310x430/de3fea28.webp?s=de1cb825622023e404febbee478f8cf461360b7f",
+    "addedAt": "2026-12-09T12:25:11.947Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-23.45€, sotto soglia"
   }
 ]
