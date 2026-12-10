@@ -17393,5 +17393,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-0.8€, sotto soglia"
+  },
+  {
+    "id": "11159401249",
+    "category": "Console",
+    "title": "Support pieds PlayStation 5 slim digital",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11159401249-support-pieds-playstation-5-slim-digital?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_008b9_tEPHTktwE3RRxdQK7aiFeLeZ/310x430/f965486a.webp?s=46cc695a40ca24c65c2fce9972a0f8ab9b6cbf20",
+    "addedAt": "2026-12-10T07:42:33.917Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~9.05€, sotto soglia"
   }
 ]
