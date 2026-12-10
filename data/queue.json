@@ -17214,7 +17214,10 @@
     "url": "https://www.vinted.it/items/11158553443-ps4-manette?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_0009d_wViokAjkaYPDVytJ72jF2cnc/310x430/d43900ba.webp?s=f44aeada5a717ea3148ecb282706a8cc6c89741f",
     "addedAt": "2026-12-10T03:16:04.061Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
