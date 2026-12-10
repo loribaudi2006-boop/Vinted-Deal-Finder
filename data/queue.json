@@ -1,21 +1,5 @@
 [
   {
-    "id": "11092042635",
-    "category": "Console",
-    "title": "Componenti Nintendo Switch 1",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11092042635-componenti-nintendo-switch-1?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_0152f_APU5YZVUpz9x2BTskNg64Ydf/310x430/6c903ccb.webp?s=3e75dfe32fb46194b0be8ae671dbe638a2ec4ce2",
-    "addedAt": "2026-12-06T05:28:52.821Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11101436164",
     "category": "Console",
     "title": "Hülle für Nintendo Switch",
@@ -17219,5 +17203,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11158956829",
+    "category": "Console",
+    "title": "PS4 Slim – Console Sony PlayStation 4 (Lecteur cd hs)",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "prezzo 65% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11158956829-ps4-slim-console-sony-playstation-4-lecteur-cd-hs?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00a49_vxYjesNV6aerd81rNX2ENBvG/310x430/b94a9189.webp?s=ef2a1e0946704bc112af1901553ed94a30126aac",
+    "addedAt": "2026-12-10T05:28:31.537Z",
+    "processed": false,
+    "triaged": false
   }
 ]
