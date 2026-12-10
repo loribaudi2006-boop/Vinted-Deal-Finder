@@ -17198,6 +17198,22 @@
     "url": "https://www.vinted.it/items/11157979553-xbox-one-mit-controller?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_01ca3_NrXNEDM5GD27StVqgtuGhgk6/310x430/777171b5.webp?s=ac95be921551b0a29f6c4baa999ee8ffe5cf9a58",
     "addedAt": "2026-12-10T01:11:51.762Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11158150437",
+    "category": "Console",
+    "title": "Nintendo switch lite",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 66% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11158150437-nintendo-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01412_pC56GArGyAggQzbR3WYUB5Hw/310x430/7bcbceac.webp?s=1a1acccec99e5cf4736cbb1ba48fd7759a0a4c25",
+    "addedAt": "2026-12-10T01:47:02.949Z",
     "processed": false,
     "triaged": false
   }
