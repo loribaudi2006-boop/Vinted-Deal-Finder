@@ -17214,8 +17214,11 @@
     "url": "https://www.vinted.it/items/11158956829-ps4-slim-console-sony-playstation-4-lecteur-cd-hs?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_00a49_vxYjesNV6aerd81rNX2ENBvG/310x430/b94a9189.webp?s=ef2a1e0946704bc112af1901553ed94a30126aac",
     "addedAt": "2026-12-10T05:28:31.537Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11158964123",
@@ -17227,6 +17230,35 @@
     "url": "https://www.vinted.it/items/11158964123-ps4-noir?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_0230b_12hqn6A1PWyqsZnhTvPdxPAD/310x430/0dc65a2a.webp?s=a39b21abf4885dbb7c260e44c90688b0e079db15",
     "addedAt": "2026-12-10T05:30:35.731Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11159053884",
+    "category": "Console",
+    "title": "Switch 1",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11159053884-switch-1?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0059d_rhPzAviJsG9bZxC9mmycmW7S/310x430/8b97571a.webp?s=5d70ccec80845cb893bf77ae18e3c3a55f3cd368",
+    "addedAt": "2026-12-10T06:03:48.602Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11159060550",
+    "category": "Console",
+    "title": "Console Sony PSone SCPH-102 PAL – Non funzionante / Per ricambi",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "parola chiave: \"non funzionante\"",
+    "url": "https://www.vinted.it/items/11159060550-console-sony-psone-scph-102-pal-non-funzionante-per-ricambi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_02427_jFwRE6EkdzZSBz6ZWy5T1TvU/310x430/e0bd5096.webp?s=fd4803a7885447d1273e51c34df5a4981414771d",
+    "addedAt": "2026-12-10T06:05:52.821Z",
     "processed": false,
     "triaged": false
   }
