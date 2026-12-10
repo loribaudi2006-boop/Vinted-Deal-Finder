@@ -1,20 +1,5 @@
 [
   {
-    "id": "11117074276",
-    "category": "Console",
-    "title": "Nintendo DS completo (cerniera rotta)",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "parola chiave: \"rotta\"",
-    "url": "https://www.vinted.it/items/11117074276-nintendo-ds-completo-cerniera-rotta?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_01b09_3AtdN3HBp44WKUKD6drPkNnB/310x430/59d66931.webp?s=3af8005623a866d216eb333d7ed3dfa9974f056d",
-    "addedAt": "2026-12-06T21:16:04.315Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~11.55€, sotto soglia"
-  },
-  {
     "id": "11117563181",
     "category": "Console",
     "title": "PlayStation 4",
@@ -15638,5 +15623,56 @@
     "geminiFault": "ciende pero no da imagen",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 42.55
+  },
+  {
+    "id": "11168219447",
+    "category": "Console",
+    "title": "Jeux ps4",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11168219447-jeux-ps4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_01b00_7f3opYsdL5HJC9d4dgNNZjiB/310x430/eb84b55d.webp?s=d144613e13c5ab2b286574c874a422d537bb90cb",
+    "addedAt": "2026-12-10T21:13:59.918Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-63.7€, sotto soglia"
+  },
+  {
+    "id": "11168245118",
+    "category": "Console",
+    "title": "PS4 1 To",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "prezzo 65% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11168245118-ps4-1-to?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00022_NtnsX1gB8BDAuwjUxFueuFj7/310x430/32cc50b9.webp?s=b413de0936245c860103824748f71456ce660e15",
+    "addedAt": "2026-12-10T21:16:03.229Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n3\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPS4 1 To\nVery good·PlayStation·Uploaded just now\n\n€45.00\n\n€47.95incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nVery good\nUploaded\nJust now\nConsole qui fonctionne très bien. Elle vient d’être réinitialisée.\nJ’ai joué à de nombreux jeux sans aucun problème.\n1 To\n\nA l’exception de trois jeux qui n’étaient pas reconnus. Je ne sais pas d’où cela vient et je n’ai pas le temps de la faire examiner. D’où la vente à perte.\n... more\nShipping\n€9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\ntomleonidas\n231\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 7 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "A l'exception de trois jeux qui n'étaient pas reconnus (problema lettore ottico o sporcizia)",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 37.05
+  },
+  {
+    "id": "11168230941",
+    "category": "Console",
+    "title": "ps4 + gafas vr 1",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 99% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11168230941-ps4-gafas-vr-1?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_024fa_JNopwxkz5VkKeeMxXEEcTBP5/310x430/020d78a7.webp?s=071442f38dfeb278d3359b14d57ce97040f1b22a",
+    "addedAt": "2026-12-10T21:16:03.229Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\n+ 4\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nps4 + gafas vr 1\nVery good·PlayStation·Uploaded a minute ago\n\n€1.00\n\n€1.75incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nVery good\nUploaded\na minute ago\n🎮 PACK PS4 1TB + 2 MANDOS + GAFAS VR + JUEGOS\n\nVendo pack completo de PlayStation 4 en buen estado.\n\nIncluye:\n\n* PS4 negra de 1 TB.\n* 2 mandos originales DualShock 4.\n* Gafas originales PlayStation VR (primera generación).\n* Cámara original de PS4.\n* 6 juegos físicos de PS4.\n* Juegos de realidad virtual.\n* Todos los cables originales.\n\nSe vende el pack completo. Todo en un mismo lote, ideal para disfrutar de videojuegos tradicionales y realidad virtual.\n\nPrecio: 350 € negociables.\n... more\nShipping\nfrom €5.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nstilianvv\n0\nLast seen 14 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": true,
+    "geminiRoughMargin": 168.25
   }
 ]
