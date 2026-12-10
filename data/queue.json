@@ -17203,5 +17203,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11158418702",
+    "category": "Console",
+    "title": "Xbox one x",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11158418702-xbox-one-x?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_0048f_LwNQcYpWEvcyFwZegGZAt83d/310x430/56001b12.webp?s=f5741fce150cb2a7e1bd22f5c896408518142f3b",
+    "addedAt": "2026-12-10T02:44:59.262Z",
+    "processed": false,
+    "triaged": false
   }
 ]
