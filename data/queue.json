@@ -1,21 +1,5 @@
 [
   {
-    "id": "11103510380",
-    "category": "Console",
-    "title": "Console Sony playstation 3 fat 40gb modello cechg04– Solo console",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "parola chiave: \"non testata\"",
-    "url": "https://www.vinted.it/items/11103510380-console-sony-playstation-3-fat-40gb-modello-cechg04-solo-console-non-testata?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_0078a_GkcLdEe4QZk7z19kBrdfQGED/310x430/b9b6c1f5.webp?s=30dbb2090cd5b1ea82ddf0f80ec33eec2369d531",
-    "addedAt": "2026-12-06T01:13:44.846Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11103697434",
     "category": "Console",
     "title": "Bolsa de transporte Nintendo Switch",
@@ -17198,6 +17182,19 @@
     "url": "https://www.vinted.it/items/11157963540-photo-dun-ps4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_004e8_HeyhND4wm2w7bG4TWr5UXH4s/310x430/7b9567d6.webp?s=17aab80a48e7be17e1eb0b9b811011ac37ee80f1",
     "addedAt": "2026-12-10T01:07:43.469Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11157979553",
+    "category": "Console",
+    "title": "Xbox one mit Controller",
+    "price": 35,
+    "totalPrice": 37.45,
+    "reason": "prezzo 65% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11157979553-xbox-one-mit-controller?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01ca3_NrXNEDM5GD27StVqgtuGhgk6/310x430/777171b5.webp?s=ac95be921551b0a29f6c4baa999ee8ffe5cf9a58",
+    "addedAt": "2026-12-10T01:11:51.762Z",
     "processed": false,
     "triaged": false
   }
