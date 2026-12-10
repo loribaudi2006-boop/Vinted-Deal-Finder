@@ -17186,5 +17186,33 @@
     "geminiFault": "Quelques rayures sur l’écran et la coque est légèrement fêlée",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 31.8
+  },
+  {
+    "id": "11160028042",
+    "category": "Console",
+    "title": "Xbox one s",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11160028042-xbox-one-s?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_02247_woVYg6HQAopiGZ3upnw9DFm7/310x430/9c30feef.webp?s=6cd22fc2213b5e5ea4ecaed896e840134560cf25",
+    "addedAt": "2026-12-10T09:25:22.226Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~16.8€, sotto soglia"
+  },
+  {
+    "id": "11160075083",
+    "category": "Console",
+    "title": "Nintendo switch lite",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11160075083-nintendo-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01e24_KepCLBxxsXkscEAvWb1M5Xfz/310x430/dca58e10.webp?s=016f8c9a008cbf67673f960cbded693a2a15ba98",
+    "addedAt": "2026-12-10T09:31:34.114Z",
+    "processed": false,
+    "triaged": false
   }
 ]
