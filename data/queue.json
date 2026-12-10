@@ -16142,5 +16142,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 50.05
+  },
+  {
+    "id": "11163801832",
+    "category": "Console",
+    "title": "Câble HDMI Officiel Nintendo Switch",
+    "price": 4.95,
+    "totalPrice": 5.9,
+    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11163801832-cable-hdmi-officiel-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_021bf_LuJwcXHQf2QcAZoEhwUMBXBQ/310x430/ea08c4ab.webp?s=eaf5bc741864c2f0b1de420feb9d511aa9a20052",
+    "addedAt": "2026-12-10T15:24:05.217Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.1€, sotto soglia"
   }
 ]
