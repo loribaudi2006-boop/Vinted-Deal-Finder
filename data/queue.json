@@ -1,21 +1,5 @@
 [
   {
-    "id": "11104035773",
-    "category": "Console",
-    "title": "Consola Nintendo Switch (solo tablet + Joy-Con derecho)",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11104035773-consola-nintendo-switch-solo-tablet-joy-con-derecho?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_01d3b_A5LYvknRtvvMB1zQHkYD7cdW/310x430/ea619ce8.webp?s=49f4db684d8bc3478ac8616899b2994c636e54d1",
-    "addedAt": "2026-12-06T03:14:30.561Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11104107640",
     "category": "Console",
     "title": "**Carcasas personalizadas para PS5 Slim – Varios colores**",
@@ -17214,8 +17198,11 @@
     "url": "https://www.vinted.it/items/11158418702-xbox-one-x?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_0048f_LwNQcYpWEvcyFwZegGZAt83d/310x430/56001b12.webp?s=f5741fce150cb2a7e1bd22f5c896408518142f3b",
     "addedAt": "2026-12-10T02:44:59.262Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11158514141",
@@ -17227,6 +17214,19 @@
     "url": "https://www.vinted.it/items/11158514141-nappe-bouton-power-et-volume-switch-hac-001?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00bda_j7EsMx6XgpD7d46H39ieTZfu/310x430/76014cb5.webp?s=a79802793401ce92a26d2de080696e342fa86a17",
     "addedAt": "2026-12-10T03:07:45.608Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11158553443",
+    "category": "Console",
+    "title": "Ps4 + manette",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11158553443-ps4-manette?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0009d_wViokAjkaYPDVytJ72jF2cnc/310x430/d43900ba.webp?s=f44aeada5a717ea3148ecb282706a8cc6c89741f",
+    "addedAt": "2026-12-10T03:16:04.061Z",
     "processed": false,
     "triaged": false
   }
