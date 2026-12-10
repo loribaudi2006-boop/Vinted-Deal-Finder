@@ -15674,5 +15674,33 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 168.25
+  },
+  {
+    "id": "11168364207",
+    "category": "Console",
+    "title": "Carcasa PS4 Fat 1116",
+    "price": 6.28,
+    "totalPrice": 7.29,
+    "reason": "prezzo 95% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11168364207-carcasa-ps4-fat-1116?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0029e_tDEZs25g8ikQaK9WkvdQasKk/310x430/75c674fd.webp?s=a4ab41709d0142c1062d8017423a14151659cea8",
+    "addedAt": "2026-12-10T21:28:24.547Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~5.71€, sotto soglia"
+  },
+  {
+    "id": "11168406477",
+    "category": "Console",
+    "title": "PlayStation 5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11168406477-playstation-5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01a31_K3b1jkgRkUyw7hqXiNQjLsrb/310x430/16ecf1b9.webp?s=27461b56bf0f747c34c7631349e6bda6f272446b",
+    "addedAt": "2026-12-10T21:32:30.758Z",
+    "processed": false,
+    "triaged": false
   }
 ]
