@@ -17172,5 +17172,20 @@
     "geminiFault": "un po' di segni di usura (Gebrauchsspuren), non usata da 2 anni ma perfettamente funzionante secondo il venditore",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 46.3
+  },
+  {
+    "id": "11157725862",
+    "category": "Console",
+    "title": "Peana Soporte para Nintendo Switch",
+    "price": 12,
+    "totalPrice": 13.3,
+    "reason": "prezzo 94% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11157725862-peana-soporte-para-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00630_RYPMarvKseKw4tuFEibByfmW/310x430/a98d0c2c.webp?s=aeda333334e0c1560ea7e4d4aee6cd7525e540db",
+    "addedAt": "2026-12-10T00:20:01.853Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-0.8€, sotto soglia"
   }
 ]
