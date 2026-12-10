@@ -17182,8 +17182,11 @@
     "url": "https://www.vinted.it/items/11157963540-photo-dun-ps4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_004e8_HeyhND4wm2w7bG4TWr5UXH4s/310x430/7b9567d6.webp?s=17aab80a48e7be17e1eb0b9b811011ac37ee80f1",
     "addedAt": "2026-12-10T01:07:43.469Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11157979553",
