@@ -17203,5 +17203,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11158792882",
+    "category": "Console",
+    "title": "Support de PS5 horizontale",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11158792882-support-de-ps5-horizontale?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0090c_wu86cLUaiMJwvphMn33bTpkY/310x430/e2f9dba0.webp?s=1d9ecacfc161a353dbd9a10eb5f0abecd8b89d77",
+    "addedAt": "2026-12-10T04:26:25.065Z",
+    "processed": false,
+    "triaged": false
   }
 ]
