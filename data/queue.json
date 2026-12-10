@@ -17187,5 +17187,18 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 35
+  },
+  {
+    "id": "11157963540",
+    "category": "Console",
+    "title": "Photo d’un ps4",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11157963540-photo-dun-ps4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_004e8_HeyhND4wm2w7bG4TWr5UXH4s/310x430/7b9567d6.webp?s=17aab80a48e7be17e1eb0b9b811011ac37ee80f1",
+    "addedAt": "2026-12-10T01:07:43.469Z",
+    "processed": false,
+    "triaged": false
   }
 ]
