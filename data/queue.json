@@ -17198,8 +17198,11 @@
     "url": "https://www.vinted.it/items/11158514141-nappe-bouton-power-et-volume-switch-hac-001?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00bda_j7EsMx6XgpD7d46H39ieTZfu/310x430/76014cb5.webp?s=a79802793401ce92a26d2de080696e342fa86a17",
     "addedAt": "2026-12-10T03:07:45.608Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11158553443",
