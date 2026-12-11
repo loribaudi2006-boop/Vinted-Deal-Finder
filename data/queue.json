@@ -15674,5 +15674,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11170290320",
+    "category": "Console",
+    "title": "Ps5 avec disque",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11170290320-ps5-avec-disque?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_002e4_ki27JTqJs3CFb7vNV9xp89h9/310x430/cdbb2e56.webp?s=4e2b5355acc516275d8d53a0019f36daf6698287",
+    "addedAt": "2026-12-11T02:54:26.803Z",
+    "processed": false,
+    "triaged": false
   }
 ]
