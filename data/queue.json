@@ -15685,7 +15685,10 @@
     "url": "https://www.vinted.it/items/11170669726-ps5-avec-disque?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_021e4_6XYwQFRZbtc347HGXQnYdBqv/310x430/7194b758.webp?s=105f61cf36dbfba7312b3bd334d5490f7692fc20",
     "addedAt": "2026-12-11T04:49:40.310Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
