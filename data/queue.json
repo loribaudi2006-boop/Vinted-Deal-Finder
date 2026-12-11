@@ -15658,5 +15658,18 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 300
+  },
+  {
+    "id": "11169984462",
+    "category": "Console",
+    "title": "Ps5 réserver",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11169984462-ps5-reserver?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_02318_CHMm5VBkv1ABVpDz9K1AKwdt/310x430/6a4917c1.webp?s=a32d17013accce070a87a678fa7f456a13e519e6",
+    "addedAt": "2026-12-11T01:42:23.922Z",
+    "processed": false,
+    "triaged": false
   }
 ]
