@@ -15703,5 +15703,18 @@
     "addedAt": "2026-12-11T05:30:46.688Z",
     "processed": false,
     "triaged": false
+  },
+  {
+    "id": "11170790577",
+    "category": "Console",
+    "title": "Kinect Sensor XBox One",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11170790577-kinect-sensor-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_0224c_iWAySqoLrGE7hqLK4c6J1qga/310x430/c7e664e5.webp?s=41029e8d86ff19d323c0e02d91242095928f21b2",
+    "addedAt": "2026-12-11T05:36:56.285Z",
+    "processed": false,
+    "triaged": false
   }
 ]
