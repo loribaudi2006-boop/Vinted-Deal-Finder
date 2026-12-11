@@ -1,20 +1,5 @@
 [
   {
-    "id": "11130851140",
-    "category": "Console",
-    "title": "Fonte De Alimentação PS4",
-    "price": 37,
-    "totalPrice": 39.55,
-    "reason": "prezzo 72% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11130851140-fonte-de-alimentacao-ps4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_014d8_P46Nmh9kmn2spCmbToF1KTsC/310x430/5d6c553b.webp?s=ccfb6f476dba0c4e68d3b37ee66fdc192da2db18",
-    "addedAt": "2026-12-07T21:52:35.115Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-9.55€, sotto soglia"
-  },
-  {
     "id": "11130917558",
     "category": "Console",
     "title": "Nintendo Switch",
@@ -14979,5 +14964,20 @@
     "geminiFault": "Désolé la switch malheureusement ne marche plus",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 31.3
+  },
+  {
+    "id": "11179898019",
+    "category": "Console",
+    "title": "Juego nintengo switch Mario",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11179898019-juego-nintengo-switch-mario?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00a51_P5BdvQrnDiymUTHmomKxhuoC/310x430/77c1c4ff.webp?s=2621f9cfbc8a2333a0f915d98801e02cf55c0922",
+    "addedAt": "2026-12-11T21:54:30.014Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.8€, sotto soglia"
   }
 ]
