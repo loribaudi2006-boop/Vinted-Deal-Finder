@@ -1,21 +1,5 @@
 [
   {
-    "id": "11119477360",
-    "category": "Console",
-    "title": "Ventola Xbox One s",
-    "price": 10,
-    "totalPrice": 11.2,
-    "reason": "prezzo 90% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11119477360-ventola-xbox-one-s?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_01741_xd51yn3a6NHC5cpw8qFeNemT/310x430/64f7851a.webp?s=31f296049f1b6568adf7b81431c7ee49dab1255d",
-    "addedAt": "2026-12-07T01:59:45.933Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11119672186",
     "category": "Console",
     "title": "Nintendo switch konsole station",
@@ -15669,6 +15653,32 @@
     "url": "https://www.vinted.it/items/11169984462-ps5-reserver?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_02318_CHMm5VBkv1ABVpDz9K1AKwdt/310x430/6a4917c1.webp?s=a32d17013accce070a87a678fa7f456a13e519e6",
     "addedAt": "2026-12-11T01:42:23.922Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11170087276",
+    "category": "Console",
+    "title": "Switch lite rose",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 66% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11170087276-switch-lite-rose?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0109a_vpGFcubagQDouZiFVaMYmsVY/310x430/02091f12.webp?s=ad63a344f91b30e07ddd96579eeaeabef922f57a",
+    "addedAt": "2026-12-11T02:05:04.022Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11170087389",
+    "category": "Console",
+    "title": "Ps5 avec disque",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11170087389-ps5-avec-disque?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0259f_gatzCU6oj7jit4cUKmFGfNp9/310x430/6e276eb1.webp?s=d216e983df08ad831dc7beb18e8153505fb58d5b",
+    "addedAt": "2026-12-11T02:05:04.023Z",
     "processed": false,
     "triaged": false
   }
