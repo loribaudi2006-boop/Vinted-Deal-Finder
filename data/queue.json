@@ -1,21 +1,5 @@
 [
   {
-    "id": "11120375979",
-    "category": "Console",
-    "title": "Nintendo Switch HS – Pour pièces ou réparation 🎮",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "prezzo 71% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11120375979-nintendo-switch-hs-pour-pieces-ou-reparation?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_022aa_WaA34hjBgsUcMvR1Y1v9ot4k/310x430/96b10d10.webp?s=1d15a2d9afa0e08b1fb0c4c377b45c00e6f23130",
-    "addedAt": "2026-12-07T05:58:42.689Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11120407781",
     "category": "Console",
     "title": "Carton vide ps5",
@@ -15701,8 +15685,11 @@
     "url": "https://www.vinted.it/items/11170775018-nintendo-switch-avviso?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_00444_g9ebxA39MpkasA2bxYRGfLis/310x430/2e4aed03.webp?s=663c94b77f4ac1a641e869239aff792f660c02ab",
     "addedAt": "2026-12-11T05:30:46.688Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11170790577",
