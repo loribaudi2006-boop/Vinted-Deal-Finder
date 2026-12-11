@@ -1,21 +1,5 @@
 [
   {
-    "id": "11120407781",
-    "category": "Console",
-    "title": "Carton vide ps5",
-    "price": 30,
-    "totalPrice": 32.2,
-    "reason": "prezzo 92% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11120407781-carton-vide-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01cf9_BodV7q1GBMZqvjXG7NZjrp8n/310x430/19493a69.webp?s=4a068b2cc9cbb2fc11b94756800354b1b6208b79",
-    "addedAt": "2026-12-07T06:09:03.355Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11120501619",
     "category": "Console",
     "title": "Fc26 sur ps5",
@@ -15701,8 +15685,11 @@
     "url": "https://www.vinted.it/items/11170790577-kinect-sensor-xbox-one?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_0224c_iWAySqoLrGE7hqLK4c6J1qga/310x430/c7e664e5.webp?s=41029e8d86ff19d323c0e02d91242095928f21b2",
     "addedAt": "2026-12-11T05:36:56.285Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11170815190",
