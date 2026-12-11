@@ -15669,8 +15669,11 @@
     "url": "https://www.vinted.it/items/11170087276-switch-lite-rose?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_0109a_vpGFcubagQDouZiFVaMYmsVY/310x430/02091f12.webp?s=ad63a344f91b30e07ddd96579eeaeabef922f57a",
     "addedAt": "2026-12-11T02:05:04.022Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11170087389",
@@ -15682,7 +15685,10 @@
     "url": "https://www.vinted.it/items/11170087389-ps5-avec-disque?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_0259f_gatzCU6oj7jit4cUKmFGfNp9/310x430/6e276eb1.webp?s=d216e983df08ad831dc7beb18e8153505fb58d5b",
     "addedAt": "2026-12-11T02:05:04.023Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
