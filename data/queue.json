@@ -15357,5 +15357,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.3
+  },
+  {
+    "id": "11176050397",
+    "category": "Console",
+    "title": "Mannette ps5",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "prezzo 88% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11176050397-mannette-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00ed5_eHBcYgfJf4svRwfdVvwbPcgM/310x430/78faced8.webp?s=14e69803244100523c92053439f41b960465226c",
+    "addedAt": "2026-12-11T16:14:27.733Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-5€, sotto soglia"
   }
 ]
