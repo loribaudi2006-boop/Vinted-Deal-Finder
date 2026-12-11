@@ -1,50 +1,5 @@
 [
   {
-    "id": "11124889910",
-    "category": "Console",
-    "title": "Caja PS5 vacía",
-    "price": 23,
-    "totalPrice": 24.85,
-    "reason": "prezzo 94% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11124889910-caja-ps5-vacia?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_013f5_JKrNghCYELaz6UapZUKgWWuV/310x430/c0edd057.webp?s=a49e5458868bcd3def853fc45e091ea2f536c4af",
-    "addedAt": "2026-12-07T14:38:34.654Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-5€, sotto soglia"
-  },
-  {
-    "id": "11124884774",
-    "category": "Console",
-    "title": "Xbox one + cadeau",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11124884774-xbox-one-cadeau?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_000f7_e12ynNq2PVKdw4S3L1ekZmhx/310x430/ce84ee58.webp?s=97d39836d6ff22a241743c52a9d1655afc9a117a",
-    "addedAt": "2026-12-07T14:38:34.654Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~21.8€, sotto soglia"
-  },
-  {
-    "id": "11124982925",
-    "category": "Console",
-    "title": "Xbox One",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11124982925-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01049_YsnzGu1VMJSwSMiSbh5chwe3/310x430/3e55f29c.webp?s=8a4e4c002ead334e0550df7a9e60a031b2e68179",
-    "addedAt": "2026-12-07T14:44:47.266Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~16.8€, sotto soglia"
-  },
-  {
     "id": "11125025521",
     "category": "Console",
     "title": "Playstation 4 Pro",
@@ -15391,5 +15346,18 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-0.7€, sotto soglia"
+  },
+  {
+    "id": "11175053038",
+    "category": "Console",
+    "title": "Ps4 pro",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 67% sotto il tipico per PS4 Pro (~180€)",
+    "url": "https://www.vinted.it/items/11175053038-ps4-pro?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_007b0_R9zEfPa5GE4nB6vdYdkgbujv/310x430/7d47c253.webp?s=cdc13f8e6ede2cc3389d348049c72c5284ddb1e8",
+    "addedAt": "2026-12-11T14:47:31.014Z",
+    "processed": false,
+    "triaged": false
   }
 ]
