@@ -15653,8 +15653,11 @@
     "url": "https://www.vinted.it/items/11169984462-ps5-reserver?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_02318_CHMm5VBkv1ABVpDz9K1AKwdt/310x430/6a4917c1.webp?s=a32d17013accce070a87a678fa7f456a13e519e6",
     "addedAt": "2026-12-11T01:42:23.922Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11170087276",
