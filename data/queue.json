@@ -14901,5 +14901,20 @@
     "geminiFault": "Il bottone sinistro puo' presentare drift dopo sessioni di gioco prolungate",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 50
+  },
+  {
+    "id": "11180469936",
+    "category": "Console",
+    "title": "Nintendo 3ds difettoso",
+    "price": 59,
+    "totalPrice": 62.65,
+    "reason": "parola chiave: \"difettoso\"",
+    "url": "https://www.vinted.it/items/11180469936-nintendo-3ds-difettoso?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00000_9bNYwfX5RN8ezo4oGiHZJBk8/310x430/de57a426.webp?s=15be80ef622ddf142b455241fd4c97c0f26667da",
+    "addedAt": "2026-12-11T23:08:51.851Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~17.35€, sotto soglia"
   }
 ]
