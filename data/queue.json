@@ -1,50 +1,5 @@
 [
   {
-    "id": "11120540929",
-    "category": "Console",
-    "title": "Xbox One",
-    "price": 30,
-    "totalPrice": 32.2,
-    "reason": "prezzo 70% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11120540929-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_01f59_PkoUGLmBzXcXEgbtNpDPtJjQ/310x430/1822e572.webp?s=45fec184c60c85c0e0f137356e8531ece12193af",
-    "addedAt": "2026-12-07T06:56:42.151Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~17.8€, sotto soglia"
-  },
-  {
-    "id": "11110495398",
-    "category": "Console",
-    "title": "Nintendo Switch 2 Konsole (nur Karton mit Inlays)",
-    "price": 24.99,
-    "totalPrice": 26.94,
-    "reason": "prezzo 87% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11110495398-nintendo-switch-2-konsole-nur-karton-mit-inlays?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_0215c_JoiYJoRbWhB2pfzJRW68Hpvo/310x430/ec050e24.webp?s=4539d762811e6a7ecde48fa6c8b5ada02fec0ff4",
-    "addedAt": "2026-12-07T06:58:46.524Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-26.94€, sotto soglia"
-  },
-  {
-    "id": "11120556762",
-    "category": "Console",
-    "title": "Faceplate cover ps5 pro",
-    "price": 20,
-    "totalPrice": 21.7,
-    "reason": "prezzo 95% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11120556762-faceplate-cover-ps5-pro?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_01a34_huo9hTLMtRRNrqokqtKSgTwD/310x430/e8a0f28b.webp?s=d11f8107bcf94cb44484d6fd969ce78ddfa56be2",
-    "addedAt": "2026-12-07T07:00:50.619Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~20.3€, sotto soglia"
-  },
-  {
     "id": "11120679590",
     "category": "Console",
     "title": "Switch pas fonctionnel",
@@ -15702,7 +15657,9 @@
     "url": "https://www.vinted.it/items/11170951330-xbox-one-hs?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_01370_qGamteZLuHxJzV18ymUejtyt/310x430/76383a33.webp?s=9974ded0f0fab45be611b60e2200654cfd66f629",
     "addedAt": "2026-12-11T06:44:26.762Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~8.3€, sotto soglia"
   }
 ]
