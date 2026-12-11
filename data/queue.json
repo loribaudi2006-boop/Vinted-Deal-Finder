@@ -14979,5 +14979,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~21.8€, sotto soglia"
+  },
+  {
+    "id": "11180136623",
+    "category": "Console",
+    "title": "Nintendo Switch - leuke accessoires",
+    "price": 19,
+    "totalPrice": 20.65,
+    "reason": "prezzo 90% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11180136623-nintendo-switch-leuke-accessoires?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_018bc_57agzduvBnP3pHx9sQZDsqwU/310x430/f6b7f184.webp?s=18ae36e8d357554b1890e0f3412ff95595cfc489",
+    "addedAt": "2026-12-11T22:21:21.912Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~9.35€, sotto soglia"
   }
 ]
