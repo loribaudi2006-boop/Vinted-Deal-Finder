@@ -1,20 +1,5 @@
 [
   {
-    "id": "11120501619",
-    "category": "Console",
-    "title": "Fc26 sur ps5",
-    "price": 17,
-    "totalPrice": 18.55,
-    "reason": "prezzo 96% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11120501619-fc26-sur-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_02038_Sx4p7vrScCUi3nGXEMnZKUEf/310x430/fa45d3de.webp?s=239364e04ac690e55a678c9c713d3efda5343e02",
-    "addedAt": "2026-12-07T06:42:10.870Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~26.45€, sotto soglia"
-  },
-  {
     "id": "11120540929",
     "category": "Console",
     "title": "Xbox One",
@@ -15701,6 +15686,22 @@
     "url": "https://www.vinted.it/items/11170815190-ps4-slim-in-ottime-condizioni?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_00497_gH4a3fJA9kaZjaBqq8am2Tok/310x430/f656a26c.webp?s=95592cf08267b79dc7866601746d041638588dd8",
     "addedAt": "2026-12-11T05:47:12.090Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11170951330",
+    "category": "Console",
+    "title": "Xbox one HS",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 80% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11170951330-xbox-one-hs?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_01370_qGamteZLuHxJzV18ymUejtyt/310x430/76383a33.webp?s=9974ded0f0fab45be611b60e2200654cfd66f629",
+    "addedAt": "2026-12-11T06:44:26.762Z",
     "processed": false,
     "triaged": false
   }
