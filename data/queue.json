@@ -1,20 +1,5 @@
 [
   {
-    "id": "11122950474",
-    "category": "Console",
-    "title": "Sony playStation 1 scph-5552 PAL con 2 controller – Non testata",
-    "price": 30,
-    "totalPrice": 32.2,
-    "reason": "parola chiave: \"non testata\"",
-    "url": "https://www.vinted.it/items/11122950474-sony-playstation-1-scph-5552-pal-con-2-controller-non-testata?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00202_MbFQPqCgfkuL7J5Beb79XjKs/310x430/566ad16f.webp?s=c87a28669689a8d2278159340ea16c4a78fecd7d",
-    "addedAt": "2026-12-07T11:59:11.497Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~10.8€, sotto soglia"
-  },
-  {
     "id": "11123027623",
     "category": "Console",
     "title": "Ps4 slim",
@@ -15520,5 +15505,18 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~5€, sotto soglia"
+  },
+  {
+    "id": "11173296311",
+    "category": "Console",
+    "title": "PlayStation 5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11173296311-playstation-5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_0234c_jKXhjwJZy3jP1GYahXVxwWcP/310x430/e2e76ff0.webp?s=07c5a21ce13c9dbf5b0238414432ff2801f98a2a",
+    "addedAt": "2026-12-11T12:04:49.717Z",
+    "processed": false,
+    "triaged": false
   }
 ]
