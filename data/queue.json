@@ -14975,7 +14975,10 @@
     "url": "https://www.vinted.it/items/11181706296-cubierta-ps5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_00d4b_VwoMiNLb46eg53VXzx3Kf7Va/310x430/0d848f8c.webp?s=004139118c95e4434ff1450dcb555837609984db",
     "addedAt": "2026-12-12T04:07:27.897Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
