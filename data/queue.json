@@ -1,50 +1,5 @@
 [
   {
-    "id": "11141155000",
-    "category": "Console",
-    "title": "Scatola Nintendo Switch 1 - Vuota - Ottime condizioni",
-    "price": 10,
-    "totalPrice": 11.2,
-    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11141155000-scatola-nintendo-switch-1-vuota-ottime-condizioni?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_021b9_LWzt7LJDR9Pb9xbvsriktZit/310x430/66744429.webp?s=f09e3d9a44a2ddc5a8a704372736266b6d592b08",
-    "addedAt": "2026-12-08T18:21:35.688Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~2€, sotto soglia"
-  },
-  {
-    "id": "11141172134",
-    "category": "Console",
-    "title": "Switch Controller",
-    "price": 35,
-    "totalPrice": 37.45,
-    "reason": "prezzo 82% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11141172134-switch-controller?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_01cd6_HcKikF6UCFMySpJkhJJ6M9KM/310x430/5dcd1dfa.webp?s=38a386ed6ef22fbfb954d9457c132b1c296140ae",
-    "addedAt": "2026-12-08T18:23:39.561Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-5.45€, sotto soglia"
-  },
-  {
-    "id": "11141235188",
-    "category": "Console",
-    "title": "Ps4 1TB + Black Ops 3",
-    "price": 65,
-    "totalPrice": 68.95,
-    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11141235188-ps4-1tb-black-ops-3?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_01c9b_JAn25dXueQtKQpi2MjBmibqh/310x430/bfb689dc.webp?s=b3a6706ea5bcf285d7ac64e3cb8c9bcc43f995bf",
-    "addedAt": "2026-12-08T18:27:46.238Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~16.05€, sotto soglia"
-  },
-  {
     "id": "11141313706",
     "category": "Console",
     "title": "Ps4 noire avec manette et tous le câble",
@@ -15343,5 +15298,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.8
+  },
+  {
+    "id": "11189834049",
+    "category": "Console",
+    "title": "Switch joy con Verbindung schwarz",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11189834049-switch-joy-con-verbindung-schwarz?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01c0c_DzjopWnDG6ikKbHyoBgGe9tA/310x430/d5ce043c.webp?s=0ec12ed2654cb18d877ce65188a9b1c98663d06e",
+    "addedAt": "2026-12-12T18:21:17.790Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2.2€, sotto soglia"
   }
 ]
