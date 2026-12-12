@@ -1,21 +1,5 @@
 [
   {
-    "id": "11132701665",
-    "category": "Console",
-    "title": "PS5 pro + 6 jeux + 2 manettes + support recharge",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11132701665-ps5-pro-6-jeux-2-manettes-support-recharge?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_00c25_3HmSEprc1RguZfc4udW3xJh4/310x430/f841157b.webp?s=2cfde1ad19c95129c7c88c765981bcdfecd50055",
-    "addedAt": "2026-12-08T02:34:15.954Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11132725928",
     "category": "Console",
     "title": "Switch Konsole",
@@ -14943,8 +14927,11 @@
     "url": "https://www.vinted.it/items/11181274480-consola-playstation-4-ps4-mando-inalambrico-indeca-t-rex-cables?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_02384_kqH39TZ2e5DZS8kSfPhcn4Vh/310x430/7bb8e756.webp?s=73a64803babc838ad7f86ebf4d7833fce0f7291b",
     "addedAt": "2026-12-12T02:03:42.043Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11181272978",
@@ -14956,8 +14943,11 @@
     "url": "https://www.vinted.it/items/11181272978-boite-ps5-pro-vide?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_0023b_VG4XkPHT5MKBf2Ah8W9UBFtB/310x430/a86ee020.webp?s=2015b83c5b514e9103b27a75d13f42e538fc52c6",
     "addedAt": "2026-12-12T02:03:42.043Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11181283837",
@@ -14969,7 +14959,10 @@
     "url": "https://www.vinted.it/items/11181283837-nintendo-switch-edition-personnalisee-pokemon?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_02054_Yo711sG6ctD1qMwwLNh8kZaH/310x430/118fc4a9.webp?s=695e0e1b5527cebe5106430f3ed1795f781649ea",
     "addedAt": "2026-12-12T02:05:45.718Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
