@@ -14895,8 +14895,11 @@
     "url": "https://www.vinted.it/items/11181009247-ps4-fat-500gb?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00666_VZzwUMV79UNT4GWoptHuWaQY/310x430/3009fd69.webp?s=4bad5f33079e7a091fd824a7a5a1e6d4ab5dfe84",
     "addedAt": "2026-12-12T01:08:02.481Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11181005642",
@@ -14908,8 +14911,11 @@
     "url": "https://www.vinted.it/items/11181005642-caja-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00122_gdK5MRVUhTiywB6UhmSHB8gc/310x430/b3db18e5.webp?s=64dd54ad41bb12f87866af3901e9c9ce459f300f",
     "addedAt": "2026-12-12T01:08:02.482Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11181152343",
