@@ -1,20 +1,5 @@
 [
   {
-    "id": "11139232782",
-    "category": "Console",
-    "title": "Ps4 (1 controller)",
-    "price": 65,
-    "totalPrice": 68.95,
-    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11139232782-ps4-1-controller?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_00788_DDkdMy8Ngka6ePMLXsZhE2bu/310x430/d4a9c807.webp?s=c91a6adeaea383a9620a529737423022134e1250",
-    "addedAt": "2026-12-08T16:05:33.446Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~30.05€, sotto soglia"
-  },
-  {
     "id": "11139323495",
     "category": "Console",
     "title": "PlayStation VR (1. Generation) für die PS4",
@@ -15316,5 +15301,65 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~20.75€, sotto soglia"
+  },
+  {
+    "id": "11187954194",
+    "category": "Console",
+    "title": "Xbox one avec manette",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 60% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11187954194-xbox-one-avec-manette?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_015ec_2AdZS2kdj4qrAzYkbBgCPV1J/310x430/fa753755.webp?s=424b65ebe8a04099c341041fefb3874b6632a7ad",
+    "addedAt": "2026-12-12T16:00:50.177Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25.3€, sotto soglia"
+  },
+  {
+    "id": "11188032304",
+    "category": "Console",
+    "title": "Pochette protection switch 1",
+    "price": 8,
+    "totalPrice": 9.1,
+    "reason": "prezzo 96% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11188032304-pochette-protection-switch-1?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0082c_fX9RPksZdFbPiguib4bv9Uhe/310x430/0266eebd.webp?s=a35d2d4dae1e5a0a6d6d8246d093a362f0a238dc",
+    "addedAt": "2026-12-12T16:04:57.567Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~5.9€, sotto soglia"
+  },
+  {
+    "id": "11188080180",
+    "category": "Console",
+    "title": "Xbox one",
+    "price": 35,
+    "totalPrice": 37.45,
+    "reason": "prezzo 65% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11188080180-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01721_arRVBjfSeZG7a9RzRquvhorR/310x430/8d64ecbe.webp?s=528681d0ae3591838f825a2153898fcc18e4ff05",
+    "addedAt": "2026-12-12T16:09:04.981Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~22.55€, sotto soglia"
+  },
+  {
+    "id": "11188064680",
+    "category": "Console",
+    "title": "Aider moi à acheter une ps5",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 87% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11188064680-aider-moi-a-acheter-une-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00ff8_Qk1FEbq7h68wYUnJoJ419RsL/310x430/893a175b.webp?s=6ae617d4606a8a781ddf2a7f198cb5b130747060",
+    "addedAt": "2026-12-12T16:09:04.981Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-53.2€, sotto soglia"
   }
 ]
