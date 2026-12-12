@@ -14917,5 +14917,31 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11181109645",
+    "category": "Console",
+    "title": "Nintendo switch",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 66% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11181109645-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01f29_PJ2A9z2q16rtpQZoSj7peorB/310x430/bf265f3a.webp?s=d37278d7e6ecb56d4b12b2e053d98ef90506db44",
+    "addedAt": "2026-12-12T06:48:08.536Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11181132758",
+    "category": "Console",
+    "title": "Nintendo switch",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 71% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11181132758-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_023b7_vkd596KrmeT94Hqzq846eGS3/310x430/eeefe0cb.webp?s=7a2d1c6e0dc33198b949715c0267e238ed6bab30",
+    "addedAt": "2026-12-12T06:48:08.536Z",
+    "processed": false,
+    "triaged": false
   }
 ]
