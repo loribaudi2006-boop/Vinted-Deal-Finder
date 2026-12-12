@@ -1,20 +1,5 @@
 [
   {
-    "id": "11133651019",
-    "category": "Console",
-    "title": "Supporto da parete progettato su misura per PlayStation 5 Slim versione con lettore disco",
-    "price": 22,
-    "totalPrice": 23.8,
-    "reason": "prezzo 94% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11133651019-supporto-da-parete-progettato-su-misura-per-playstation-5-slim-versione-con-lettore-disco?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_018f5_WEi5EfVhf5kLxnE5rSNFAuzR/310x430/d0a59887.webp?s=41e9cb88f1a29aed7168ca753241e20b18bdcd4d",
-    "addedAt": "2026-12-08T07:12:34.235Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-10€, sotto soglia"
-  },
-  {
     "id": "11133727948",
     "category": "Console",
     "title": "Boîte de switch",
@@ -14928,8 +14913,10 @@
     "url": "https://www.vinted.it/items/11181109645-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_01f29_PJ2A9z2q16rtpQZoSj7peorB/310x430/bf265f3a.webp?s=d37278d7e6ecb56d4b12b2e053d98ef90506db44",
     "addedAt": "2026-12-12T06:48:08.536Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   },
   {
     "id": "11181132758",
@@ -14941,7 +14928,39 @@
     "url": "https://www.vinted.it/items/11181132758-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_023b7_vkd596KrmeT94Hqzq846eGS3/310x430/eeefe0cb.webp?s=7a2d1c6e0dc33198b949715c0267e238ed6bab30",
     "addedAt": "2026-12-12T06:48:08.536Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-58.45€, sotto soglia"
+  },
+  {
+    "id": "11178285292",
+    "category": "Console",
+    "title": "Displayschutz Nintendo Switch OLED / Hartglas / Schutzfolie",
+    "price": 12.5,
+    "totalPrice": 13.83,
+    "reason": "prezzo 95% sotto il tipico per Switch OLED (~260€)",
+    "url": "https://www.vinted.it/items/11178285292-displayschutz-nintendo-switch-oled-hartglas-schutzfolie?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00755_HsbF129tjMnLpRnnXib2bYR5/310x430/13def7bf.webp?s=65bf893fe5341ad0adfdf9ce736df4fa447c9928",
+    "addedAt": "2026-12-12T07:11:27.182Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-10€, sotto soglia"
+  },
+  {
+    "id": "11182216962",
+    "category": "Console",
+    "title": "Chargeur de switch",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11182216962-chargeur-de-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_0086c_QtAgkuvbrR9fXie6qVr17Ev4/310x430/562d49da.webp?s=f7706af28fb38d6d311e7e60d9875a3ee9635a2a",
+    "addedAt": "2026-12-12T07:19:42.908Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~1.8€, sotto soglia"
   }
 ]
