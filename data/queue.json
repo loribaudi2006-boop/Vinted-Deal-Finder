@@ -1,20 +1,5 @@
 [
   {
-    "id": "11135002299",
-    "category": "Console",
-    "title": "Nintendo Switch Lite Reparar/Piezas",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "prezzo 71% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11135002299-nintendo-switch-lite-repararpiezas?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_0208a_vDZXniz9xDb6KD6LkR4WZy6W/310x430/35478884.webp?s=2133da3933941c475156f411429ab76c61342cc9",
-    "addedAt": "2026-12-08T10:20:54.516Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~16.55€, sotto soglia"
-  },
-  {
     "id": "11130939138",
     "category": "Console",
     "title": "Nintendo switch oled BOX.",
@@ -15085,5 +15070,56 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 60
+  },
+  {
+    "id": "11183470026",
+    "category": "Console",
+    "title": "Nitendo - Switch",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11183470026-nitendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01e4d_iHj9Tvz5wEUqPB1Vyi6M4kDk/310x430/98202e25.webp?s=7b1cb571934a655c2fd1968ff185ded92ef67908",
+    "addedAt": "2026-12-12T10:13:21.408Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n3\nRemoved!\n+ 2\nElectronicsVideo games & consolesConsolesNintendo Consoles\nSold\nNitendo - Switch\nGood·Nintendo·Uploaded 3 min ago\n\n€50.00\n\n€53.20incl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nGood\nUploaded\n3 min ago\nFunktioniert alles\nMit Zubehör\nDas Display hat ein paar Kratzer\nIst auf Werkeinstellung zurückgestellt\n\nPrivatverkauf ohne Rücknahme oder Gewähr!\n... more\nShipping\nfrom €11.99\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nflocke4820\n12\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen an hour ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n\nBe Lenka\n\n38 · Good\n\n€50.00\n€53.20\nincl.\n13\n\nAmmonit Anhänger\n\nNew without tags\n\n€20.00\n€21.70\nincl.\n10\n\nHamsterhaus Keramik\n\nVery good\n\n€8.00\n€9.10\nincl.\n4\n\nKotbeutel Spender - Gakisackerl Spender\n\nNew without tags\n\n€10.00\n€11.20\nincl.\n7\n\nHundeleine - Paracord\n\nOne size · New without tags\n\n€15.00\n€16.45\nincl.\n6\n\nSoul Bottles 1 Liter\n\nGood\n\n€20.00\n€21.70\nincl.\n2\n\nAmmonit Anhänger\n\nVery good\n\n€20.00\n€21.70\nincl.\n1\n\nSchneeflocke Ring\n\n18.1 mm Ø · Very good\n\n€5.00\n€5.95\nincl.\n57\n\nDer kleine Prinz - Fuchs Stofftier\n\nOne size · Very good\n\n€20.00\n€21.70\nincl.\n10\n\nHamsterhaus Keramik\n\nNew without tags\n\n€8.00\n€9.10\nincl.\n16\n\nAmmonit Anhänger\n\nNew without tags\n\n€25.00\n€26.95\nincl.\n1\n\nON Schuhe\n\n38 · Very good\n\n€120.00\n€126.70\nincl.\n\nTamaris\n\nGood\n\n€15.00\n€16.45\nincl.\n\nTasche für Hundespaziergang\n\nNew without tags\n\n€10.00\n€11.20\nincl.\n1\n\nKerzenhalter Glas\n\nNew without tags\n\n€5.00\n€5.95\nincl.\n1\n\nHandytasche Handyhülle\n\nNew without tags\n\n€10.00\n€11.20\nincl.\n1\n\nUhrenband aus Silikon\n\n39–42 mm · New without tags\n\n€10.00\n€11.20\nincl.\n1\n\nKindle - Schutzhülle Case\n\nNew without tags\n\n€10.00\n€11.20\nincl.\n1\n\nHamsterhaus Keramik\n\nNew without tags\n\n€8.00\n€9.10\nincl.\n8\n\nHundeleine - Paracord\n\nOne size · New without tags\n\n€20.00\n€21.70\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌",
+    "geminiFault": "Il display ha un paar Kratzer (qualche graffio)",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 65
+  },
+  {
+    "id": "11183462715",
+    "category": "Console",
+    "title": "Console ps4 blanche",
+    "price": 47,
+    "totalPrice": 50.05,
+    "reason": "prezzo 64% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11183462715-console-ps4-blanche?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_019be_htJgN4BQyMk6TL8NBV8jxk6m/310x430/197bb5e5.webp?s=f966f8753ea0ae1478a66ba89c1dc9f4d20bf6d6",
+    "addedAt": "2026-12-12T10:13:21.408Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25€, sotto soglia"
+  },
+  {
+    "id": "11183509609",
+    "category": "Console",
+    "title": "Nintendo switch 1 senza scatola",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11183509609-nintendo-switch-1-senza-scatola?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00fe3_SUcsfGx2R8VJV6dYCAmiE54E/310x430/0eddc692.webp?s=1b930a183f082b606387e42e06a5e761e445fe99",
+    "addedAt": "2026-12-12T10:17:29.197Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n1\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nSold\nNintendo switch 1 senza scatola\nGood·Nintendo·Uploaded just now\n\n€60.00\n\n€63.70incl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nGood\nUploaded\nJust now\nUna levetta di uno dei due joy con non va\nShipping\nfrom €4.09\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nshanavalentina\n79\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 3 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n11\n\nMarvel\n\nNew with tags\n\n€10.00\n€11.20\nincl.\n\nOVS\n\n7 years / 122 cm · Good\n\n€10.00\n€11.20\nincl.\n3\n\nIDEXE'\n\n24-36 months / 92 cm · Very good\n\n€7.00\n€8.05\nincl.\n\nPrimark\n\n3 years / 98 cm · Very good\n\n€1.00\n€1.75\nincl.\n8\n\nCollana lunga con farfalla blu\n\nVery good\n\n€4.00\n€4.90\nincl.\n\nTerranova\n\nM / 38 / 10 · New with tags\n\n€12.00\n€13.30\nincl.\n1\n\nH&M\n\n4 years / 104 cm · Good\n\n€3.00\n€3.85\nincl.\n1\n\nGarnier\n\nNew with tags\n\n€3.60\n€4.48\nincl.\n3\n\nH&M\n\n24-36 months / 92 cm · Good\n\n€12.00\n€13.30\nincl.\n1\n\nTezenis\n\n24-36 months / 92 cm · Good\n\n€5.00\n€5.95\nincl.\n9\n\nLotto\n\nM | 43–46 · New with tags\n\n€5.00\n€5.95\nincl.\n2\n\nH&M\n\n4 years / 104 cm · Very good\n\n€3.00\n€3.85\nincl.\n1\n\nCASIO\n\nOne size · Good\n\n€10.00\n€11.20\nincl.\n\nShein\n\nL / 40 / 12 · Very good\n\n€2.00\n€2.80\nincl.\n3\n\nPrimark\n\n5 years / 110 cm · Very good\n\n€3.00\n€3.85\nincl.\n1\n\nDisney Baby\n\n3-6 months / 62 cm · New with tags\n\n€6.00\n€7.00\nincl.\n\nHiBeauty\n\nNew with tags\n\n€12.00\n€13.30\nincl.\n\nGUESS\n\n4 years / 104 cm · Very good\n\n€25.00\n€26.95\nincl.\n\nTerranova\n\nS / 36 / 8 · New with tags\n\n€12.00\n€13.30\nincl.\n\nPrimark\n\n3 years / 98 cm · Very good\n\n€2.50\n€3.33\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling",
+    "geminiFault": "Una levetta di uno dei due joy con non va",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 46.3
   }
 ]
