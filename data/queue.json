@@ -14948,5 +14948,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11180679566",
+    "category": "Console",
+    "title": "Nintendo DS Fat Phat Blu NTR-001 - Touch da sistemare / Per Ricambi",
+    "price": 54.9,
+    "totalPrice": 58.35,
+    "reason": "parola chiave: \"per ricambi\"",
+    "url": "https://www.vinted.it/items/11180679566-nintendo-ds-fat-phat-blu-ntr-001-touch-da-sistemare-per-ricambi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_02451_TCFdecWD17vX8JCq3LGJc8kq/310x430/f47f36e8.webp?s=d7a43cefd5840d22aec24f3cc87c11dca8c037ff",
+    "addedAt": "2026-12-12T03:34:27.079Z",
+    "processed": false,
+    "triaged": false
   }
 ]
