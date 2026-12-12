@@ -14959,6 +14959,22 @@
     "url": "https://www.vinted.it/items/11180679566-nintendo-ds-fat-phat-blu-ntr-001-touch-da-sistemare-per-ricambi?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_02451_TCFdecWD17vX8JCq3LGJc8kq/310x430/f47f36e8.webp?s=d7a43cefd5840d22aec24f3cc87c11dca8c037ff",
     "addedAt": "2026-12-12T03:34:27.079Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11181706296",
+    "category": "Console",
+    "title": "Cubierta ps5",
+    "price": 4,
+    "totalPrice": 4.9,
+    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11181706296-cubierta-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00d4b_VwoMiNLb46eg53VXzx3Kf7Va/310x430/0d848f8c.webp?s=004139118c95e4434ff1450dcb555837609984db",
+    "addedAt": "2026-12-12T04:07:27.897Z",
     "processed": false,
     "triaged": false
   }
