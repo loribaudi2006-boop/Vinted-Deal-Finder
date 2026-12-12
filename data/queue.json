@@ -1,20 +1,5 @@
 [
   {
-    "id": "11134434930",
-    "category": "Console",
-    "title": "Boite console PlayStation 5",
-    "price": 25,
-    "totalPrice": 26.95,
-    "reason": "prezzo 93% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11134434930-boite-console-playstation-5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01336_sW1zd6or3SGLKVSjiqur14c8/310x430/605395d0.webp?s=7954d9279faf58314a00cc4b901534798fd9bc42",
-    "addedAt": "2026-12-08T09:23:03.873Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-5€, sotto soglia"
-  },
-  {
     "id": "11134535123",
     "category": "Console",
     "title": "Ps4 Slim",
@@ -14989,5 +14974,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 46.8
+  },
+  {
+    "id": "11182967318",
+    "category": "Console",
+    "title": "Xbox One noire + jeu The Division",
+    "price": 35,
+    "totalPrice": 37.45,
+    "reason": "prezzo 65% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11182967318-xbox-one-noire-jeu-the-division?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_01271_UqfXgKBjxgBPNW5SNkSLzwPr/310x430/3493a356.webp?s=5dfcc17bf265fcc6a52e3604109170f645cc76bd",
+    "addedAt": "2026-12-12T09:23:40.760Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25.55€, sotto soglia"
   }
 ]
