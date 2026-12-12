@@ -1,20 +1,5 @@
 [
   {
-    "id": "11134252194",
-    "category": "Console",
-    "title": "Xbox one 500mb",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11134252194-xbox-one-500mb?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_02514_os9cfkUsaNQRGYzpuvkPkK4X/310x430/73732be0.webp?s=e2bde83e60f1bf007302ae0eab9f2efd3a244d48",
-    "addedAt": "2026-12-08T09:00:20.924Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~21.8€, sotto soglia"
-  },
-  {
     "id": "11129363229",
     "category": "Console",
     "title": "Volant pour switch 2",
@@ -14953,5 +14938,35 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.3
+  },
+  {
+    "id": "11182730750",
+    "category": "Console",
+    "title": "Xbox one",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11182730750-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0125a_BnQDEy4V3RN5ip3iu4p1kXXW/310x430/30d9b509.webp?s=eca8f39cdf986581efa3b7ec0db53366a3f2c11d",
+    "addedAt": "2026-12-12T08:54:44.911Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~11.8€, sotto soglia"
+  },
+  {
+    "id": "11181112286",
+    "category": "Console",
+    "title": "Servizio mod Switch v1",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11181112286-servizio-mod-switch-v1?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00f1f_vmVt4wgHsQ4XtXzY7jFrBmhP/310x430/4145f5cc.webp?s=012e593211c24bbdf8e6b2117f249710b0e3ead9",
+    "addedAt": "2026-12-12T09:00:56.470Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-53.2€, sotto soglia"
   }
 ]
