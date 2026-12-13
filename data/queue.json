@@ -15071,5 +15071,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11194154372",
+    "category": "Console",
+    "title": "ps4 con cavi incluso",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11194154372-ps4-con-cavi-incluso?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_0119a_BULmgJPnokYn7MPsTzD2wzAV/310x430/1ada1ae6.webp?s=1d152adde3d115cdef6727ab4de84544bc1b12ec",
+    "addedAt": "2026-12-13T03:32:19.707Z",
+    "processed": false,
+    "triaged": false
   }
 ]
