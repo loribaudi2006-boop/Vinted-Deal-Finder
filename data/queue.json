@@ -15281,5 +15281,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~0.8€, sotto soglia"
+  },
+  {
+    "id": "11197123249",
+    "category": "Console",
+    "title": "Switch spiele halter box",
+    "price": 8,
+    "totalPrice": 9.1,
+    "reason": "prezzo 96% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11197123249-switch-spiele-halter-box?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0163a_NLPyV5JYrr8jMC7L91yPJfap/310x430/30b23c5c.webp?s=ba89877f2bd9952d4a47870079e00b57d3deea9a",
+    "addedAt": "2026-12-13T11:26:23.095Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~4€, sotto soglia"
   }
 ]
