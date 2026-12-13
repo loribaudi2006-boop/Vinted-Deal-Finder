@@ -1,20 +1,5 @@
 [
   {
-    "id": "11146987772",
-    "category": "Console",
-    "title": "PS4 clásica 500Gb",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11146987772-ps4-clasica-500gb?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_012d9_iUWcXb6WNt7MwzVNfarLrPxH/310x430/9b609bb0.webp?s=fc1519860c1cb7ba253dcde617a5f5492094d5d8",
-    "addedAt": "2026-12-09T08:09:19.818Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~25.3€, sotto soglia"
-  },
-  {
     "id": "11147022084",
     "category": "Console",
     "title": "PlayStation 5 SLIM con gta6 e Fifa27",
@@ -15086,5 +15071,23 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~11.3€, sotto soglia"
+  },
+  {
+    "id": "11194982996",
+    "category": "Console",
+    "title": "Playstation 4",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11194982996-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_017e3_BR7iFruTMFrRN8r4Jd6njeNN/310x430/f3001d47.webp?s=a6d1bf448fa4d48ee7488e7936857ed9086a2e4c",
+    "addedAt": "2026-12-13T08:10:12.134Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nRemoved!\n+ 1\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlaystation 4\nVery good·PlayStation·Uploaded a minute ago\n\n€65.00\n\n€68.95incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nVery good\nUploaded\na minute ago\nPlaystation 4 in ottime condizioni funzionante dotata del suo cavo di alimentazione\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nalessiotampu\n101\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 12 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n\nOxdog\n\nGood\n\n€48.00\n€51.10\nincl.\n1\n\nPuma\n\nL · New without tags\n\n€8.00\n€9.10\nincl.\n16\n\nBollé\n\nNew with tags\n\n€30.00\n€32.20\nincl.\n33\n\nPool\n\nVery good\n\n€8.00\n€9.10\nincl.\n18\n\nSamsung Galaxy A56\n\nVery good\n\n€240.00\n€252.70\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nCookie Settings\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 31.05
   }
 ]
