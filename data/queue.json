@@ -1,23 +1,5 @@
 [
   {
-    "id": "11157196512",
-    "category": "Console",
-    "title": "xbox one s",
-    "price": 35,
-    "totalPrice": 37.45,
-    "reason": "prezzo 65% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11157196512-xbox-one-s?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_0032c_CCXrWofc7dAL49BgfEDPdiS1/310x430/351e925c.webp?s=c2941c57ecec483d29b7e546ce3dc855217f76cf",
-    "addedAt": "2026-12-09T22:54:47.461Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n2\nRemoved!\nElectronicsVideo games & consolesConsolesXbox Consoles\nxbox one s\nSatisfactory·Xbox·Uploaded 2 min ago\n\n€35.00\n\n€37.45incl. Vinted fee\nBrandXbox\nPlatform\nXbox One\nCondition\nSatisfactory\nUploaded\n2 min ago\nfunziona perfettamente solo che li si e tolto il pulsante sotto lil tasto xbox nero e a un piccolo problema al hdmi ma va\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nshops37\n0\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 28 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "Manca il pulsante di sincronizzazione sotto il tasto Xbox nero e piccolo problema alla porta HDMI",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 32.55
-  },
-  {
     "id": "11157333027",
     "category": "Console",
     "title": "Fan g-story Xbox series s",
@@ -16706,5 +16688,20 @@
     "geminiFault": "Ne lis plus les cartes jeu",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 31.3
+  },
+  {
+    "id": "11207671284",
+    "category": "Console",
+    "title": "Nintendo Switch accessoires bundel - Tas en oplader",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 79% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11207671284-nintendo-switch-accessoires-bundel-tas-en-oplader?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_0005e_g1zpbfB2ctwHkoUTg7bWjDut/310x430/994d30d9.webp?s=5952467d18aabcb4ad56b5c1105662c831154696",
+    "addedAt": "2026-12-13T23:00:08.643Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-12.7€, sotto soglia"
   }
 ]
