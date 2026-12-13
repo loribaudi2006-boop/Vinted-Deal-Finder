@@ -1,20 +1,5 @@
 [
   {
-    "id": "11149315461",
-    "category": "Console",
-    "title": "Façade PS5 au couleurs de GTA 6",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "prezzo 86% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11149315461-facade-ps5-au-couleurs-de-gta-6?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_01e43_hAyzW35gKcL173FjPTqvUR7L/310x430/de3fea28.webp?s=de1cb825622023e404febbee478f8cf461360b7f",
-    "addedAt": "2026-12-09T12:25:11.947Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-23.45€, sotto soglia"
-  },
-  {
     "id": "11149498518",
     "category": "Console",
     "title": "Nitendo switch l",
@@ -15530,5 +15515,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~3.8€, sotto soglia"
+  },
+  {
+    "id": "11198086794",
+    "category": "Console",
+    "title": "Se vende para piezas mando PS5",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 95% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11198086794-se-vende-para-piezas-mando-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00de0_htvEKguXusyH5fRHAYFaZ55c/310x430/9297665f.webp?s=ddd80dec6e5f239418c7ac09969f51275a9af9b4",
+    "addedAt": "2026-12-13T12:32:30.254Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~8.3€, sotto soglia"
+  },
+  {
+    "id": "11198077984",
+    "category": "Console",
+    "title": "Support nintendo switch",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11198077984-support-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01342_Fahq9XKge4RV18irwKa4aaNP/310x430/fd762fbd.webp?s=a2ca2b46e576e438482e2c0a028758fa25a0538f",
+    "addedAt": "2026-12-13T12:32:30.255Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-22.2€, sotto soglia"
   }
 ]
