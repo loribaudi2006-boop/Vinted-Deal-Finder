@@ -15112,7 +15112,9 @@
     "url": "https://www.vinted.it/items/11194681273-ps4-console?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_01fe9_LXFz5dQ4QVtR829h796oJyJA/310x430/af91b1a2.webp?s=b6e096162deec6ce7b45179a7ab82ba6e7e03a39",
     "addedAt": "2026-12-13T06:53:25.514Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~20€, sotto soglia"
   }
 ]
