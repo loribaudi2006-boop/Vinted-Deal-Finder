@@ -15043,5 +15043,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 58.4
+  },
+  {
+    "id": "11193264188",
+    "category": "Console",
+    "title": "Boîte vide Nintendo switch vide",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11193264188-boite-vide-nintendo-switch-vide?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00234_A33n8xuAPGMzSFoJUQXQkxC9/310x430/d19ce13f.webp?s=f76f122ae4662ecdc95d0d515a7abd87092b20df",
+    "addedAt": "2026-12-13T00:02:45.252Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-6€, sotto soglia"
   }
 ]
