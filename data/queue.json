@@ -15066,7 +15066,10 @@
     "url": "https://www.vinted.it/items/11193769942-ps4-slim-1tb-18-jogos-cabos-sem-comando-oportunidade?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_00705_qgfsZb36hkGthzMYC9YJmQQZ/310x430/5ff769b9.webp?s=39f8d13cfd59b5c375a4862d215ce729bad68ab3",
     "addedAt": "2026-12-13T01:51:34.316Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
