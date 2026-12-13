@@ -15110,5 +15110,35 @@
     "geminiFault": "Console da riparare/per parti di ricambio, si accendeva l'ultima volta, effettuati interventi sul lettore ottico (2 dischi inseriti con successo)",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 32.3
+  },
+  {
+    "id": "11195211368",
+    "category": "Console",
+    "title": "Suporte PlayStation 5 / Xbox",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11195211368-suporte-playstation-5-xbox?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01b3b_oHne4ECj1nG9fuqd1Uuxjneo/310x430/eaf6b8f1.webp?s=140da3c3f51b864f07824b59ff44ee13cb03d9b3",
+    "addedAt": "2026-12-13T08:45:18.339Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~1€, sotto soglia"
+  },
+  {
+    "id": "11195230986",
+    "category": "Console",
+    "title": "Switch tv",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11195230986-switch-tv?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_018d2_nP7r7ktLPk1DFjHaEtmhX7xQ/310x430/a12a14d2.webp?s=1e7a9266a2d7eab411ac13443a9c0256d9a684bf",
+    "addedAt": "2026-12-13T08:47:22.076Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~10.8€, sotto soglia"
   }
 ]
