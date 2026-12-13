@@ -15140,5 +15140,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 31.05
+  },
+  {
+    "id": "11195350111",
+    "category": "Console",
+    "title": "Xbox one 500 Gb",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 70% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11195350111-xbox-one-500-gb?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01740_QPtmkHG7wikZEiCWmyPWiBnE/310x430/fb0da095.webp?s=2471bcd54565065aef4e57d7e12fbe78fccc930a",
+    "addedAt": "2026-12-13T09:03:53.740Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~27.8€, sotto soglia"
   }
 ]
