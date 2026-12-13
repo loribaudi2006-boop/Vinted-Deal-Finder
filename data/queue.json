@@ -15073,5 +15073,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-23.7€, sotto soglia"
+  },
+  {
+    "id": "11193401004",
+    "category": "Console",
+    "title": "Vend accessoire switch",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 79% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11193401004-vend-accessoire-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_01e1d_rCq6RbkzGpa3ia9pxMQwEGD1/310x430/4e879dd0.webp?s=8ded99d1b59cca9335770c8a4e5a992353ce92c4",
+    "addedAt": "2026-12-13T00:29:30.507Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-7.7€, sotto soglia"
   }
 ]
