@@ -1,35 +1,5 @@
 [
   {
-    "id": "11150903675",
-    "category": "Console",
-    "title": "Façade PS5 (1ère génération)",
-    "price": 40,
-    "totalPrice": 42.7,
-    "reason": "prezzo 89% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11150903675-facade-ps5-1ere-generation?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01baa_roHDgkcqHXQenEi9hUHShjSf/310x430/52eb6321.webp?s=00d5c96c2c3b6f7385b6833b43b7b935fab9e1ef",
-    "addedAt": "2026-12-09T14:37:29.440Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-12.7€, sotto soglia"
-  },
-  {
-    "id": "11150923111",
-    "category": "Console",
-    "title": "Ricambi Xbox One",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 99% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11150923111-ricambi-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_004a6_6eGvWdS4u6SGXArTUuJfrwxG/310x430/9f12cfc1.webp?s=fe92c1adc36a4b1cd8b16d4770669bb1e385ce6d",
-    "addedAt": "2026-12-09T14:39:33.120Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-2€, sotto soglia"
-  },
-  {
     "id": "11151035183",
     "category": "Console",
     "title": "Ps5 slim disc édition 1 to de stockage",
@@ -15977,5 +15947,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~22.3€, sotto soglia"
+  },
+  {
+    "id": "11200099681",
+    "category": "Console",
+    "title": "PS3 fat non testata",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "parola chiave: \"non testata\"",
+    "url": "https://www.vinted.it/items/11200099681-ps3-fat-non-testata?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_000f7_mFrXwmkSbZoamwjPRwTGXpst/310x430/f8cd2c49.webp?s=389a7de06dfebe71194f06d0e547f941e56d8d26",
+    "addedAt": "2026-12-13T14:39:08.557Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15.8€, sotto soglia"
+  },
+  {
+    "id": "11180720286",
+    "category": "Console",
+    "title": "Recherche une PS5 SLIM",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11180720286-recherche-une-ps5-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_026a3_KkTBUeiqT5GavjAhuwLf2beF/310x430/e13cf154.webp?s=40704b6bdd385d71c6ad42b2a3b9404bad5055d7",
+    "addedAt": "2026-12-13T14:42:13.710Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
   }
 ]
