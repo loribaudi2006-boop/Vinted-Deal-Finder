@@ -15066,7 +15066,10 @@
     "url": "https://www.vinted.it/items/11193583348-xbox-series-x-1-tb?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_009d1_PST4Cb9Lw7KfhLuV2tDDTf56/310x430/76f20025.webp?s=7da60fdebf717f138e05ab75f4e97e69e024c972",
     "addedAt": "2026-12-13T01:08:32.369Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
