@@ -16682,5 +16682,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~5€, sotto soglia"
+  },
+  {
+    "id": "11208363409",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11208363409-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_02218_NhU3XVmXD2xkUppdq4TUVYd9/310x430/97fc82f4.webp?s=a3a46ec3c38faf5bac2e39c3930cd03d8d386ed7",
+    "addedAt": "2026-12-14T00:48:46.672Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~16.55€, sotto soglia"
   }
 ]
