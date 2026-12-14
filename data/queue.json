@@ -1,20 +1,5 @@
 [
   {
-    "id": "11169095884",
-    "category": "Console",
-    "title": "Soportes para PS4 fat",
-    "price": 6,
-    "totalPrice": 7,
-    "reason": "prezzo 95% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11169095884-soportes-para-ps4-fat?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_014bb_RESVqmYtGbvZKoq41u7JHiqx/310x430/04b1994f.webp?s=ac003b6b722d89d163b3a4f78cada2644833618b",
-    "addedAt": "2026-12-10T22:52:43.113Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~1€, sotto soglia"
-  },
-  {
     "id": "11169181336",
     "category": "Console",
     "title": "Mochila de ps5",
@@ -16612,7 +16597,24 @@
     "url": "https://www.vinted.it/items/11219654779-ps4-blanche-a-vendre?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_00cba_BgS6LnkhdrY6uwAXjf2rQJBg/310x430/630e587f.webp?s=dc085443683016b71d90a0cb5f11c25d84c70ed0",
     "addedAt": "2026-12-14T22:50:59.249Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~26.3€, sotto soglia"
+  },
+  {
+    "id": "11219709631",
+    "category": "Console",
+    "title": "Capas Painéis Laterais PS5 Edição The Last of Us Preto Mate - NOVAS",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 92% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11219709631-capas-paineis-laterais-ps5-edicao-the-last-of-us-preto-mate-novas?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_019fd_g48BmU5HLKL8uguxqaPaBbvu/310x430/39ceb470.webp?s=d628ac093bdbe60e07d3343dc2f0377a719daec3",
+    "addedAt": "2026-12-14T22:59:14.088Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~10.8€, sotto soglia"
   }
 ]
