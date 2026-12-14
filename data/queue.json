@@ -16665,5 +16665,18 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~16.55€, sotto soglia"
+  },
+  {
+    "id": "11208518410",
+    "category": "Console",
+    "title": "alimentare xbox one",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 85% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11208518410-alimentare-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01735_2qaTeuuJDd6Tjn8BijgAEqyG/310x430/2a7b4095.webp?s=68a155c9ef2796aba697237c955d4dd4d9a57d04",
+    "addedAt": "2026-12-14T01:17:29.561Z",
+    "processed": false,
+    "triaged": false
   }
 ]
