@@ -1,21 +1,5 @@
 [
   {
-    "id": "11158150437",
-    "category": "Console",
-    "title": "Nintendo switch lite",
-    "price": 65,
-    "totalPrice": 68.95,
-    "reason": "prezzo 66% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11158150437-nintendo-switch-lite?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_01412_pC56GArGyAggQzbR3WYUB5Hw/310x430/7bcbceac.webp?s=1a1acccec99e5cf4736cbb1ba48fd7759a0a4c25",
-    "addedAt": "2026-12-10T01:47:02.949Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11158252511",
     "category": "Console",
     "title": "Ps4 + manette",
@@ -16676,8 +16660,11 @@
     "url": "https://www.vinted.it/items/11208518410-alimentare-xbox-one?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_01735_2qaTeuuJDd6Tjn8BijgAEqyG/310x430/2a7b4095.webp?s=68a155c9ef2796aba697237c955d4dd4d9a57d04",
     "addedAt": "2026-12-14T01:17:29.561Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11208631788",
@@ -16702,6 +16689,19 @@
     "url": "https://www.vinted.it/items/11208653836-playstation-4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_00a04_Nse4dhZgbQRjBVQTqwre8Gq7/310x430/5e02ba7b.webp?s=87bc17b7f8b3a44f4d282f5ab966795dd1667392",
     "addedAt": "2026-12-14T01:44:08.588Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11208661857",
+    "category": "Console",
+    "title": "Een PlayStation 4 slim.spelcomputer",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11208661857-een-playstation-4-slimspelcomputer?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_02638_pm9u73UqofJGEyQQQm688zX8/310x430/56852dd1.webp?s=91edb38ebe69754579ba47d00fcea38cd19cadc3",
+    "addedAt": "2026-12-14T01:46:11.530Z",
     "processed": false,
     "triaged": false
   }
