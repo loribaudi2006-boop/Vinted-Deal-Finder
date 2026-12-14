@@ -1,20 +1,5 @@
 [
   {
-    "id": "11164112013",
-    "category": "Console",
-    "title": "Cagnotte pour m'acheter une ps5",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11164112013-cagnotte-pour-macheter-une-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_019f6_DXrktNeK9Wvg9AQg3pe4FA7p/310x430/679e0ead.webp?s=38f920a8e38d6ccf4dd2aeb033a69724afd76763",
-    "addedAt": "2026-12-10T15:50:54.931Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-1.75€, sotto soglia"
-  },
-  {
     "id": "11164239039",
     "category": "Console",
     "title": "Cagnotte pour m'acheter ps5",
@@ -16727,5 +16712,23 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~25€, sotto soglia"
+  },
+  {
+    "id": "11214530272",
+    "category": "Console",
+    "title": "Ps5 appena revisionata completa",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 84% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11214530272-ps5-appena-revisionata-completa?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_016d9_oW2JgWn2KCWyxDU6dY4SbSXp/310x430/fe771073.webp?s=4725d8d50335c6734586486e9e95a420e3cd29d0",
+    "addedAt": "2026-12-14T15:54:08.100Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPs5 appena revisionata completa\nNew without tags·PlayStation·Uploaded just now\n\n€60.00\n\n€63.70incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 5\nCondition\nNew without tags\nUploaded\nJust now\nNon comprate a 60 euro spedisco scatola valuto scambi con pc o componimenti di un pc\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nshop_italy27\n1\nLast seen 3 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": true,
+    "geminiRoughMargin": 250
   }
 ]
