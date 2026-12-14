@@ -16676,8 +16676,11 @@
     "url": "https://www.vinted.it/items/11190543182-xbox-one-500gb-black-with-controller-and-just-dance?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_00728_CjxQW9RakHazMrxSgqBhyjX5/310x430/7c2a2179.webp?s=0f6508a46ce83b9d6370bc71d9bece84f7538a0c",
     "addedAt": "2026-12-14T04:24:30.196Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11209352162",
