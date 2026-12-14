@@ -1,37 +1,5 @@
 [
   {
-    "id": "11158514141",
-    "category": "Console",
-    "title": "Nappe bouton power et volume switch hac-001",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 99% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11158514141-nappe-bouton-power-et-volume-switch-hac-001?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00bda_j7EsMx6XgpD7d46H39ieTZfu/310x430/76014cb5.webp?s=a79802793401ce92a26d2de080696e342fa86a17",
-    "addedAt": "2026-12-10T03:07:45.608Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
-    "id": "11158553443",
-    "category": "Console",
-    "title": "Ps4 + manette",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11158553443-ps4-manette?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_0009d_wViokAjkaYPDVytJ72jF2cnc/310x430/d43900ba.webp?s=f44aeada5a717ea3148ecb282706a8cc6c89741f",
-    "addedAt": "2026-12-10T03:16:04.061Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11158792882",
     "category": "Console",
     "title": "Support de PS5 horizontale",
@@ -16681,5 +16649,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11209057483",
+    "category": "Console",
+    "title": "Caricabatteria per Nintendo switch",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11209057483-caricabatteria-per-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01153_ssRTkSCNQyneJsdZHGRy2bjS/310x430/22d735ed.webp?s=8fba1b66ea3568aed57d9cee9196833df7e20c99",
+    "addedAt": "2026-12-14T03:10:35.101Z",
+    "processed": false,
+    "triaged": false
   }
 ]
