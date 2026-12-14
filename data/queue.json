@@ -16586,5 +16586,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-1.75€, sotto soglia"
+  },
+  {
+    "id": "11205418615",
+    "category": "Console",
+    "title": "Caja Nintendo switch",
+    "price": 35,
+    "totalPrice": 37.45,
+    "reason": "prezzo 82% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11205418615-caja-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01478_T7RwNPMe6LNkWt1Y2wywPUqe/310x430/35a93ccb.webp?s=5cfa7ace1fcc68a2ff59d0a769a63a5d720da4f7",
+    "addedAt": "2026-12-14T07:58:17.034Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-27.45€, sotto soglia"
   }
 ]
