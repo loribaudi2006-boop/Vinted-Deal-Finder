@@ -1,23 +1,5 @@
 [
   {
-    "id": "11162751722",
-    "category": "Console",
-    "title": "PlayStation 4",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11162751722-playstation-4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_00dc1_egUfGGAo8ZY7GizbHaWB6iJw/310x430/b8b93d47.webp?s=7b21783485556e24aa3b61b1557903bf0089c11d",
-    "addedAt": "2026-12-10T13:57:22.104Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n3\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlayStation 4\nGood·PlayStation·Uploaded 2 min ago\n\n€50.00\n\n€53.20incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\n2 min ago\nFonctionne uniquement pour les jeux en ligne mais pas les jeux en cds. Le lecteur cd ne fonctionne plus.\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nmyaa35\n455\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 33 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "Le lecteur cd ne fonctionne plus. Fonctionne uniquement pour les jeux en ligne mais pas les jeux en cds.",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 31.8
-  },
-  {
     "id": "11162488566",
     "category": "Console",
     "title": "Lot accessoires officiels Nintendo Switch 2 neufs (Dock + HDMI + Grip + Dragonnes + boite)",
@@ -16649,5 +16631,35 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 76.8
+  },
+  {
+    "id": "11213173709",
+    "category": "Console",
+    "title": "Lecteur PS4 Slim",
+    "price": 26,
+    "totalPrice": 28,
+    "reason": "prezzo 80% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11213173709-lecteur-ps4-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_02253_aVVcM3WMGcJfJVmn2pCbxEE4/310x430/ccaafd17.webp?s=0c2855fabd26d06f616f5ef1be15c9905b113894",
+    "addedAt": "2026-12-14T13:58:16.430Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~2€, sotto soglia"
+  },
+  {
+    "id": "11213191116",
+    "category": "Console",
+    "title": "Embellecedor ps5 one piece",
+    "price": 7,
+    "totalPrice": 8.05,
+    "reason": "prezzo 98% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11213191116-embellecedor-ps5-one-piece?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01db3_7nr6Nj4iKqAdNwyoPDRdSgdY/310x430/033e2a4e.webp?s=470764ac61274ef3cc1c2d09d73dd771650224eb",
+    "addedAt": "2026-12-14T14:00:20.794Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~14.95€, sotto soglia"
   }
 ]
