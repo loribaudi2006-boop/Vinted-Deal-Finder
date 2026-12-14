@@ -1,35 +1,5 @@
 [
   {
-    "id": "11161805443",
-    "category": "Console",
-    "title": "Carcasa original Nintendo switch 1 (V2)",
-    "price": 20,
-    "totalPrice": 21.7,
-    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11161805443-carcasa-original-nintendo-switch-1-v2?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_01eee_HGumFaXb4TuUa7M9jAf4Soew/310x430/6b9adca5.webp?s=b1a0205c688d5d74d54bec709449c6b710d1103a",
-    "addedAt": "2026-12-10T12:30:38.219Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~8.3€, sotto soglia"
-  },
-  {
-    "id": "11161800507",
-    "category": "Console",
-    "title": "Nintendo Switch Lite",
-    "price": 40,
-    "totalPrice": 42.7,
-    "reason": "prezzo 79% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11161800507-nintendo-switch-lite?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01f50_nHcZMqY73K64F9GQd5UBVxoV/310x430/184b7212.webp?s=092af192194c6271b5d14e77a645873dd7ca4676",
-    "addedAt": "2026-12-10T12:30:38.219Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~17.3€, sotto soglia"
-  },
-  {
     "id": "11161988577",
     "category": "Console",
     "title": "Playstation 4",
@@ -16643,5 +16613,35 @@
     "geminiFault": "Quelques petites marques sur l’écran",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 50.05
+  },
+  {
+    "id": "11212210848",
+    "category": "Console",
+    "title": "Lot Support manette Joy-Con + 2 dragonnes officiels Nintendo Switch",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11212210848-lot-support-manette-joy-con-2-dragonnes-officiels-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0264c_JEU2tq6m72CJCQfdH78emFFq/310x430/2ad5d2a6.webp?s=0e3a228d795f4061209264556f124fa07f61be8e",
+    "addedAt": "2026-12-14T12:28:55.171Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-9.2€, sotto soglia"
+  },
+  {
+    "id": "11212211041",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11212211041-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_010d8_cC4sziF8wzs23ftRFoVTzQxt/310x430/3d5e639f.webp?s=f2ef42eb00c5397a951682d82aff973a268c177b",
+    "addedAt": "2026-12-14T12:28:55.171Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-13.7€, sotto soglia"
   }
 ]
