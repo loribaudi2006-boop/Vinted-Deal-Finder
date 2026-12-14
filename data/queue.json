@@ -16660,6 +16660,22 @@
     "url": "https://www.vinted.it/items/11209057483-caricabatteria-per-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_01153_ssRTkSCNQyneJsdZHGRy2bjS/310x430/22d735ed.webp?s=8fba1b66ea3568aed57d9cee9196833df7e20c99",
     "addedAt": "2026-12-14T03:10:35.101Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11173109391",
+    "category": "Console",
+    "title": "Sony PlayStation 4 PS4 500GB Black with Controller",
+    "price": 54.99,
+    "totalPrice": 58.44,
+    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11173109391-sony-playstation-4-ps4-500gb-black-with-controller?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00f91_PZyTgezrLjBLnVjzh4DdVGAU/310x430/b407825d.webp?s=7742b52c4b4b598d432e4ef13e3c3a0ff7adff89",
+    "addedAt": "2026-12-14T03:39:20.157Z",
     "processed": false,
     "triaged": false
   }
