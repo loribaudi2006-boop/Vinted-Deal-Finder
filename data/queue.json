@@ -1,21 +1,5 @@
 [
   {
-    "id": "11170790577",
-    "category": "Console",
-    "title": "Kinect Sensor XBox One",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11170790577-kinect-sensor-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_0224c_iWAySqoLrGE7hqLK4c6J1qga/310x430/c7e664e5.webp?s=41029e8d86ff19d323c0e02d91242095928f21b2",
-    "addedAt": "2026-12-11T05:36:56.285Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11170815190",
     "category": "Console",
     "title": "PS4 SLIM in ottime condizioni",
@@ -16479,7 +16463,10 @@
     "url": "https://www.vinted.it/items/11221427802-xbox-one-1-controller-3-spiele?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_0113c_4BNN6o1SwCxN15LMXfCihBpN/310x430/a3c87711.webp?s=4a331f71c721d9464e68a08cc6aff8500741a933",
     "addedAt": "2026-12-15T05:12:34.260Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
