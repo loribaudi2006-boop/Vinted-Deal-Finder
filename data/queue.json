@@ -1,20 +1,5 @@
 [
   {
-    "id": "11169580015",
-    "category": "Console",
-    "title": "Console Nintendo DS Lite Nera USG-001 - Non testata / Da revisionare",
-    "price": 25,
-    "totalPrice": 26.95,
-    "reason": "parola chiave: \"non testata\"",
-    "url": "https://www.vinted.it/items/11169580015-console-nintendo-ds-lite-nera-usg-001-non-testata-da-revisionare?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_023f3_Nv3iYRppNux6JmvKNoiG4wXs/310x430/b69cc211.webp?s=0527577ec9a8243efee5792b0df895fdaa0b35e4",
-    "addedAt": "2026-12-11T00:26:14.225Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~10.05€, sotto soglia"
-  },
-  {
     "id": "11169667617",
     "category": "Console",
     "title": "Ps5 con 2 controller e giochi",
@@ -16532,5 +16517,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 31.05
+  },
+  {
+    "id": "11220256702",
+    "category": "Console",
+    "title": "playstation 4",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11220256702-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0079d_o5kf9oj71TJz7CNEsrEEK3GH/310x430/cc344448.webp?s=5c56c779f86b1a50a7f505ddaa68226b3a6c4a07",
+    "addedAt": "2026-12-15T00:30:06.838Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
