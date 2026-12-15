@@ -16896,5 +16896,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-1.7€, sotto soglia"
+  },
+  {
+    "id": "11231351927",
+    "category": "Console",
+    "title": "Cerco ps5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11231351927-cerco-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01403_AvRJgwHmUUYWYwRakkE1z89w/310x430/a2f4a9c7.webp?s=bd6f893071e3b1742b400b1cb444ecffe5fa53c7",
+    "addedAt": "2026-12-15T23:38:05.383Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
