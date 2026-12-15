@@ -16461,5 +16461,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-6.7€, sotto soglia"
+  },
+  {
+    "id": "11222546619",
+    "category": "Console",
+    "title": "Leere Verpackung-Xbox Series S 500 GB",
+    "price": 7.95,
+    "totalPrice": 9.05,
+    "reason": "prezzo 96% sotto il tipico per Xbox Series S (~200€)",
+    "url": "https://www.vinted.it/items/11222546619-leere-verpackung-xbox-series-s-500-gb?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_007a0_bt3ScwifCPMoAibRbKz62VXd/310x430/79caf7d0.webp?s=75c0a667f877a4dea42903ae3659a2fd58f1b120",
+    "addedAt": "2026-12-15T09:35:43.646Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-15.05€, sotto soglia"
+  },
+  {
+    "id": "11222584904",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11222584904-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00654_jPrVjdBbvr8dwFFDpPJsJ3se/310x430/f3e03f20.webp?s=93c7b4c0f700709d3c3abdcb8b7506bd96e11f37",
+    "addedAt": "2026-12-15T09:39:52.594Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~26.3€, sotto soglia"
   }
 ]
