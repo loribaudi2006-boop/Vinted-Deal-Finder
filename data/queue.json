@@ -16911,5 +16911,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11231427910",
+    "category": "Console",
+    "title": "Boîte de rangement 24 jeux Nintendo Switch – Pokédex Pokémon",
+    "price": 17,
+    "totalPrice": 18.55,
+    "reason": "prezzo 91% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11231427910-boite-de-rangement-24-jeux-nintendo-switch-pokedex-pokemon?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00e72_6c1QLwbbnrwZq16scU392mED/310x430/32841da3.webp?s=8b44750c0c1ebc4b006490c0dcbc8730d8133a0a",
+    "addedAt": "2026-12-15T23:52:29.375Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~5.45€, sotto soglia"
   }
 ]
