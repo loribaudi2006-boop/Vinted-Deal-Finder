@@ -16495,7 +16495,10 @@
     "url": "https://www.vinted.it/items/11220940701-console-nitendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_01244_P3kxkqkbRNBk2w7esy7GtMap/310x430/c7ecddc6.webp?s=8643ad0546e7d74cfa3dc1f5bbb26b998346ceaa",
     "addedAt": "2026-12-15T02:49:51.516Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
