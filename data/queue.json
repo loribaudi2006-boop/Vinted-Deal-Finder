@@ -16724,7 +16724,42 @@
     "url": "https://www.vinted.it/items/11228354143-ps5-controller-mit-bisschen-stick-drift?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_02068_sQ5xtnn423oHFGSvR4kjsa8M/310x430/bf881dec.webp?s=d61e848b0c54150153a24b9918a0d90e009eaa47",
     "addedAt": "2026-12-15T18:44:55.283Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~8€, sotto soglia"
+  },
+  {
+    "id": "11228373210",
+    "category": "Console",
+    "title": "Switch",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11228373210-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_018a4_nwYfd7nqvLdFNbgQWDRSh8Bn/310x430/be6d1ba8.webp?s=d61a7dc28367f9ec26302b978d57dc7a479d2b80",
+    "addedAt": "2026-12-15T18:46:58.927Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nSwitch\nVery good·Nintendo·Uploaded 2 min ago\n\n€60.00\n\n€63.70incl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nVery good\nUploaded\n2 min ago\nNintendo SItch\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nrubie69\n1\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 3 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 66.3
+  },
+  {
+    "id": "8774589297",
+    "category": "Console",
+    "title": "Pellicola protettiva per nintendo switch2",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/8774589297-pellicola-protettiva-per-nintendo-switch2?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_001d8_e16eJqTPmK89552NqEUdM4JB/310x430/5cdbde30.webp?s=46f84c935fe312ba46d27d0cf5162d5c1174dc49",
+    "addedAt": "2026-12-15T18:51:06.549Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-11.7€, sotto soglia"
   }
 ]
