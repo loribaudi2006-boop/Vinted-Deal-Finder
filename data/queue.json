@@ -1,20 +1,5 @@
 [
   {
-    "id": "11172294231",
-    "category": "Console",
-    "title": "Volanti + Custodia Nintendo Switch",
-    "price": 15,
-    "totalPrice": 16.45,
-    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11172294231-volanti-custodia-nintendo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_02196_8em8WP1RLQ3d4qHapM62a3wR/310x430/deceafa5.webp?s=3ba1c41790df3fdd313c5948311b6203296742b8",
-    "addedAt": "2026-12-11T10:20:13.763Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~1.55€, sotto soglia"
-  },
-  {
     "id": "11172371929",
     "category": "Console",
     "title": "PS4 Pro Zubehör Set - TotalMount Wall Mount + Controller Ständer",
@@ -16542,5 +16527,48 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~3.8€, sotto soglia"
+  },
+  {
+    "id": "11222857020",
+    "category": "Console",
+    "title": "Xbox one nera",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11222857020-xbox-one-nera?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0186a_47MhqEhgtgcv1NnYih78i1ou/310x430/92616672.webp?s=f07054a23b3311704b9f3c9d1444efaa4b09441f",
+    "addedAt": "2026-12-15T10:13:10.953Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~16.8€, sotto soglia"
+  },
+  {
+    "id": "11222891124",
+    "category": "Console",
+    "title": "Ps 3 da rivedere la vendo per pezzi di ricambio",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "parola chiave: \"per pezzi\"",
+    "url": "https://www.vinted.it/items/11222891124-ps-3-da-rivedere-la-vendo-per-pezzi-di-ricambio?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_01d8d_rsDbUb4673Sh3u3a2izWZ5jq/310x430/3f563e64.webp?s=56138789d7033a3d4795cb2781737f282a73669f",
+    "addedAt": "2026-12-15T10:19:24.661Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15.05€, sotto soglia"
+  },
+  {
+    "id": "11222935169",
+    "category": "Console",
+    "title": "Équipement de Nintendo Switch",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 79% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11222935169-equipement-de-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00921_JNiidgECtYCYU7LbAhJzFRa4/310x430/37d24367.webp?s=d74bf7259102001129fdda109c969c6ecc299f9c",
+    "addedAt": "2026-12-15T10:21:29.396Z",
+    "processed": false,
+    "triaged": false
   }
 ]
