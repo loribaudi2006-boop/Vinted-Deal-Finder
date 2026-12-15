@@ -1,20 +1,5 @@
 [
   {
-    "id": "11180136623",
-    "category": "Console",
-    "title": "Nintendo Switch - leuke accessoires",
-    "price": 19,
-    "totalPrice": 20.65,
-    "reason": "prezzo 90% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11180136623-nintendo-switch-leuke-accessoires?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_018bc_57agzduvBnP3pHx9sQZDsqwU/310x430/f6b7f184.webp?s=18ae36e8d357554b1890e0f3412ff95595cfc489",
-    "addedAt": "2026-12-11T22:21:21.912Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~9.35€, sotto soglia"
-  },
-  {
     "id": "11180238365",
     "category": "Console",
     "title": "Nintendo switch 1",
@@ -16757,7 +16742,9 @@
     "url": "https://www.vinted.it/items/11230805703-solce-ventillateur-ps5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_0261c_XdPNHVR1oCAZFbjkf92478eU/310x430/178ebfce.webp?s=2af7a0e094678e985fbea900890d67061b46ae4c",
     "addedAt": "2026-12-15T22:17:46.122Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-41.2€, sotto soglia"
   }
 ]
