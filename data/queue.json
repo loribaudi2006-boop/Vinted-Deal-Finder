@@ -1,37 +1,5 @@
 [
   {
-    "id": "11170087276",
-    "category": "Console",
-    "title": "Switch lite rose",
-    "price": 65,
-    "totalPrice": 68.95,
-    "reason": "prezzo 66% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11170087276-switch-lite-rose?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_0109a_vpGFcubagQDouZiFVaMYmsVY/310x430/02091f12.webp?s=ad63a344f91b30e07ddd96579eeaeabef922f57a",
-    "addedAt": "2026-12-11T02:05:04.022Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
-    "id": "11170087389",
-    "category": "Console",
-    "title": "Ps5 avec disque",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11170087389-ps5-avec-disque?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_0259f_gatzCU6oj7jit4cUKmFGfNp9/310x430/6e276eb1.webp?s=d216e983df08ad831dc7beb18e8153505fb58d5b",
-    "addedAt": "2026-12-11T02:05:04.023Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11170290320",
     "category": "Console",
     "title": "Ps5 avec disque",
@@ -16516,5 +16484,18 @@
     "geminiFault": "Non so che problemi abbia",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 38.4
+  },
+  {
+    "id": "11220761348",
+    "category": "Console",
+    "title": "Ps4 da testare",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11220761348-ps4-da-testare?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00517_LVyAsAAJHfpig8VNbjXCxx92/310x430/acd9be6f.webp?s=c43ed6259b5b4c5efac64a99e6dd74080c41cd98",
+    "addedAt": "2026-12-15T02:09:16.865Z",
+    "processed": false,
+    "triaged": false
   }
 ]
