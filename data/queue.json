@@ -1,20 +1,5 @@
 [
   {
-    "id": "11172371929",
-    "category": "Console",
-    "title": "PS4 Pro Zubehör Set - TotalMount Wall Mount + Controller Ständer",
-    "price": 22,
-    "totalPrice": 23.8,
-    "reason": "prezzo 88% sotto il tipico per PS4 Pro (~180€)",
-    "url": "https://www.vinted.it/items/11172371929-ps4-pro-zubehor-set-totalmount-wall-mount-controller-stander?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_01aed_bHpsWLGn4hmtaeKWrkArhvPz/310x430/11483af8.webp?s=7bc858cbcd7032aefa47322d4acf3f6fb638a7ae",
-    "addedAt": "2026-12-11T10:28:25.733Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-8.8€, sotto soglia"
-  },
-  {
     "id": "11172451708",
     "category": "Console",
     "title": "Ps4 rotta",
@@ -16568,7 +16553,9 @@
     "url": "https://www.vinted.it/items/11222935169-equipement-de-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_00921_JNiidgECtYCYU7LbAhJzFRa4/310x430/37d24367.webp?s=d74bf7259102001129fdda109c969c6ecc299f9c",
     "addedAt": "2026-12-15T10:21:29.396Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~12.3€, sotto soglia"
   }
 ]
