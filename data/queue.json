@@ -16548,5 +16548,20 @@
     "geminiFault": "qualche traccia d'usura",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 31.8
+  },
+  {
+    "id": "11223825217",
+    "category": "Console",
+    "title": "Xbox One schwarz",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11223825217-xbox-one-schwarz?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0164d_SYdnHEm3tzgkRVHSpoEBJDay/310x430/c425a00b.webp?s=3d68006e862e321b8ca7f7c507714c58b5417bda",
+    "addedAt": "2026-12-15T11:59:11.594Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~20.8€, sotto soglia"
   }
 ]
