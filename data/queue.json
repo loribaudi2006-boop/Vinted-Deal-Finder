@@ -1,20 +1,5 @@
 [
   {
-    "id": "11179898019",
-    "category": "Console",
-    "title": "Juego nintengo switch Mario",
-    "price": 10,
-    "totalPrice": 11.2,
-    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11179898019-juego-nintengo-switch-mario?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_00a51_P5BdvQrnDiymUTHmomKxhuoC/310x430/77c1c4ff.webp?s=2621f9cfbc8a2333a0f915d98801e02cf55c0922",
-    "addedAt": "2026-12-11T21:54:30.014Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~3.8€, sotto soglia"
-  },
-  {
     "id": "11180071275",
     "category": "Console",
     "title": "Nintendo switch 1",
@@ -16668,5 +16653,23 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11230569817",
+    "category": "Console",
+    "title": "Nintendo switch 1 console seule",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 66% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11230569817-nintendo-switch-1-console-seule?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_02007_f9d7smF7TyGW1vi4qzGweBTJ/310x430/a8dba403.webp?s=6a9e4085d626637d789d4864c2cd15a159d714b2",
+    "addedAt": "2026-12-15T21:50:58.279Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nNintendo switch 1 console seule\nVery good·Nintendo·Uploaded a minute ago\n\n€65.00\n\n€68.95incl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nVery good\nUploaded\na minute ago\nNintendo switch console seule\nSans accessoires\nConnexion à la TV fonctionnelle\nConenxion joy-Con fonctionnels\nLecteur de carte SD fonctionnel\nLecteur de jeux fonctionnel\nConsole entièrement testée\nEcran sans rayures en parfait état\nVendu avec une pochette\nBouche d'aération au dessus légèrement abimé aucun impact sur le fonctionnement\nEnvoi rapide et soigné.\nGarantie 14 jours contre les éventuels problèmes de fonctionnement.\nD’autres accessoires Nintendo Switch sont disponibles sur mon compte.\n... more\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase from a Pro seller is covered by 14-day returns, secure transactions, and support. How you’re covered\nC&L Vente\n3289\nPro\nParis, France\n******@gmail.com\nCompany number 94067144900012\nLast seen 19 min ago\nThe buyer benefits from legal right of withdrawal (exceptions apply). The two year right of conformity as harmonised under EU laws applies to this purchase. You can find more information in the Vinted Pro Terms and Conditions and in this seller’s additional policies. Your purchase is also covered by our Pro refund policy.\nInformation on data processing by this Pro User is available in their additional policies and information on the joint data processing of Vinted and each Pro User is provided in section 4 of the Privacy Policy.\nMember's items\n2\n\nNintendo\n\nVery good\n\n€14.00\n€15.40\nincl.\n26\n\nNintendo\n\nVery good\n\n€65.00\n€68.95\nincl.\n5\n\nNintendo\n\nVery good\n\n€70.00\n€74.20\nincl.\n\nNintendo\n\nVery good\n\n€22.00\n€23.80\nincl.\n3\n\nFifa 21\n\nVery good\n\n€2.00\n€2.80\nincl.\n1\n\nNintendo\n\nVery good\n\n€18.00\n€19.60\nincl.\n1\n\nDragon ball xenoverse 2\n\nVery good\n\n€6.00\n€7.00\nincl.\n17\n\nNintendo\n\nVery good\n\n€130.00\n€137.20\nincl.\n2\n\nNintendo\n\nVery good\n\n€18.00\n€19.60\nincl.\n1\n\nNintendo\n\nVery good\n\n€18.00\n€19.60\nincl.\n\nNinte",
+    "geminiFault": "Bouche d'aération au dessus légèrement abimé",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 50.05
   }
 ]
