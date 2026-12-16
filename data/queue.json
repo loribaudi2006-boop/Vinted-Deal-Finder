@@ -17033,5 +17033,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~26.55€, sotto soglia"
+  },
+  {
+    "id": "11233116330",
+    "category": "Console",
+    "title": "Antenna Originale Sony Bluetooth/WiFi L34RF011 per Playstation 4 PS4 CUH-1116A",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 92% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11233116330-antenna-originale-sony-bluetoothwifi-l34rf011-per-playstation-4-ps4-cuh-1116a?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_008b1_VvBJUHdF7eSx8th1VfVsk3gE/310x430/b6712bd3.webp?s=e0e74b8f2761038dd5865787957970bb6ff9edc5",
+    "addedAt": "2026-12-16T07:37:20.376Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~1.8€, sotto soglia"
+  },
+  {
+    "id": "11232917181",
+    "category": "Console",
+    "title": "Console Nintendo GameCube Viola DOL-001 PAL + 2 Giochi + Cavo AV (Non Testata)",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "parola chiave: \"non testata\"",
+    "url": "https://www.vinted.it/items/11232917181-console-nintendo-gamecube-viola-dol-001-pal-2-giochi-cavo-av-non-testata?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01ee8_wyQ15ExdGSUKbiN1cdsenLrj/310x430/f7b86065.webp?s=ae4b985510c3ce5f6f01ebe8000528ff90b08efa",
+    "addedAt": "2026-12-16T07:43:33.640Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~22.05€, sotto soglia"
   }
 ]
