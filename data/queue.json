@@ -1,35 +1,5 @@
 [
   {
-    "id": "11188080180",
-    "category": "Console",
-    "title": "Xbox one",
-    "price": 35,
-    "totalPrice": 37.45,
-    "reason": "prezzo 65% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11188080180-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_01721_arRVBjfSeZG7a9RzRquvhorR/310x430/8d64ecbe.webp?s=528681d0ae3591838f825a2153898fcc18e4ff05",
-    "addedAt": "2026-12-12T16:09:04.981Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~22.55€, sotto soglia"
-  },
-  {
-    "id": "11188064680",
-    "category": "Console",
-    "title": "Aider moi à acheter une ps5",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 87% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11188064680-aider-moi-a-acheter-une-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_00ff8_Qk1FEbq7h68wYUnJoJ419RsL/310x430/893a175b.webp?s=6ae617d4606a8a781ddf2a7f198cb5b130747060",
-    "addedAt": "2026-12-12T16:09:04.981Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-53.2€, sotto soglia"
-  },
-  {
     "id": "11188253029",
     "category": "Console",
     "title": "Playstation 4 slim 500gb con controller e cavi",
