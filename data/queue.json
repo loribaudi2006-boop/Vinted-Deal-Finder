@@ -1,20 +1,5 @@
 [
   {
-    "id": "11182730750",
-    "category": "Console",
-    "title": "Xbox one",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11182730750-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_0125a_BnQDEy4V3RN5ip3iu4p1kXXW/310x430/30d9b509.webp?s=eca8f39cdf986581efa3b7ec0db53366a3f2c11d",
-    "addedAt": "2026-12-12T08:54:44.911Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~11.8€, sotto soglia"
-  },
-  {
     "id": "11181112286",
     "category": "Console",
     "title": "Servizio mod Switch v1",
@@ -17104,12 +17089,25 @@
     "url": "https://www.vinted.it/items/11233473217-nintendo-switch-light?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_01969_kJr1E1jrQVocrQoKuBBhExP6/310x430/1b2ece14.webp?s=3530df6f491f648b34ae0d4123b643a39ff103d3",
     "addedAt": "2026-12-16T08:45:45.520Z",
-    "processed": false,
+    "processed": true,
     "triaged": true,
     "triageResult": "promising",
     "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n3\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nSold\nNintendo switch Light\nVery good·Nintendo·Uploaded a minute ago\n\n€50.00\n\n€53.20incl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nVery good\nUploaded\na minute ago\nVend nintendo switch Light jaune.\nVendu avec house de rangement.\nSans jeux ni chargeur\nFonction parfaitement\nShipping\nfrom €9.49\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\njulie68190\n268\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 10 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n1\n\nPuma\n\n40 · Very good\n\n€40.00\n€42.70\nincl.\n4\n\nLidl\n\n3 years / 98 cm · Very good\n\n€8.00\n€9.10\nincl.\n\nEllus\n\n37 · Very good\n\n€8.00\n€9.10\nincl.\n\nOxelo\n\n33 · Good\n\n€25.00\n€26.95\nincl.\n12\n\nDario Beltran\n\nNew with tags\n\n€4.00\n€4.90\nincl.\n5\n\nCrocs\n\n37 · Very good\n\n€5.00\n€5.95\nincl.\n\nCARDVR\n\nNew with tags\n\n€30.00\n€32.20\nincl.\n12\n\nSmart\n\nNew with tags\n\n€5.00\n€5.95\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
     "geminiFault": "Sans jeux ni chargeur (funziona perfettamente, include custodia)",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.8
+  },
+  {
+    "id": "11233539896",
+    "category": "Console",
+    "title": "Échange switch Oled neuve",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per Switch OLED (~260€)",
+    "url": "https://www.vinted.it/items/11233539896-echange-switch-oled-neuve?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_02555_TANWYKxLX81oh7h8NxhEgjcB/310x430/97bef952.webp?s=04ae914086f31175b2525fd05b92678c89c17f14",
+    "addedAt": "2026-12-16T08:56:08.388Z",
+    "processed": false,
+    "triaged": false
   }
 ]
