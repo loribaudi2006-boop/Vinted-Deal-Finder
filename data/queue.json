@@ -1,20 +1,5 @@
 [
   {
-    "id": "11180987915",
-    "category": "Console",
-    "title": "Ps4 Fat",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11180987915-ps4-fat?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_005f0_eape7aZg4rHZdwCmvjUfVtDV/310x430/25f9e950.webp?s=6d2ea2a537fecdabcd84274d93c3bb380005f6af",
-    "addedAt": "2026-12-12T00:52:06.103Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
     "id": "11181009247",
     "category": "Console",
     "title": "Ps4 Fat 500gb",
@@ -16962,5 +16947,23 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-18.95€, sotto soglia"
+  },
+  {
+    "id": "11231745557",
+    "category": "Console",
+    "title": "PS4 Slim preta - falha ao ligar",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11231745557-ps4-slim-preta-falha-ao-ligar?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00488_CPqry6qsMyGDhoFf8feBkp1r/310x430/184a2289.webp?s=a263aa0bc9e24512de9d8df632e7172d096aa25e",
+    "addedAt": "2026-12-16T00:56:18.797Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPS4 Slim preta - falha ao ligar\nSatisfactory·PlayStation·Uploaded a minute ago\n\n€55.00\n\n€58.45incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nSatisfactory\nUploaded\na minute ago\nVendo PS4 Slim preta usada.\n\n⚠️ Tem uma falha no arranque: por vezes vai abaixo ao ligar e é preciso carregar algumas vezes no botão power. Depois acaba por ligar.\n\nTem riscos na parte de baixo (ver fotos). Selo de garantia presente na traseira.\n\nInclui consola e cabo de alimentação.\n\nO preço já tem em conta a falha. Qualquer dúvida, é só perguntar.\n\n\n#ps4 #ps4slim #playstation #playstation4 #sony #consola #gaming #videojogos\n... more\nShipping\nfrom €6.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nfilipemendes_00\n12\nLast seen an hour ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n\nLEGO Batman 3: Beyond Gotham PS4 | Caixa + Disco | Para Crianças\n\nVery good\n\n€7.00\n€8.05\nincl.\n\nMiddle-earth: Shadow of War PS4 | Caixa + Disco\n\nVery good\n\n€7.00\n€8.05\nincl.\n\nGhost Recon Wildlands PS4 – Tom Clancy's | Caixa + Disco\n\nVery good\n\n€7.00\n€8.05\nincl.\n\nHorizon Zero Dawn Complete Edition PS4 + DLC Frozen Wilds\n\nVery good\n\n€7.00\n€8.05\nincl.\n\nThe Division PS4 – Tom Clancy's | Caixa + Disco\n\nVery good\n\n€7.00\n€8.05\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMa",
+    "geminiFault": "Falha no arranque: por vezes vai abaixo ao ligar e é preciso carregar algumas vezes no botão power. Riscos na parte de baixo.",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 41.55
   }
 ]
