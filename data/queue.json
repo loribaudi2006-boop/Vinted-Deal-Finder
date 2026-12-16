@@ -16199,5 +16199,33 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-5.6€, sotto soglia"
+  },
+  {
+    "id": "11240326510",
+    "category": "Console",
+    "title": "Boite Ps4",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 85% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11240326510-boite-ps4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0020b_n1gk9jGqn48GpYsAEfZcReY3/310x430/495dae7e.webp?s=9320c8b0b5fe4fcbf560d7ef81e0a3ac520e8fb2",
+    "addedAt": "2026-12-16T19:59:31.206Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-11.7€, sotto soglia"
+  },
+  {
+    "id": "11239434069",
+    "category": "Console",
+    "title": "Funda protectora transparente para cajas de Nintendo switch 2",
+    "price": 12,
+    "totalPrice": 13.3,
+    "reason": "prezzo 94% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11239434069-funda-protectora-transparente-para-cajas-de-nintendo-switch-2?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0042d_s9tCdHhJyCQ8QazFZZLEUqmx/310x430/757ada9d.webp?s=dc0ee32c038915c54477cc485a5ebad49112f457",
+    "addedAt": "2026-12-16T20:07:46.959Z",
+    "processed": false,
+    "triaged": false
   }
 ]
