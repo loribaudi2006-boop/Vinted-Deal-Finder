@@ -16947,5 +16947,18 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 42.6
+  },
+  {
+    "id": "11231607168",
+    "category": "Console",
+    "title": "PS4 slim",
+    "price": 54,
+    "totalPrice": 57.4,
+    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11231607168-ps4-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_003cb_2gqGadeiXr3S5oNVbkxo9UFX/310x430/e916ac39.webp?s=370aafd474c56ab8fa89956949a7539b1c5b68ed",
+    "addedAt": "2026-12-16T00:27:28.888Z",
+    "processed": false,
+    "triaged": false
   }
 ]
