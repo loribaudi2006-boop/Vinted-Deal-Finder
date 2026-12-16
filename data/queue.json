@@ -16421,5 +16421,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~25€, sotto soglia"
+  },
+  {
+    "id": "11236496406",
+    "category": "Console",
+    "title": "Nintendo Switch Pro Controller Originale (HAC-013)",
+    "price": 39.99,
+    "totalPrice": 42.69,
+    "reason": "prezzo 79% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11236496406-nintendo-switch-pro-controller-originale-hac-013?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01263_o734FZM3nhcEBYVuc78vgKXw/310x430/b9650963.webp?s=01391740885aea55495dacf74bcc3bc2cec8d543",
+    "addedAt": "2026-12-16T14:25:39.298Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-5€, sotto soglia"
   }
 ]
