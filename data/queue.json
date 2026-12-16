@@ -16463,5 +16463,53 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-10€, sotto soglia"
+  },
+  {
+    "id": "11235809719",
+    "category": "Console",
+    "title": "Switch",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11235809719-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_001d8_j2FWSYVX4PBSER3D6QFR6B6s/310x430/7644d149.webp?s=42b2478418eff7585530d918093f677597bb6e9d",
+    "addedAt": "2026-12-16T13:19:48.707Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~7.8€, sotto soglia"
+  },
+  {
+    "id": "11235803815",
+    "category": "Console",
+    "title": "Ps4 avec sa manette",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11235803815-ps4-avec-sa-manette?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01569_ndR9HdDTnq6zZQLUq2ZS9p1v/310x430/79cc03f8.webp?s=a8b6f9c203a4ccd13d3cc56ae2d0e51691dcc073",
+    "addedAt": "2026-12-16T13:19:48.707Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n1\nRemoved!\n+ 1\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPs4 avec sa manette\nVery good·PlayStation·Uploaded 4 min ago\n\n€60.00\n\n€63.70\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nVery good\nUploaded\n4 min ago\nPs4\n1 manette avec son fil de recharge\n1 fil d'alimentation\n1 hdmi\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nbouboujahrasta\n31\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 35 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 40.3
+  },
+  {
+    "id": "11235824783",
+    "category": "Console",
+    "title": "Socle pour switch",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11235824783-socle-pour-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01524_Xzwu1y6Q3ti3wYTdjfDDNdir/310x430/00027e64.webp?s=999bceeffd60813a530b18e47b05b3f882abce9d",
+    "addedAt": "2026-12-16T13:21:51.860Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~6.55€, sotto soglia"
   }
 ]
