@@ -16933,5 +16933,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11232181053",
+    "category": "Console",
+    "title": "Nintendo Switch 1",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11232181053-nintendo-switch-1?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01fcd_kPm7PRdZKdw9L8Lmv6ide3U3/310x430/fc1e6754.webp?s=eec16a28005a949e313029347ebb5fb952f94835",
+    "addedAt": "2026-12-16T02:35:07.572Z",
+    "processed": false,
+    "triaged": false
   }
 ]
