@@ -16949,5 +16949,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11232777526",
+    "category": "Console",
+    "title": "Nintendo Switch funzionante (solo modalità portatile + accessori compatibili)",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11232777526-nintendo-switch-funzionante-solo-modalita-portatile-accessori-compatibili?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0086b_aB788U1FMSCuXCy3cwPHXJSk/310x430/9d73d4ff.webp?s=26cd56631f5326d20120053eb7b856a932a63c85",
+    "addedAt": "2026-12-16T05:47:40.979Z",
+    "processed": false,
+    "triaged": false
   }
 ]
