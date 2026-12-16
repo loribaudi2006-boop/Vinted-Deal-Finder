@@ -16978,5 +16978,31 @@
     "addedAt": "2026-12-16T06:24:55.291Z",
     "processed": false,
     "triaged": false
+  },
+  {
+    "id": "11232885028",
+    "category": "Console",
+    "title": "Station d’accueil pour switch",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11232885028-station-daccueil-pour-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01355_1kWtJd9cQmLj7YSph9Kd1F9b/310x430/907aa5be.webp?s=cad0ad84d0b1f22002fd416f9767801e671b4b7d",
+    "addedAt": "2026-12-16T06:26:59.669Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11232913782",
+    "category": "Console",
+    "title": "Socle switch",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11232913782-socle-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_0014b_4zh9nW4Gu38EYKVHu3rqSjfx/310x430/ca832d0a.webp?s=ec834397d761666ecdbba094730ae56265c2e931",
+    "addedAt": "2026-12-16T06:35:17.624Z",
+    "processed": false,
+    "triaged": false
   }
 ]
