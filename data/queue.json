@@ -16928,8 +16928,11 @@
     "url": "https://www.vinted.it/items/11231816270-protection-decran-nintendo-switch-lite?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_01025_Nk3BXcdsUjvzKS9x51wtcPXD/310x430/82534248.webp?s=b90c7a72987869e823a823d74212a9e854332cda",
     "addedAt": "2026-12-16T01:10:43.346Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11231818878",
@@ -16941,8 +16944,11 @@
     "url": "https://www.vinted.it/items/11231818878-playstation-5-digital-edition-825gb-leggere-descrizione?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_02268_63nX8TtB4RLJUiJQW1qBzWhB/310x430/08591be7.webp?s=37f75e15c4cde1bc1380d36dd4cbb0f719b1ca7e",
     "addedAt": "2026-12-16T01:12:46.548Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11231871332",
