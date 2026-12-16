@@ -1,21 +1,5 @@
 [
   {
-    "id": "11180679566",
-    "category": "Console",
-    "title": "Nintendo DS Fat Phat Blu NTR-001 - Touch da sistemare / Per Ricambi",
-    "price": 54.9,
-    "totalPrice": 58.35,
-    "reason": "parola chiave: \"per ricambi\"",
-    "url": "https://www.vinted.it/items/11180679566-nintendo-ds-fat-phat-blu-ntr-001-touch-da-sistemare-per-ricambi?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_02451_TCFdecWD17vX8JCq3LGJc8kq/310x430/f47f36e8.webp?s=d7a43cefd5840d22aec24f3cc87c11dca8c037ff",
-    "addedAt": "2026-12-12T03:34:27.079Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11181706296",
     "category": "Console",
     "title": "Cubierta ps5",
@@ -16944,6 +16928,22 @@
     "url": "https://www.vinted.it/items/11232181053-nintendo-switch-1?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_01fcd_kPm7PRdZKdw9L8Lmv6ide3U3/310x430/fc1e6754.webp?s=eec16a28005a949e313029347ebb5fb952f94835",
     "addedAt": "2026-12-16T02:35:07.572Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11232407819",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11232407819-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_013dc_KdUYc1MmY91FQVSFCkmwXWPP/310x430/51740f93.webp?s=9ad578c2391fca7f01fd273bff321722c632d78c",
+    "addedAt": "2026-12-16T03:33:12.257Z",
     "processed": false,
     "triaged": false
   }
