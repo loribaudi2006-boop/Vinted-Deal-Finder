@@ -16160,5 +16160,20 @@
     "geminiFault": "piccolo graffio nel retro e un grande graffio nella pellicola davanti",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 50
+  },
+  {
+    "id": "11239555601",
+    "category": "Console",
+    "title": "Tou vendendo estas capas ps5",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11239555601-tou-vendendo-estas-capas-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0027e_K7rLRqdcQwfQCV4WouHB94En/310x430/623621f0.webp?s=8022dd9d579dedc2d4e72cd42968ebb1e068758b",
+    "addedAt": "2026-12-16T18:53:21.441Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~10.8€, sotto soglia"
   }
 ]
