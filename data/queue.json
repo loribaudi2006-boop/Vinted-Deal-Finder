@@ -16960,6 +16960,22 @@
     "url": "https://www.vinted.it/items/11232777526-nintendo-switch-funzionante-solo-modalita-portatile-accessori-compatibili?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_0086b_aB788U1FMSCuXCy3cwPHXJSk/310x430/9d73d4ff.webp?s=26cd56631f5326d20120053eb7b856a932a63c85",
     "addedAt": "2026-12-16T05:47:40.979Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11232879936",
+    "category": "Console",
+    "title": "PlayStation 4 slim",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 69% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11232879936-playstation-4-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0006f_ZQCVoGrFybsY7SwWZBoe3wv7/310x430/08c923a6.webp?s=2416909b634f8d9397b0b461527dfc60bf1ad848",
+    "addedAt": "2026-12-16T06:24:55.291Z",
     "processed": false,
     "triaged": false
   }
