@@ -1,35 +1,5 @@
 [
   {
-    "id": "11200099681",
-    "category": "Console",
-    "title": "PS3 fat non testata",
-    "price": 30,
-    "totalPrice": 32.2,
-    "reason": "parola chiave: \"non testata\"",
-    "url": "https://www.vinted.it/items/11200099681-ps3-fat-non-testata?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_000f7_mFrXwmkSbZoamwjPRwTGXpst/310x430/f8cd2c49.webp?s=389a7de06dfebe71194f06d0e547f941e56d8d26",
-    "addedAt": "2026-12-13T14:39:08.557Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~15.8€, sotto soglia"
-  },
-  {
-    "id": "11180720286",
-    "category": "Console",
-    "title": "Recherche une PS5 SLIM",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11180720286-recherche-une-ps5-slim?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_026a3_KkTBUeiqT5GavjAhuwLf2beF/310x430/e13cf154.webp?s=40704b6bdd385d71c6ad42b2a3b9404bad5055d7",
-    "addedAt": "2026-12-13T14:42:13.710Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-2€, sotto soglia"
-  },
-  {
     "id": "11200242154",
     "category": "Console",
     "title": "Jeu Nintendo Switch Super Mario Bros Wonder",
@@ -15235,7 +15205,24 @@
     "url": "https://www.vinted.it/items/11247100932-werkende-sony-playstation-4-ps4-model-cuh-1116a-in-het-zwart-te-koop?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_0245c_aXZKofoyW7ZF2Xeb86WrgL7U/310x430/6a29844d.webp?s=294ecc252ac2f44df339c134cd706210553d1937",
     "addedAt": "2026-12-17T14:35:49.646Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25€, sotto soglia"
+  },
+  {
+    "id": "11247175423",
+    "category": "Console",
+    "title": "cerco ps5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11247175423-cerco-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00a33_oc3qFYHjrm5c7rxKvN3zjCLV/310x430/d49bed07.webp?s=51df53988078ce8639c524489280b3995ffa963a",
+    "addedAt": "2026-12-17T14:44:05.446Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
   }
 ]
