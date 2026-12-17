@@ -14333,5 +14333,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~12.8€, sotto soglia"
+  },
+  {
+    "id": "11250443508",
+    "category": "Console",
+    "title": "Nintendo Wii + Wii Sports Resort + 2 Telecomandi (1 rotto)",
+    "price": 42,
+    "totalPrice": 44.8,
+    "reason": "parola chiave: \"rotto\"",
+    "url": "https://www.vinted.it/items/11250443508-nintendo-wii-wii-sports-resort-2-telecomandi-1-rotto?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_009bb_JSfQxFBj6URKBuehba9j8Urg/310x430/a038186b.webp?s=786aa8038fa1b442427eb066b4c0948c48d5bdfc",
+    "addedAt": "2026-12-17T19:57:49.312Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25.2€, sotto soglia"
+  },
+  {
+    "id": "11250429860",
+    "category": "Console",
+    "title": "Bayonetta 3 - Jeu Nintendo Switch",
+    "price": 26,
+    "totalPrice": 28,
+    "reason": "prezzo 86% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11250429860-bayonetta-3-jeu-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_001e7_mntHsLDYwNEYHeHcNYUmLATG/310x430/f1b08159.webp?s=54d842bdae3a663afd81ae8ab3d5002c80b4a4a5",
+    "addedAt": "2026-12-17T19:57:49.312Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~5€, sotto soglia"
   }
 ]
