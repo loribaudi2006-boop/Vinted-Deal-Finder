@@ -16112,5 +16112,20 @@
     "geminiFault": "Ne s'allume pas (Non si accende)",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 41.55
+  },
+  {
+    "id": "11244123303",
+    "category": "Console",
+    "title": "Nintendo Switch 2 – NON comprare",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 99% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11244123303-nintendo-switch-2-non-comprare-prima-scrivi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01ba0_zS2nk4drhszGvLG357qZopZH/310x430/31414f68.webp?s=ca167af4bf3fb60434b7926965da305576b36cd3",
+    "addedAt": "2026-12-17T08:33:58.889Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-1.75€, sotto soglia"
   }
 ]
