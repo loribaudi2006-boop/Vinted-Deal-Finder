@@ -1,50 +1,5 @@
 [
   {
-    "id": "11206408860",
-    "category": "Console",
-    "title": "xbox one 500 giga",
-    "price": 25,
-    "totalPrice": 26.95,
-    "reason": "prezzo 75% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11206408860-xbox-one-500-giga?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00e65_iZD8a71SD71yRYrRs1YcSGWp/310x430/65c46ff1.webp?s=e9eac63ef6e24d3560d91c1ddbcc149ad1440f67",
-    "addedAt": "2026-12-13T21:05:13.253Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~20.05€, sotto soglia"
-  },
-  {
-    "id": "11206401581",
-    "category": "Console",
-    "title": "Box ps5",
-    "price": 15,
-    "totalPrice": 16.45,
-    "reason": "prezzo 96% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11206401581-box-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00ccd_YjPn3W9Cx4HTb9vMUVwN51SY/310x430/366097da.webp?s=ebd1fdd8c3608b3ec6150fb05336672b13068d97",
-    "addedAt": "2026-12-13T21:05:13.253Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~2.55€, sotto soglia"
-  },
-  {
-    "id": "11206470440",
-    "category": "Console",
-    "title": "Xbox One Schwarz",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11206470440-xbox-one-schwarz?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_019d3_NFasFx17XNGxR3X2n6Gqcsn5/310x430/45291909.webp?s=052298827c026c9126813736dbcbeb9e789e1452",
-    "addedAt": "2026-12-13T21:09:19.624Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~16.8€, sotto soglia"
-  },
-  {
     "id": "11206563606",
     "category": "Console",
     "title": "Bonjours je vend cette PS4",
@@ -14177,5 +14132,33 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~3.55€, sotto soglia"
+  },
+  {
+    "id": "11251189400",
+    "category": "Console",
+    "title": "Ps5 Sony",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 87% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11251189400-ps5-sony?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_008e9_9pHcchkNjBynDonc7FbC991M/310x430/1eb2484f.webp?s=60ef336a4e4425544eff4c82fdb7e6fa94619a4e",
+    "addedAt": "2026-12-17T21:09:59.765Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11251225352",
+    "category": "Console",
+    "title": "Ps4",
+    "price": 42,
+    "totalPrice": 44.8,
+    "reason": "prezzo 68% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11251225352-ps4-500gb?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00978_LtWzzf3wmGEEYxL3bLG8s1ux/310x430/5daeef99.webp?s=655c98cfe61ea2a7c375f10199884df05f32e29a",
+    "addedAt": "2026-12-17T21:14:06.765Z",
+    "processed": false,
+    "triaged": false
   }
 ]
