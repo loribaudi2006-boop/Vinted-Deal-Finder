@@ -1,23 +1,5 @@
 [
   {
-    "id": "11195291186",
-    "category": "Console",
-    "title": "PlayStation 4",
-    "price": 65,
-    "totalPrice": 68.95,
-    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11195291186-playstation-4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_003fd_qZdv3bKrHnEr19mvbtHkMdrb/310x430/265538d5.webp?s=18c5aed314db45127f781e08f94b9177c9c1bef6",
-    "addedAt": "2026-12-13T08:55:38.229Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlayStation 4\nVery good·PlayStation·Uploaded just now\n\n€65.00\n\n€68.95incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nVery good\nUploaded\nJust now\nMit allen Kabeln dazu , und 1 Controller\n\n\nNur Banküberweisung\nShipping\nfrom €10.25\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\ncont1999\n0\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 12 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n\nLacoste\n\nXXL · Very good\n\n€75.00\n€79.45\nincl.\n\nHugo Boss\n\nXXL · Very good\n\n€40.00\n€42.70\nincl.\n\nPlayStation\n\nVery good\n\n€40.00\n€42.70\nincl.\n\nPlayStation\n\nVery good\n\n€45.00\n€47.95\nincl.\n\nHugo Boss\n\nXXL · New with tags\n\n€40.00\n€42.70\nincl.\n\nTeilen 3 PlayStation 1\n\nVery good\n\n€20.00\n€21.70\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nCookie Settings\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "",
-    "geminiBaitPriceSuspected": true,
-    "geminiRoughMargin": 31.05
-  },
-  {
     "id": "11195350111",
     "category": "Console",
     "title": "Xbox one 500 Gb",
@@ -16094,5 +16076,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-10.24€, sotto soglia"
+  },
+  {
+    "id": "11244214619",
+    "category": "Console",
+    "title": "Xbox One",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11244214619-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01dfd_37wJLmkpNEVYVmK7wFmMMFy3/310x430/5980581e.webp?s=07587c541da3d2afc0c12be7897303ea38baaf91",
+    "addedAt": "2026-12-17T08:50:27.246Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~26.8€, sotto soglia"
   }
 ]
