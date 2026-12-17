@@ -16185,7 +16185,10 @@
     "url": "https://www.vinted.it/items/11242958503-ps4-slim-nera-in-ottime-condizioni?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00145_kWPRm7CXs4CYD8o3vFi5TM3u/310x430/bd2bf448.webp?s=30ada8cae4fcbdaf59bbbe2fb7ecf27a01bfaa6a",
     "addedAt": "2026-12-17T02:24:17.864Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
