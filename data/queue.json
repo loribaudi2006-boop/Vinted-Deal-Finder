@@ -13784,5 +13784,18 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~26.8€, sotto soglia"
+  },
+  {
+    "id": "11253172592",
+    "category": "Console",
+    "title": "Capa frontal PlayStation 5 GTA 6",
+    "price": 8,
+    "totalPrice": 9.1,
+    "reason": "prezzo 98% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11253172592-capa-frontal-playstation-5-gta-6?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00e71_WjSrMhnQ2SHxtBvpm42D9Bai/310x430/1a45b717.webp?s=19dae55cb8e348ca10549294726583c88c9199d6",
+    "addedAt": "2026-12-18T04:11:48.450Z",
+    "processed": false,
+    "triaged": false
   }
 ]
