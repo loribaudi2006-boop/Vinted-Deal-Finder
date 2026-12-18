@@ -1,20 +1,5 @@
 [
   {
-    "id": "11209666976",
-    "category": "Console",
-    "title": "Switch 1",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11209666976-switch-1?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_00799_CssKC1qmpYDeZmTGomGWLY8y/310x430/af2cfcc4.webp?s=18c7e82ab41cd9af333bcadb4d9475bd890bdd23",
-    "addedAt": "2026-12-14T06:35:58.445Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
     "id": "11209686339",
     "category": "Console",
     "title": "PlayStation 4",
@@ -13768,5 +13753,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11253507393",
+    "category": "Console",
+    "title": "Carcasa completa PS4 Slim",
+    "price": 8,
+    "totalPrice": 9.1,
+    "reason": "prezzo 94% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11253507393-carcasa-completa-ps4-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01228_tZ3HyKzyAsLxEePmWLuv5hyB/310x430/b700f57a.webp?s=06fd6026fe2dc0f65efaed6dc3e3d66c560fced6",
+    "addedAt": "2026-12-18T06:36:39.658Z",
+    "processed": false,
+    "triaged": false
   }
 ]
