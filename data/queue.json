@@ -1,20 +1,5 @@
 [
   {
-    "id": "11213766308",
-    "category": "Console",
-    "title": "Boîtier switch portable",
-    "price": 30,
-    "totalPrice": 32.2,
-    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11213766308-boitier-switch-portable?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_009a8_NseRgtD45GsmTCP4Qva22STj/310x430/fe7cc9d8.webp?s=e6ca193009e4170054011db0fa6b9899a5ffae4a",
-    "addedAt": "2026-12-14T14:54:21.035Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~7.8€, sotto soglia"
-  },
-  {
     "id": "11213858302",
     "category": "Console",
     "title": "PS4 500 Go",
@@ -13447,5 +13432,35 @@
     "geminiFault": "Possibile prezzo civetta, l'annuncio indica 'met cd and I'm bidding' / 'als je CD apart wilt kopen'.",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 68
+  },
+  {
+    "id": "11256818314",
+    "category": "Console",
+    "title": "Boîte vide console switch Edition pikachu et evoli",
+    "price": 35,
+    "totalPrice": 37.45,
+    "reason": "prezzo 82% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11256818314-boite-vide-console-switch-edition-pikachu-et-evoli?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00951_ThT6451e6Xmm9cGAsfUTUJNS/310x430/fe7e0534.webp?s=a739dd789b27b8099c52c6974c79843f28e28287",
+    "addedAt": "2026-12-18T14:51:50.166Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-15.45€, sotto soglia"
+  },
+  {
+    "id": "11256878051",
+    "category": "Console",
+    "title": "Alimentation officielle Microsoft Xbox One (Fat) Complète et fonctionnelle",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 70% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11256878051-alimentation-officielle-microsoft-xbox-one-fat-complete-et-fonctionnelle?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_00cd7_BcFX1s2eXk5ESABDQ8pYNoAd/310x430/b75a04e5.webp?s=1e9c26f754b7a43d0aecd650556524a3b8d81bf0",
+    "addedAt": "2026-12-18T14:58:03.639Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-12.2€, sotto soglia"
   }
 ]
