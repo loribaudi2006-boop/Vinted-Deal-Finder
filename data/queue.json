@@ -1,35 +1,5 @@
 [
   {
-    "id": "11218453942",
-    "category": "Console",
-    "title": "Griglia ps5 slim",
-    "price": 5,
-    "totalPrice": 5.95,
-    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11218453942-griglia-ps5-slim?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_00074_DursKSWVbMqUSWhUHEgQKPk4/310x430/7e3408ca.webp?s=02eaef7969e0328c7834fe82eb34f7ab5143d26d",
-    "addedAt": "2026-12-14T20:51:06.729Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~6€, sotto soglia"
-  },
-  {
-    "id": "11218477018",
-    "category": "Console",
-    "title": "Vendo griglia per ps5 slim di Kratos",
-    "price": 8,
-    "totalPrice": 9.1,
-    "reason": "prezzo 98% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11218477018-vendo-griglia-per-ps5-slim-di-kratos?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_01cdd_QSP43hFsjQuB5ntTTku97RLV/310x430/2df147e1.webp?s=1e0a19e3af1cfed9af6c732e3dffb3924bb9ff20",
-    "addedAt": "2026-12-14T20:53:11.673Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~3.9€, sotto soglia"
-  },
-  {
     "id": "11218634477",
     "category": "Console",
     "title": "Nintendo switch 1",
@@ -12802,5 +12772,31 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 330
+  },
+  {
+    "id": "11260214333",
+    "category": "Console",
+    "title": "ps4 slim",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 77% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11260214333-ps4-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01a19_N4k1Uez5SPaAHFMFfnTabUxL/310x430/84248b0b.webp?s=90e9280789bf537a225d3a5ef0d5093afeae942b",
+    "addedAt": "2026-12-18T20:57:00.704Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11260212635",
+    "category": "Console",
+    "title": "Nintendo switch non funziona",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "parola chiave: \"non funziona\" + prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11260212635-nintendo-switch-non-funziona?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01c14_UP4t1mozrJRaddZhhGWVxqPg/310x430/3570838c.webp?s=1e3525c164ca75136b16a8bf077331d296bc3d23",
+    "addedAt": "2026-12-18T20:57:00.704Z",
+    "processed": false,
+    "triaged": false
   }
 ]
