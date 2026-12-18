@@ -12715,5 +12715,33 @@
     "geminiFault": "alcune marche normali di uso",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 56.3
+  },
+  {
+    "id": "11261310774",
+    "category": "Console",
+    "title": "GoldHen PS4 v5.05 - v14.02",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "prezzo 81% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11261310774-goldhen-ps4-v505-v1402?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_004fa_PJC36pU3prSeTdB3A5FUbHaU/310x430/068d24bf.webp?s=8023000f2d921008d34767f40000a37aa7c94bf5",
+    "addedAt": "2026-12-18T23:53:15.700Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-27.95€, sotto soglia"
+  },
+  {
+    "id": "11261324149",
+    "category": "Console",
+    "title": "GoldHen PS4 v9.0 - v12.52",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 85% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11261324149-goldhen-ps4-v90-v1252?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_02516_9MQuLTNacUk4SNYthmStypkc/310x430/2d0f7b93.webp?s=c54498550d6f9341ed6d8da899daebca9a51d6b8",
+    "addedAt": "2026-12-18T23:57:24.582Z",
+    "processed": false,
+    "triaged": false
   }
 ]
