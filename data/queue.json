@@ -1,20 +1,5 @@
 [
   {
-    "id": "11209762227",
-    "category": "Console",
-    "title": "Caja Nintendo switch",
-    "price": 35,
-    "totalPrice": 37.45,
-    "reason": "prezzo 82% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11209762227-caja-nintendo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_00e1d_on7XEAF745WNuTsiYvAeco1n/310x430/99f0aa3a.webp?s=8b19df9cc22783f9fd4e14211ea1d038ca8b9267",
-    "addedAt": "2026-12-14T07:06:49.067Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-25€, sotto soglia"
-  },
-  {
     "id": "11209794416",
     "category": "Console",
     "title": "Playstation 4",
@@ -13734,7 +13719,9 @@
     "url": "https://www.vinted.it/items/11253507393-carcasa-completa-ps4-slim?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_01228_tZ3HyKzyAsLxEePmWLuv5hyB/310x430/b700f57a.webp?s=06fd6026fe2dc0f65efaed6dc3e3d66c560fced6",
     "addedAt": "2026-12-18T06:36:39.658Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.9€, sotto soglia"
   }
 ]
