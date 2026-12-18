@@ -13642,5 +13642,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~2.8€, sotto soglia"
+  },
+  {
+    "id": "11253797513",
+    "category": "Console",
+    "title": "Nintendo Switch Boîte",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11253797513-nintendo-switch-boite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_02590_b3JecCGSqjNhUTWnVcA5FHrG/310x430/f8566aa7.webp?s=50e3889bb0ab596ea85b3987447513fc757e4e85",
+    "addedAt": "2026-12-18T08:05:22.887Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-20.2€, sotto soglia"
   }
 ]
