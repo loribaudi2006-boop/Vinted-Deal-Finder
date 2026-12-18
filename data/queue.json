@@ -13779,7 +13779,10 @@
     "url": "https://www.vinted.it/items/11253222264-ps4-slim-difettosa-si-accende-a-fatica-cavo-alimentazione?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_0174e_QD9kd8mPPwiALho39NV2B5P7/310x430/899422b8.webp?s=efd4d8d2c8b3632fe4007c66956171c7183f0ac0",
     "addedAt": "2026-12-18T04:32:30.695Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
