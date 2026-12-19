@@ -12724,5 +12724,18 @@
     "geminiFault": "Mancano la base di ricarica (dock) e la scatola originale",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 41.06
+  },
+  {
+    "id": "11261611407",
+    "category": "Console",
+    "title": "Switch",
+    "price": 64.99,
+    "totalPrice": 68.94,
+    "reason": "prezzo 66% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11261611407-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_016f0_8R5pMXdgQ9q2F5z3WZ3E817y/310x430/5700e265.webp?s=d33ab670c2a9b36afef06f8bf87fde6edec70d91",
+    "addedAt": "2026-12-19T01:16:07.578Z",
+    "processed": false,
+    "triaged": false
   }
 ]
