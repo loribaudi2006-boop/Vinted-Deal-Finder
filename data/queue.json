@@ -1,21 +1,5 @@
 [
   {
-    "id": "11220761348",
-    "category": "Console",
-    "title": "Ps4 da testare",
-    "price": 65,
-    "totalPrice": 68.95,
-    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11220761348-ps4-da-testare?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_00517_LVyAsAAJHfpig8VNbjXCxx92/310x430/acd9be6f.webp?s=c43ed6259b5b4c5efac64a99e6dd74080c41cd98",
-    "addedAt": "2026-12-15T02:09:16.865Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11220940701",
     "category": "Console",
     "title": "Console nitendo switch",
@@ -12740,5 +12724,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11261801297",
+    "category": "Console",
+    "title": "Ps5 digital",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11261801297-ps5-digital?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00bfe_KiDpAxSBQ2F3kBULBCitqp1S/310x430/e82beea5.webp?s=7e5154f621540deb22d897b70cffdefc26333b06",
+    "addedAt": "2026-12-19T02:35:13.628Z",
+    "processed": false,
+    "triaged": false
   }
 ]
