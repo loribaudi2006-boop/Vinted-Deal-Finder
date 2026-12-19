@@ -1,35 +1,5 @@
 [
   {
-    "id": "11230026321",
-    "category": "Console",
-    "title": "Pin y carta de ps5",
-    "price": 8,
-    "totalPrice": 9.1,
-    "reason": "prezzo 98% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11230026321-pin-y-carta-de-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_01f5c_9kJSVjJ2usCdEXGtwVSDXDzZ/310x430/8f505d66.webp?s=998810ac2c86a1124a9d6409781f59de5f254552",
-    "addedAt": "2026-12-15T21:07:37.372Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~5.9€, sotto soglia"
-  },
-  {
-    "id": "11230148708",
-    "category": "Console",
-    "title": "Console Xbox One S bianca (solo console – leggere descrizione)",
-    "price": 45,
-    "totalPrice": 47.95,
-    "reason": "prezzo 55% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11230148708-console-xbox-one-s-bianca-solo-console-leggere-descrizione?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_004a4_NWHaauByMuFdP6Xg4Rj99akb/310x430/14adf020.webp?s=45e14b4f4e6e635e632e9355e9f9baf9ba809525",
-    "addedAt": "2026-12-15T21:09:41.690Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~17.05€, sotto soglia"
-  },
-  {
     "id": "11230183864",
     "category": "Console",
     "title": "Kit ventole di raffreddamento per PS4 pro",
@@ -12978,7 +12948,24 @@
     "url": "https://www.vinted.it/items/11270172838-playstation-5-winactie?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_00cb7_YUFooL6Ho6nXh9c6UUsMnACB/310x430/bbc5ee24.webp?s=7df94716ceadc518d528a44e452c539443a2c6e2",
     "addedAt": "2026-12-19T21:02:50.414Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-1.75€, sotto soglia"
+  },
+  {
+    "id": "11270225250",
+    "category": "Console",
+    "title": "Win actie ps5 met gta 6",
+    "price": 2,
+    "totalPrice": 2.8,
+    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11270225250-win-actie-ps5-met-gta-6?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01192_SKabhTHwgEZT9X9QAVN4A5Vh/310x430/623632e4.webp?s=f80499912508399072d47f027407934483e5496a",
+    "addedAt": "2026-12-19T21:09:01.519Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-3€, sotto soglia"
   }
 ]
