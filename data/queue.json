@@ -12967,5 +12967,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 340
+  },
+  {
+    "id": "11270376743",
+    "category": "Console",
+    "title": "PlayStation 5 winactie",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11270376743-playstation-5-winactie?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00a97_MYqZigYDKaejr9AMY8cPGs2D/310x430/2329a58c.webp?s=68f85a60656110f89158b2dc5bf726dda7ac3d3b",
+    "addedAt": "2026-12-19T21:27:32.502Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
   }
 ]
