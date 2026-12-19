@@ -1,53 +1,5 @@
 [
   {
-    "id": "11226290487",
-    "category": "Console",
-    "title": "Console pour PS4 Nacon",
-    "price": 45,
-    "totalPrice": 47.95,
-    "reason": "prezzo 65% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11226290487-console-pour-ps4-nacon?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_01216_9VRqGfH1Z5X4BxPcgY8zwH5g/310x430/a7e93875.webp?s=24c8323cd92245f06e82d753347c0117fb2f93a5",
-    "addedAt": "2026-12-15T15:53:51.926Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-2.95€, sotto soglia"
-  },
-  {
-    "id": "11226308610",
-    "category": "Console",
-    "title": "Sony PSP 3004 Vibrant Blue - Console Portatile Blu (Non Testata)",
-    "price": 53,
-    "totalPrice": 56.35,
-    "reason": "parola chiave: \"non testata\"",
-    "url": "https://www.vinted.it/items/11226308610-sony-psp-3004-vibrant-blue-console-portatile-blu-non-testata?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_02323_aKNnZYeWbFACQmBkducVPWpP/310x430/10caba40.webp?s=1ba32543bc7549d9e4553a00f1f6efe8773956ce",
-    "addedAt": "2026-12-15T15:55:55.547Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "ue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n4\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nSony PSP 3004 Vibrant Blue - Console Portatile Blu (Non Testata)\nGood·PlayStation·Uploaded 7 min ago\n\n€53.00\n\n€56.35incl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation Portable\nCondition\nGood\nUploaded\n7 min ago\nNON SO SE FUNZIONA ANCORA, NON HO CARICATORE,\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nmember1479153781\n7\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen an hour ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "Non testata, non so se funziona ancora, senza caricatore",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 38.65
-  },
-  {
-    "id": "11226301045",
-    "category": "Console",
-    "title": "Sony PlayStation 2 PS2 Slim (serie 7000x) per pezzi di ricambio - Non testata",
-    "price": 18,
-    "totalPrice": 19.6,
-    "reason": "parola chiave: \"per pezzi\"",
-    "url": "https://www.vinted.it/items/11226301045-sony-playstation-2-ps2-slim-serie-7000x-per-pezzi-di-ricambio-non-testata?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_012ff_LkSJ2gB9Y8b94B447v8K2V1z/310x430/570eb1c6.webp?s=7732fe52b63e87884039ce20a584bf9b5d840995",
-    "addedAt": "2026-12-15T15:55:55.547Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~15.4€, sotto soglia"
-  },
-  {
     "id": "11226409005",
     "category": "Console",
     "title": "Protecteur d'écran Battletron pour Nintendo Switch",
@@ -12910,5 +12862,23 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-6.7€, sotto soglia"
+  },
+  {
+    "id": "11267070484",
+    "category": "Console",
+    "title": "PS4 slim",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11267070484-ps4-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00c40_xhdntNX5XhjAahGooD1SMhdF/310x430/9b3d1e4c.webp?s=26865b4c4e40f15a49179a7608252ebec8a8558e",
+    "addedAt": "2026-12-19T15:56:04.105Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n3\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPS4 slim\nGood·PlayStation·Uploaded a minute ago\n\n€65.00\n\n€68.95\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\na minute ago\nZonder harde schijf want die is defect.\nShipping\nfrom €5.29\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\naymericjaco\n133\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 5 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n1\n\nadidas\n\nM · Very good\n\n€12.50\n€13.83\nincl.\n12\n\nLEGO\n\nOne size · Very good\n\n€18.00\n€19.60\nincl.\n\nNew Look\n\nL · Good\n\n€3.00\n€3.85\nincl.\n\nWed'ze\n\nXL · Satisfactory\n\n€3.00\n€3.85\nincl.\n1\n\nPrimark\n\nS · Good\n\n€1.00\n€1.75\nincl.\n1\n\nPlaymobil\n\nOne size · Very good\n\n€7.50\n€8.58\nincl.\n\nH&M\n\nM · Good\n\n€1.00\n€1.75\nincl.\n\nhandschoenen\n\nS · Very good\n\n€3.00\n€3.85\nincl.\n\nH&M\n\nS · Good\n\n€1.00\n€1.75\nincl.\n3\n\nPlaymobil\n\nOne size · Very good\n\n€6.50\n€7.53\nincl.\n1\n\nPlaymobil\n\nOne size · Very good\n\n€12.00\n€13.30\nincl.\n\nPlaymobil\n\nOne size · Very good\n\n€12.00\n€13.30\nincl.\n2\n\nMedaille 1ste bataljon parachutisten\n\nVery good\n\n€7.00\n€8.05\nincl.\n\nH&M\n\nM · Very good\n\n€2.00\n€2.80\nincl.\n\nFait Main\n\nVery good\n\n€9.00\n€10.15\nincl.\n3\n\nChap Mei\n\nOne size · Very good\n\n€3.50\n€4.38\nincl.\n4\n\nPaw Patrol\n\nPreemie, up to 44cm · Very good\n\n€4.00\n€4.90\nincl.\n1\n\nNike\n\nGood\n\n€3.00\n€3.85\nincl.\n2\n\nMedaille 9de linie regiment\n\nVery good\n\n€9.00\n€10.15\nincl.\n\nH&M\n\nW23 · Very good\n\n€4.00\n€4.90\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Pri",
+    "geminiFault": "Zonder harde schijf want die is defect (Senza hard disk perché difettoso)",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 31.05
   }
 ]
