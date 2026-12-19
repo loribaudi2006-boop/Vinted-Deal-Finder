@@ -1,20 +1,5 @@
 [
   {
-    "id": "11223825217",
-    "category": "Console",
-    "title": "Xbox One schwarz",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11223825217-xbox-one-schwarz?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_0164d_SYdnHEm3tzgkRVHSpoEBJDay/310x430/c425a00b.webp?s=3d68006e862e321b8ca7f7c507714c58b5417bda",
-    "addedAt": "2026-12-15T11:59:11.594Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~20.8€, sotto soglia"
-  },
-  {
     "id": "11223887621",
     "category": "Console",
     "title": "Nintendo switch lite blauwe kleur",
@@ -12691,5 +12676,38 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~26.3€, sotto soglia"
+  },
+  {
+    "id": "11264529802",
+    "category": "Console",
+    "title": "Cerco Xbox Series S Firenze e provincia",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per Xbox Series S (~200€)",
+    "url": "https://www.vinted.it/items/11264529802-cerco-xbox-series-s-firenze-e-provincia?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00e00_SqEBivsNBA4qaeVeYmTKNo9N/310x430/08eaa872.webp?s=21b85d533ae5750fb65386786e1f301362f104f3",
+    "addedAt": "2026-12-19T11:58:40.126Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11264555831",
+    "category": "Console",
+    "title": "Nintendo Switch Lite Cinzento + Caixa e Carregador",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11264555831-nintendo-switch-lite-cinzento-caixa-e-carregador?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_026aa_77H2iuqqvCYKgtvLQB9Jsuft/310x430/5ed378b2.webp?s=9ca1f6d6cd0e90c8e4548730fb6a20b71174eeca",
+    "addedAt": "2026-12-19T12:00:43.509Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nRemoved!\n+ 2\nElectronicsVideo games & consolesConsolesNintendo Consoles\nNintendo Switch Lite Cinzento + Caixa e Carregador\nGood·Nintendo·Uploaded just now\n\n€30.00\n\n€32.20\nincl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nGood\nUploaded\nJust now\nVendo Nintendo Switch Lite Cinzento (modelo HDH-001) em bom estado geral, conforme as fotos.\nInclui:\nConsola Nintendo Switch Lite Cinzento\nCaixa original (com autocolante de teste/loja atrás)\nCarregador\nFolheto informativo\nA funcionar direitinho (ajusta se houver algum detalhe a referir, como drift ou marcas). Envio bem embalado pela Vinted. Qualquer dúvida, manda mensagem!\n\n\nÚnico defeito são os analógicos que as vezes param.\n... more\nShipping\nfrom €6.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\ngusta_88\n0\nLast seen 5 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n\nAmazon\n\nVery good\n\n€11.00\n€12.25\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Analogici que as vezes param (problema ai joystick / drift)",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 52.8
   }
 ]
