@@ -12952,5 +12952,33 @@
     "geminiFault": "vendu hs, démarre en mode sans échec",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 56.8
+  },
+  {
+    "id": "11270124920",
+    "category": "Console",
+    "title": "PlayStation 5 winactie",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11270124920-playstation-5-winactie?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_024ba_v13zNkdUP14gttEJdcHatK4R/310x430/9ceda87a.webp?s=46ea9c187400f0f416e8df5d8cb49ce79bd6c445",
+    "addedAt": "2026-12-19T20:56:39.570Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-1.75€, sotto soglia"
+  },
+  {
+    "id": "11270172838",
+    "category": "Console",
+    "title": "PlayStation 5 winactie",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11270172838-playstation-5-winactie?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00cb7_YUFooL6Ho6nXh9c6UUsMnACB/310x430/bbc5ee24.webp?s=7df94716ceadc518d528a44e452c539443a2c6e2",
+    "addedAt": "2026-12-19T21:02:50.414Z",
+    "processed": false,
+    "triaged": false
   }
 ]
