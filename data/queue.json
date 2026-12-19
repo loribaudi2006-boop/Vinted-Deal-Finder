@@ -12719,7 +12719,10 @@
     "url": "https://www.vinted.it/items/11261801297-ps5-digital?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00bfe_KiDpAxSBQ2F3kBULBCitqp1S/310x430/e82beea5.webp?s=7e5154f621540deb22d897b70cffdefc26333b06",
     "addedAt": "2026-12-19T02:35:13.628Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
