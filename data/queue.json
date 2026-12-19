@@ -1,20 +1,5 @@
 [
   {
-    "id": "11229445567",
-    "category": "Console",
-    "title": "Acessório (tampa) de ps5",
-    "price": 25,
-    "totalPrice": 26.95,
-    "reason": "prezzo 93% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11229445567-acessorio-tampa-de-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_0050f_UYL7x6D8eatyQ7hrf5iHSiD8/310x430/522e2e35.webp?s=93f2e2b7ac749d948283a8248251de197382383e",
-    "addedAt": "2026-12-15T20:11:34.371Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~5.05€, sotto soglia"
-  },
-  {
     "id": "11229476820",
     "category": "Console",
     "title": "PS4 Spielkonsolen",
@@ -12925,5 +12910,20 @@
     "geminiFault": "Drift al joystick destro (rosso), ma include un controller Pro",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 61.55
+  },
+  {
+    "id": "11269715353",
+    "category": "Console",
+    "title": "PlayStation 5 winactie",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11269715353-playstation-5-winactie?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00823_kizVwFxcNeoLfGqBeNBNGdbc/310x430/ca420907.webp?s=d60bd5d2ad8e5a6e24ae8f734b4045b2c672ef73",
+    "addedAt": "2026-12-19T20:12:04.853Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-1.75€, sotto soglia"
   }
 ]
