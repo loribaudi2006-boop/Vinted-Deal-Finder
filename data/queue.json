@@ -1,20 +1,5 @@
 [
   {
-    "id": "11232917181",
-    "category": "Console",
-    "title": "Console Nintendo GameCube Viola DOL-001 PAL + 2 Giochi + Cavo AV (Non Testata)",
-    "price": 45,
-    "totalPrice": 47.95,
-    "reason": "parola chiave: \"non testata\"",
-    "url": "https://www.vinted.it/items/11232917181-console-nintendo-gamecube-viola-dol-001-pal-2-giochi-cavo-av-non-testata?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_01ee8_wyQ15ExdGSUKbiN1cdsenLrj/310x430/f7b86065.webp?s=ae4b985510c3ce5f6f01ebe8000528ff90b08efa",
-    "addedAt": "2026-12-16T07:43:33.640Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~22.05€, sotto soglia"
-  },
-  {
     "id": "11233197737",
     "category": "Console",
     "title": "Volant et pedale ps5",
@@ -12737,5 +12722,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-6.45€, sotto soglia"
+  },
+  {
+    "id": "11272611892",
+    "category": "Console",
+    "title": "Boîte vide PS5 PlayStation 5 - complète avec cales et notice",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 96% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11272611892-boite-vide-ps5-playstation-5-complete-avec-cales-et-notice?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00a97_fHk8iJKuUsQt4J16vBC8EW9y/310x430/e318201d.webp?s=be86bf0461827ee44d4b4164f28f58cdfd081869",
+    "addedAt": "2026-12-20T07:45:47.847Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~8.05€, sotto soglia"
   }
 ]
