@@ -12908,5 +12908,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11273442153",
+    "category": "Console",
+    "title": "Xbox one (solo consolle)",
+    "price": 35,
+    "totalPrice": 37.45,
+    "reason": "prezzo 65% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11273442153-xbox-one-solo-consolle?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0162d_mdhKHwLjKyMJS4CSabUsGo8y/310x430/28b050bb.webp?s=40b531a21e231225c002369d1e9cc24d8580f231",
+    "addedAt": "2026-12-20T09:59:44.374Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~27.55€, sotto soglia"
   }
 ]
