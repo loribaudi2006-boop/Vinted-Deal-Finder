@@ -1,21 +1,5 @@
 [
   {
-    "id": "11232777526",
-    "category": "Console",
-    "title": "Nintendo Switch funzionante (solo modalità portatile + accessori compatibili)",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11232777526-nintendo-switch-funzionante-solo-modalita-portatile-accessori-compatibili?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_0086b_aB788U1FMSCuXCy3cwPHXJSk/310x430/9d73d4ff.webp?s=26cd56631f5326d20120053eb7b856a932a63c85",
-    "addedAt": "2026-12-16T05:47:40.979Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11232879936",
     "category": "Console",
     "title": "PlayStation 4 slim",
@@ -12828,8 +12812,11 @@
     "url": "https://www.vinted.it/items/11272280091-ps4-fat-con-i-cavi-nuovi?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_02299_DPTJmyzAUyDMVQ6wAQ3PBi9c/310x430/deca5cf3.webp?s=86ae68eba42944fa61fb5f8d15c5cfd19b7d935e",
     "addedAt": "2026-12-20T05:20:29.302Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11272312902",
