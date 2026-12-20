@@ -1,21 +1,5 @@
 [
   {
-    "id": "11232181053",
-    "category": "Console",
-    "title": "Nintendo Switch 1",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11232181053-nintendo-switch-1?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_01fcd_kPm7PRdZKdw9L8Lmv6ide3U3/310x430/fc1e6754.webp?s=eec16a28005a949e313029347ebb5fb952f94835",
-    "addedAt": "2026-12-16T02:35:07.572Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11232407819",
     "category": "Console",
     "title": "PlayStation 4",
@@ -12833,5 +12817,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11271888393",
+    "category": "Console",
+    "title": "Psn Plus Ps4 12 meses",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "prezzo 81% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11271888393-psn-plus-ps4-12-meses?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00588_YuQhu267Vsok5DGz6ez24qLc/310x430/9e5769e8.webp?s=1c8e3df582becd1a635819a5b454bf85d13ae89f",
+    "addedAt": "2026-12-20T02:40:48.382Z",
+    "processed": false,
+    "triaged": false
   }
 ]
