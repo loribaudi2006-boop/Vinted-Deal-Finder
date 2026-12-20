@@ -1,38 +1,5 @@
 [
   {
-    "id": "11241797539",
-    "category": "Console",
-    "title": "Ship ps5",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11241797539-ship-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_00927_pVdJVrMStP4QsYTFUPSAfyPM/310x430/e413b5fb.webp?s=7a540cf066e5248002781afc329c5b615fd9567f",
-    "addedAt": "2026-12-16T22:25:33.794Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~25.25€, sotto soglia"
-  },
-  {
-    "id": "11241788552",
-    "category": "Console",
-    "title": "Ps4 non funzionante",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "parola chiave: \"non funzionante\" + prezzo 99% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11241788552-ps4-non-funzionante?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_02147_fD4T43teiYUx9yuqrZUUyXnf/310x430/6541727c.webp?s=d4f80f8a61a194c0350f3b0d6e948557f333e883",
-    "addedAt": "2026-12-16T22:27:38.913Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n4\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPs4 non funzionante\nSatisfactory·PlayStation·Uploaded a minute ago\n\n€1.00\n\n€1.75\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nSatisfactory\nUploaded\na minute ago\nPlaystation 4 rotta. Non si accende\nShipping\nfrom €5.99\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nafedeli99\n16\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 6 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n2\n\nUomo\n\nXXL · New without tags\n\n€20.00\n€21.70\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "Non si accende, rotta",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 38.25
-  },
-  {
     "id": "11241978538",
     "category": "Console",
     "title": "Docking station originale Nintendo Switch OLED bianca (HEG-007) + cavi",
@@ -14354,5 +14321,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~30.05€, sotto soglia"
+  },
+  {
+    "id": "11281990200",
+    "category": "Console",
+    "title": "Boîte de ps5 juste la boîte",
+    "price": 4,
+    "totalPrice": 4.9,
+    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11281990200-boite-de-ps5-juste-la-boite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0087e_5wsd2FMXSifHjoYbfGPev3F3/310x430/d40ad2db.webp?s=ac0eab494ef6ef508ca43d5abc0a6671db132418",
+    "addedAt": "2026-12-20T22:23:40.237Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~10.1€, sotto soglia"
   }
 ]
