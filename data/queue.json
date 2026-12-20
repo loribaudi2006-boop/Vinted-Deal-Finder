@@ -12828,7 +12828,10 @@
     "url": "https://www.vinted.it/items/11271888393-psn-plus-ps4-12-meses?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_00588_YuQhu267Vsok5DGz6ez24qLc/310x430/9e5769e8.webp?s=1c8e3df582becd1a635819a5b454bf85d13ae89f",
     "addedAt": "2026-12-20T02:40:48.382Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
