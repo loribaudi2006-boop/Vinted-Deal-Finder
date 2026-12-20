@@ -1,37 +1,5 @@
 [
   {
-    "id": "11232879936",
-    "category": "Console",
-    "title": "PlayStation 4 slim",
-    "price": 40,
-    "totalPrice": 42.7,
-    "reason": "prezzo 69% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11232879936-playstation-4-slim?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_0006f_ZQCVoGrFybsY7SwWZBoe3wv7/310x430/08c923a6.webp?s=2416909b634f8d9397b0b461527dfc60bf1ad848",
-    "addedAt": "2026-12-16T06:24:55.291Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
-    "id": "11232885028",
-    "category": "Console",
-    "title": "Station d’accueil pour switch",
-    "price": 15,
-    "totalPrice": 16.45,
-    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11232885028-station-daccueil-pour-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_01355_1kWtJd9cQmLj7YSph9Kd1F9b/310x430/907aa5be.webp?s=cad0ad84d0b1f22002fd416f9767801e671b4b7d",
-    "addedAt": "2026-12-16T06:26:59.669Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11232913782",
     "category": "Console",
     "title": "Socle switch",
