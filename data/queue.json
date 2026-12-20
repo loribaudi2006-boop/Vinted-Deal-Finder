@@ -12817,5 +12817,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11272280091",
+    "category": "Console",
+    "title": "Ps4 fat con i cavi nuovi.",
+    "price": 59.99,
+    "totalPrice": 63.69,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11272280091-ps4-fat-con-i-cavi-nuovi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_02299_DPTJmyzAUyDMVQ6wAQ3PBi9c/310x430/deca5cf3.webp?s=86ae68eba42944fa61fb5f8d15c5cfd19b7d935e",
+    "addedAt": "2026-12-20T05:20:29.302Z",
+    "processed": false,
+    "triaged": false
   }
 ]
