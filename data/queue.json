@@ -14461,6 +14461,36 @@
     "url": "https://www.vinted.it/items/11282499517-ps5-digitale-lire-lannonce?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_00c35_hGJzGwe6NoefjmMu1DgiWW67/310x430/693245d7.webp?s=da86dd2a68f54c25ac437caf4ecb91dac80cde06",
     "addedAt": "2026-12-20T23:48:41.230Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~345€, sotto soglia"
+  },
+  {
+    "id": "11282548506",
+    "category": "Console",
+    "title": "Recherche ps5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11282548506-recherche-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01142_cfmsFTtMu6adLNhKphHfaf28/310x430/e40e402e.webp?s=42673509e40ab2daf5f8e1247d8d704612ee4a2e",
+    "addedAt": "2026-12-20T23:56:59.359Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11282556653",
+    "category": "Console",
+    "title": "Xbox One s (senza controller)",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11282556653-xbox-one-s-senza-controller?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01df8_a49by2sE1wwtN1EmC4HEH54E/310x430/13df9d17.webp?s=4cffcbf07a7ba5e9797548f31b5d96a9abeedba7",
+    "addedAt": "2026-12-20T23:59:03.823Z",
     "processed": false,
     "triaged": false
   }
