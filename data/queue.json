@@ -12764,8 +12764,11 @@
     "url": "https://www.vinted.it/items/11271537575-nintendo-switch-defect-lees-beschrijving?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_005f8_4dmcbyE1RpAo9z1FhWeEktV6/310x430/5f021f17.webp?s=9fec157f0a28c6d356108a37f0ce80113dfcd374",
     "addedAt": "2026-12-20T01:11:39.439Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11271507409",
@@ -12777,8 +12780,11 @@
     "url": "https://www.vinted.it/items/11271507409-carcasas-ps5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_0229c_HcVrXx8rtZWgWdb4tNmqDSiK/310x430/75a5ac1f.webp?s=47f5af387cac6fddc148aa8fce894cf49361c2a2",
     "addedAt": "2026-12-20T01:11:39.439Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11271626537",
@@ -12790,8 +12796,11 @@
     "url": "https://www.vinted.it/items/11271626537-ps4-slim-blanche-avec-10-jeux?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_01e30_a6hGEgjfugnGAjTUe42ugPTe/310x430/f66fd199.webp?s=7ce6ee117519195622c3275222f8f9ae885c9e44",
     "addedAt": "2026-12-20T01:17:52.341Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11271663929",
@@ -12803,6 +12812,19 @@
     "url": "https://www.vinted.it/items/11271663929-nintendo-switch-joy-con-rojo-y-azul?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00bdf_wq9eade9Ln43KGjV9oqt4TwR/310x430/d921e5cb.webp?s=90f4869d47c3a7514694eecb3c779fa1800f34b7",
     "addedAt": "2026-12-20T01:40:40.029Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11271732852",
+    "category": "Console",
+    "title": "Ps4 slim",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11271732852-ps4-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00e38_guSPyFwPrZHKVJaT3fyFWZQM/310x430/00ced14d.webp?s=8d9eb8a0fbece6a727be4648981bb5a605faf2d2",
+    "addedAt": "2026-12-20T01:51:02.679Z",
     "processed": false,
     "triaged": false
   }
