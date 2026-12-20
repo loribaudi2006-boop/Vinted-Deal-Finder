@@ -12828,7 +12828,10 @@
     "url": "https://www.vinted.it/items/11271996920-nintendo-switch-manual-oficial-consola?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00dba_sp4bEWBpL6NGkuzG2coJ5qK1/310x430/892ebdf5.webp?s=7d5dc4c574851f31800212adde47b0550b37d38a",
     "addedAt": "2026-12-20T03:18:09.926Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
