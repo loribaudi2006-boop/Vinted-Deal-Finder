@@ -1,20 +1,5 @@
 [
   {
-    "id": "11252049543",
-    "category": "Console",
-    "title": "Placa de refrigeração ps4",
-    "price": 15,
-    "totalPrice": 16.45,
-    "reason": "prezzo 88% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11252049543-placa-de-refrigeracao-ps4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_00ec1_2ELT3bPzqRWgZgRchmR8kgyb/310x430/5ce0c82d.webp?s=05a970a6c873ed348a79522de9f8bee490dad41a",
-    "addedAt": "2026-12-17T23:08:12.937Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~3.55€, sotto soglia"
-  },
-  {
     "id": "11252399812",
     "category": "Console",
     "title": "Ps5 Sony PlayStation 5",
@@ -14740,5 +14725,23 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~15€, sotto soglia"
+  },
+  {
+    "id": "11291353603",
+    "category": "Console",
+    "title": "Nintendo Swicht 1 Binario/sensore destro non funzionante",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "parola chiave: \"non funzionante\"",
+    "url": "https://www.vinted.it/items/11291353603-nintendo-swicht-1-binariosensore-destro-non-funzionante?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_00cf3_G4z6CVg73rsDpEkeRMss5hF6/310x430/09d8915d.webp?s=0b8b63528b028380f00380ff8a2ed67010e3efb1",
+    "addedAt": "2026-12-21T23:04:50.542Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Catalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nNintendo Swicht 1 Binario/sensore destro non funzionante\nSatisfactory·Nintendo·Uploaded 4 min ago\n\n€55.00\n\n€58.45\nincl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nSatisfactory\nUploaded\n4 min ago\nVendo Nintendo Switch V1.\n\nLa console è funzionante e si accende regolarmente. Presenta un difetto: il binario/sensore destro non rileva il Joy-Con quando viene agganciato alla console. Per il resto funziona normalmente.\nPer qualsiasi informazione o foto aggiuntive, contattami.\n... more\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nerosf3\n25\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 12 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Binario/sensore destro non rileva il Joy-Con quando agganciato",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 60.55
   }
 ]
