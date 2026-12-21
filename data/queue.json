@@ -14591,5 +14591,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11283744277",
+    "category": "Console",
+    "title": "Ps4 gebruikt",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11283744277-ps4-gebruikt?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00615_hMhqiVRsPThQ1cKKpMPCX8Wk/310x430/ce2fc4a8.webp?s=ad2c313be36f0db51703d4f777854d35a87c0f62",
+    "addedAt": "2026-12-21T06:31:02.138Z",
+    "processed": false,
+    "triaged": false
   }
 ]
