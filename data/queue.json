@@ -1,35 +1,5 @@
 [
   {
-    "id": "11250019124",
-    "category": "Console",
-    "title": "Supporti per ps5",
-    "price": 4,
-    "totalPrice": 4.9,
-    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11250019124-supporti-per-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_0125b_71C4AqwAMxpzEfTmrg38k752/310x430/edafaca5.webp?s=05ace69f8c0c358e03b2b637a0e1917f9788a83e",
-    "addedAt": "2026-12-17T19:18:37.514Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~8.1€, sotto soglia"
-  },
-  {
-    "id": "11250040476",
-    "category": "Console",
-    "title": "Ps4 hen",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11250040476-ps4-hen?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_004ed_5cbcxdkpncMv2zrDXb6A4DGy/310x430/2b3c9226.webp?s=8e009e08baa40260a56ed5519999ca6cdc412c9b",
-    "addedAt": "2026-12-17T19:20:40.916Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~26.3€, sotto soglia"
-  },
-  {
     "id": "11250161658",
     "category": "Console",
     "title": "PlayStation 4",
@@ -14911,5 +14881,38 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~11.7€, sotto soglia"
+  },
+  {
+    "id": "11289507524",
+    "category": "Console",
+    "title": "Ps4 noir",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11289507524-ps4-noir?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_000e4_yMHzznzg8viYgCvNMCuUbSFo/310x430/3b7cdf1c.webp?s=06fe04a5af442220ec7c0fb13dfd96cf8145293b",
+    "addedAt": "2026-12-21T19:20:46.993Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPs4 noir\nVery good·PlayStation·Uploaded 2 min ago\n\n€55.00\n\n€58.45\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nVery good\nUploaded\n2 min ago\nPs4 noir jouer 5/6 fois car on a plus de wifi elle ne fait aucun bruit avec fifa 19 et câble d’alimentation et si je trouve le câble hdmi sans manette\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nmuhamedy4\n0\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 29 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Manca il controller e forse il cavo HDMI (da verificare), usata pochissimo.",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 36.55
+  },
+  {
+    "id": "11289559009",
+    "category": "Console",
+    "title": "Xbox one",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11289559009-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_006f7_6hg7oN1HxMLBtFEDmbjH1dN6/310x430/7ca3b939.webp?s=21e3ad64eb2066691860039fe980e11830712e55",
+    "addedAt": "2026-12-21T19:24:54.107Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~21.8€, sotto soglia"
   }
 ]
