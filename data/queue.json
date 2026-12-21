@@ -14546,5 +14546,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~22.55€, sotto soglia"
+  },
+  {
+    "id": "11284728694",
+    "category": "Console",
+    "title": "Solo caja VACÍA Nintendo Switch Gris original (sin consola)",
+    "price": 12,
+    "totalPrice": 13.3,
+    "reason": "prezzo 94% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11284728694-solo-caja-vacia-nintendo-switch-gris-original-sin-consola?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00386_kMcNUJ2c8TdMy81C9P3mCKYf/310x430/31ff5fb5.webp?s=8667a8163e891d225df93e177565ded743cde0de",
+    "addedAt": "2026-12-21T10:21:58.919Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-0.3€, sotto soglia"
   }
 ]
