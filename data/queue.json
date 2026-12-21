@@ -14845,5 +14845,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-35€, sotto soglia"
+  },
+  {
+    "id": "11290312506",
+    "category": "Console",
+    "title": "I am looking for ps5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11290312506-i-am-looking-for-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00983_Khn9jxgfKced6XLuhzYzzau3/310x430/22b166c1.webp?s=5115f41a3fd881d6a72fcac22d9dc4a338b96fa5",
+    "addedAt": "2026-12-21T20:43:13.590Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
+  },
+  {
+    "id": "11290307708",
+    "category": "Console",
+    "title": "CERCO una PlayStation 5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11290307708-cerco-una-playstation-5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00f21_VubMmg7EtrEd6MaaLCzXLZb3/310x430/a0cf9598.webp?s=68793517a6d1b7624dddf6f9276a85941a538cc9",
+    "addedAt": "2026-12-21T20:43:13.590Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
