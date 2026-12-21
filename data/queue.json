@@ -14609,5 +14609,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~2.8€, sotto soglia"
+  },
+  {
+    "id": "11283924349",
+    "category": "Console",
+    "title": "Sony PlayStation 1 (PS1) SCPH-7002 PAL – Da riparare o per ricambi",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "parola chiave: \"per ricambi\"",
+    "url": "https://www.vinted.it/items/11283924349-sony-playstation-1-ps1-scph-7002-pal-da-riparare-o-per-ricambi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_019b8_sJYKCypqKevW8v9DQ94m5N6K/310x430/a7e35a5c.webp?s=6aa2c37bc92857f405b003b9e21e9bccbbc9c835",
+    "addedAt": "2026-12-21T07:41:31.098Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.8€, sotto soglia"
+  },
+  {
+    "id": "11271305808",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 85% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11271305808-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_02607_nfbkwgJeg3eV7vFJDSFYB1TX/310x430/a58486ec.webp?s=8fa0ff51699ee52e05c74f66b6639eab9131b2da",
+    "addedAt": "2026-12-21T07:45:40.014Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-21.7€, sotto soglia"
   }
 ]
