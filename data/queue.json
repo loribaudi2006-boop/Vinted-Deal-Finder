@@ -14554,7 +14554,10 @@
     "url": "https://www.vinted.it/items/11282891514-caja-vacia-original-sony-playstation-5-ps5-slim-1tb-cfi-2116?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_01e5f_Xt7qmnxkSQFampvKpzYGMWCb/310x430/468e15b4.webp?s=6c3d87bce0c35b8896e268174553b3ff18147339",
     "addedAt": "2026-12-21T01:20:03.965Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
