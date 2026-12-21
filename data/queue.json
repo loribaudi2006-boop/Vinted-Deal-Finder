@@ -14853,7 +14853,24 @@
     "url": "https://www.vinted.it/items/11288379297-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_02563_hNYkSHte5G84DTp2q1EEWUoV/310x430/01f18783.webp?s=aadbca40e7eaefe9b039b4a43a1a427b9a5320f8",
     "addedAt": "2026-12-21T17:25:27.503Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~11.3€, sotto soglia"
+  },
+  {
+    "id": "11288442228",
+    "category": "Console",
+    "title": "xbox one con scatola",
+    "price": 52,
+    "totalPrice": 55.3,
+    "reason": "prezzo 48% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11288442228-xbox-one-con-scatola?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01227_Fm5ez3UgVUSUNZ2vVcEyCJgA/310x430/1c6a84e9.webp?s=9b5902dafedf212fb6018e305253167bc8358342",
+    "addedAt": "2026-12-21T17:31:39.821Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~24.7€, sotto soglia"
   }
 ]
