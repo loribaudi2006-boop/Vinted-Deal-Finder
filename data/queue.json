@@ -1,35 +1,5 @@
 [
   {
-    "id": "11246738791",
-    "category": "Console",
-    "title": "Joy-Con Grigi Nintendo Switch+Alimentatore+Scatola",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11246738791-joy-con-grigi-nintendo-switchalimentatorescatola?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_008ca_V6re3hdN73QyyDmw1gyMVuZK/310x430/dd799506.webp?s=8b67b3f0f076eb02c917705861694c843f7c0064",
-    "addedAt": "2026-12-17T13:58:40.572Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-5€, sotto soglia"
-  },
-  {
-    "id": "11246753321",
-    "category": "Console",
-    "title": "Scocca ps5 slim dx bassa",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 84% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11246753321-scocca-ps5-slim-dx-bassa?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_01c5f_F5d1D6oGodS5yGHnQbim2dbT/310x430/5abc301f.webp?s=9b779f879fd120de10228133e63d3c081514d368",
-    "addedAt": "2026-12-17T14:00:44.297Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-25€, sotto soglia"
-  },
-  {
     "id": "11246818902",
     "category": "Console",
     "title": "xbox series S",
@@ -14762,5 +14732,20 @@
     "geminiFault": "Joy-con non originali, manca il supporto d'appoggio posteriore",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.3
+  },
+  {
+    "id": "11286475009",
+    "category": "Console",
+    "title": "Rachat de ps5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11286475009-rachat-de-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0065d_VEYNDdvxzULy8sB2RJzvRHZP/310x430/af9ecbbe.webp?s=16fbc5851039513b021159f5f175fbccf7262799",
+    "addedAt": "2026-12-21T14:01:02.974Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
   }
 ]
