@@ -1,21 +1,5 @@
 [
   {
-    "id": "11242719750",
-    "category": "Console",
-    "title": "Ps4 FAT",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11242719750-ps4-fat?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_012be_N1tsEQr9XaWC7qASepaAXfc6/310x430/89288131.webp?s=7076f17ee8fd1b224f36a458e6be68c82763c725",
-    "addedAt": "2026-12-17T01:24:07.242Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11242958503",
     "category": "Console",
     "title": "Ps4 slim nera in ottime condizioni",
@@ -14554,6 +14538,19 @@
     "url": "https://www.vinted.it/items/11282856007-coleccion-para-ps4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_00145_79npbnTZceo1bCJhUsACuvxu/310x430/b9680e12.webp?s=ac8674e0922ecc780b2e0c2ef513a0b589fb0505",
     "addedAt": "2026-12-21T01:09:40.730Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11282891514",
+    "category": "Console",
+    "title": "Caja Vacía Original Sony PlayStation 5 PS5 Slim 1TB CFI-2116",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 96% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11282891514-caja-vacia-original-sony-playstation-5-ps5-slim-1tb-cfi-2116?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01e5f_Xt7qmnxkSQFampvKpzYGMWCb/310x430/468e15b4.webp?s=6c3d87bce0c35b8896e268174553b3ff18147339",
+    "addedAt": "2026-12-21T01:20:03.965Z",
     "processed": false,
     "triaged": false
   }
