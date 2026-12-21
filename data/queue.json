@@ -1,21 +1,5 @@
 [
   {
-    "id": "11243617430",
-    "category": "Console",
-    "title": "Ps5 bonne etat",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11243617430-ps5-bonne-etat?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_00a63_AvspzQSwniVXtzyiKMfctmdm/310x430/df1a445a.webp?s=fb57625852098178f294e7bd53248b1ebe3b8882",
-    "addedAt": "2026-12-17T06:11:50.277Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11243772123",
     "category": "Console",
     "title": "Ps5 kappen",
@@ -14602,7 +14586,10 @@
     "url": "https://www.vinted.it/items/11282732481-mando-integral-para-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_01769_3EDZkqegpuGXauAmYT7b3rji/310x430/6ae8ac2a.webp?s=c2bc9bbe916d11ff032ac192d61b887d35fd1332",
     "addedAt": "2026-12-21T05:43:23.642Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
