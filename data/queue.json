@@ -1,23 +1,5 @@
 [
   {
-    "id": "11247037973",
-    "category": "Console",
-    "title": "Playstation 4 mit Netzkabel",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11247037973-playstation-4-mit-netzkabel?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_017c8_Vyji46dsasAouxMfgBoeqU7i/310x430/51dfaff8.webp?s=25451a53a7ea4e056978b63d46b1b853d70b30b3",
-    "addedAt": "2026-12-17T14:29:37.420Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlaystation 4 mit Netzkabel\nGood·PlayStation·Uploaded a minute ago\n\n€55.00\n\n€58.45\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\na minute ago\nKaputtes Laufwerk\nShipping\nfrom €10.25\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nsourrevenge\n145\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 3 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "Kaputtes Laufwerk",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 31.55
-  },
-  {
     "id": "11247100932",
     "category": "Console",
     "title": "Werkende Sony PlayStation 4 (PS4",
@@ -14762,5 +14744,33 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~10.8€, sotto soglia"
+  },
+  {
+    "id": "11286757656",
+    "category": "Console",
+    "title": "Nintendo Switch Oled Dockingstation Wie Neu mit Netzstecker",
+    "price": 49,
+    "totalPrice": 52.15,
+    "reason": "prezzo 81% sotto il tipico per Switch OLED (~260€)",
+    "url": "https://www.vinted.it/items/11286757656-nintendo-switch-oled-dockingstation-wie-neu-mit-netzstecker?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01989_LviAjkKFSgHxRfZJEngiQyNE/310x430/8cb9ca98.webp?s=950b1f282348174d6e685badc51ea0e1a23e095d",
+    "addedAt": "2026-12-21T14:32:03.312Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2.15€, sotto soglia"
+  },
+  {
+    "id": "11286767771",
+    "category": "Console",
+    "title": "Console Sony PlayStation 4 Noire",
+    "price": 43,
+    "totalPrice": 45.85,
+    "reason": "prezzo 67% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11286767771-console-sony-playstation-4-noire?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0168b_tjakCN9EFGBc5Rqtq9M46e6K/310x430/13bfd00a.webp?s=3d556cd588d11b5ef69645389427cd9e231ec944",
+    "addedAt": "2026-12-21T14:34:07.157Z",
+    "processed": false,
+    "triaged": false
   }
 ]
