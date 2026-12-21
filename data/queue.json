@@ -14809,5 +14809,18 @@
     "geminiFault": "Nessun difetto dichiarato, venduta senza controller (solo cavo di alimentazione)",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 32.35
+  },
+  {
+    "id": "11287347450",
+    "category": "Console",
+    "title": "Nintendo switch houder",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 71% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11287347450-nintendo-switch-houder?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0002a_GYXWDr8LgZDjzsqvwi1yLFPA/310x430/031b056b.webp?s=c34e105d14223515ee75bfc99ce2e9946a66df8f",
+    "addedAt": "2026-12-21T16:05:06.277Z",
+    "processed": false,
+    "triaged": false
   }
 ]
