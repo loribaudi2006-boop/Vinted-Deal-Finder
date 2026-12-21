@@ -14586,8 +14586,11 @@
     "url": "https://www.vinted.it/items/11283599175-adaptateur-secteur-xbox-one-220w-remplacement-qualite?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_01e89_zfzzJaVNc3nquVDPfcchaexQ/310x430/2275118c.webp?s=9ea77babf64a34094df37c6808027cc32a92f6d0",
     "addedAt": "2026-12-21T05:18:32.764Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11282732481",
