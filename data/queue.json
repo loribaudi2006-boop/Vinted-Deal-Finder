@@ -14519,5 +14519,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~15.55€, sotto soglia"
+  },
+  {
+    "id": "11284982710",
+    "category": "Console",
+    "title": "Vancle Handschlaufe Nintendo Switch",
+    "price": 3,
+    "totalPrice": 3.85,
+    "reason": "prezzo 98% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11284982710-vancle-handschlaufe-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00761_LkBKiYgTNyMcYgnk4T995zT9/310x430/2320498c.webp?s=94a0fc5bd310bae43bbfd6ba0994c178e8e689de",
+    "addedAt": "2026-12-21T10:57:06.480Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-0.85€, sotto soglia"
   }
 ]
