@@ -14559,5 +14559,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11283366077",
+    "category": "Console",
+    "title": "Ventilador PS4",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 96% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11283366077-ventilador-ps4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00d4d_yeryXdDr1cmP4YFT6Yi4zyws/310x430/4c37be82.webp?s=696039b9666248e9867a05087ad19088e5da0f4a",
+    "addedAt": "2026-12-21T03:36:58.269Z",
+    "processed": false,
+    "triaged": false
   }
 ]
