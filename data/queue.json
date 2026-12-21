@@ -1,20 +1,5 @@
 [
   {
-    "id": "11243772123",
-    "category": "Console",
-    "title": "Ps5 kappen",
-    "price": 10,
-    "totalPrice": 11.2,
-    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11243772123-ps5-kappen?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_004ec_ikrpha2K7BmMrWBPHtxDf5Xg/310x430/1c2d4c65.webp?s=dc34c3c859dc67318f800c45328838c120d35447",
-    "addedAt": "2026-12-17T07:07:28.266Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~8.8€, sotto soglia"
-  },
-  {
     "id": "11243997978",
     "category": "Console",
     "title": "Switche 1 pour plus d information venez me les poser",
@@ -14620,7 +14605,9 @@
     "url": "https://www.vinted.it/items/11283827660-soporte-base-carga-mando-ps4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_004e3_qP7AEmbmnXke2E5NbPgQ4bmr/310x430/47602f06.webp?s=4b7f66f199a3041807e05534da3287f480f398c0",
     "addedAt": "2026-12-21T07:06:14.935Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~2.8€, sotto soglia"
   }
 ]
