@@ -15002,5 +15002,38 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 113.25
+  },
+  {
+    "id": "11299754578",
+    "category": "Console",
+    "title": "cerco ps5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11299754578-cerco-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_007d0_6DztXQLsWnam6C26jtTrDpsQ/310x430/bf0df430.webp?s=b9b14da582d582215a5d5e4ea35d306051304096",
+    "addedAt": "2026-12-22T23:25:37.873Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
+  },
+  {
+    "id": "11299775672",
+    "category": "Console",
+    "title": "Lot Nintendo switch lite 2 jeux + mannette",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 71% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11299775672-lot-nintendo-switch-lite-2-jeux-mannette?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01c8a_9ZJsC9WFXS41tfe74Hiqkc6p/310x430/f030818d.webp?s=49275a948651f82f7e868a13ada4146022a8511e",
+    "addedAt": "2026-12-22T23:31:49.303Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n1\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nLot Nintendo switch lite 2 jeux + mannette\nVery good·Nintendo·Uploaded 2 min ago\n\n€55.00\n\n€58.45\nincl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nVery good\nUploaded\n2 min ago\nJouer bien avec la mannette car le diostique sur la switche bug un peu sinon le reste rien a dire\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nsbouz2\n3\nLast seen an hour ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n\nNintendo\n\nVery good\n\n€390.00\n€410.20\nincl.\n4\n\nNintendo\n\nVery good\n\n€120.00\n€126.70\nincl.\n1\n\nNintendo\n\nVery good\n\n€60.00\n€63.70\nincl.\n3\n\nNintendo\n\nVery good\n\n€80.00\n€84.70\nincl.\n\nNintendo\n\nVery good\n\n€170.00\n€179.20\nincl.\n1\n\nNintendo\n\nVery good\n\n€135.00\n€142.45\nincl.\n1\n\nNintendo\n\nVery good\n\n€250.00\n€263.20\nincl.\n\nNintendo\n\nVery good\n\n€150.00\n€158.20\nincl.\n2\n\nNintendo\n\nVery good\n\n€410.00\n€431.20\nincl.\n\nNintendo\n\nVery good\n\n€200.00\n€210.70\nincl.\n\nNintendo\n\nVery good\n\n€90.00\n€95.20\nincl.\n\nNintendo\n\nVery good\n\n€170.00\n€179.20\nincl.\n6\n\nNintendo\n\nVery good\n\n€360.00\n€378.70\nincl.\n\nNintendo\n\nVery good\n\n€750.00\n€788.20\nincl.\n\nNintendo\n\nVery good\n\n€150.00\n€158.20\nincl.\n\nNintendo\n\nVery good\n\n€100.00\n€105.70\nincl.\n1\n\nNintendo\n\nVery good\n\n€210.00\n€221.20\nincl.\n5\n\nNintendo\n\nVery good\n\n€135.00\n€142.45\nincl.\n\nNintendo\n\nVery good\n\n€259.00\n€272.65\nincl.\n\nNintendo\n\nVery good\n\n€350.00\n€368.20\nincl.\n2\n\nNintendo\n\nVery good\n\n€180.00\n€189.70\nincl.\n\nNintendo\n\nVery good\n\n€320.00\n€336.70\nincl.\n\nNintendo\n\nVery good\n\n€230.00\n€242.20\nincl.\n1\n\nNintendo\n\nVery good\n\n€140.00\n€147.70\nincl.\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy",
+    "geminiFault": "Joystick della console difettoso (bugga un po')",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 35.55
   }
 ]
