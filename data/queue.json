@@ -1,20 +1,5 @@
 [
   {
-    "id": "11261097971",
-    "category": "Console",
-    "title": "Switch lite",
-    "price": 65,
-    "totalPrice": 68.95,
-    "reason": "prezzo 66% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11261097971-switch-lite?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_01050_KfYD6hxshvBCiV8bxjjZv9ih/310x430/ccec9073.webp?s=936b332d77faef877c1ab5464e98747bbc5a05b6",
-    "addedAt": "2026-12-18T23:07:41.480Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~25€, sotto soglia"
-  },
-  {
     "id": "11261133611",
     "category": "Console",
     "title": "Bonjour je vend une console ps4",
@@ -14972,5 +14957,50 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 31.05
+  },
+  {
+    "id": "11299657173",
+    "category": "Console",
+    "title": "Switch Nintendo",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11299657173-switch-nintendo?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00066_m9rUgJHY5kpQGLoHbuy9QqC5/310x430/5a9fa477.webp?s=64e33186dde90e598010f147b7908b72e2ec1d4e",
+    "addedAt": "2026-12-22T23:04:55.518Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-33.7€, sotto soglia"
+  },
+  {
+    "id": "11299688412",
+    "category": "Console",
+    "title": "Je vends des jeux de switch neuf encore emballé",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11299688412-je-vends-des-jeux-de-switch-neuf-encore-emballe?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01f5d_PVFWVfzZZtbmuAK3eBEQ52X2/310x430/bc0494e3.webp?s=4d25576a121ac3f823a1edc64b4ae7928dcb9b97",
+    "addedAt": "2026-12-22T23:11:07.937Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~12.8€, sotto soglia"
+  },
+  {
+    "id": "11299686879",
+    "category": "Console",
+    "title": "Station de charge pour switch",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11299686879-station-de-charge-pour-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_02482_8V8CgDhqLiHgYWsUT4h5khvy/310x430/f811b0cf.webp?s=82e3278cc09fd692a3fa84d69696dcc01a4e0d4d",
+    "addedAt": "2026-12-22T23:11:07.937Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-9.2€, sotto soglia"
   }
 ]
