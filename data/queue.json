@@ -1,20 +1,5 @@
 [
   {
-    "id": "11255942082",
-    "category": "Console",
-    "title": "Ps4 pour piece",
-    "price": 43,
-    "totalPrice": 45.85,
-    "reason": "prezzo 67% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11255942082-ps4-pour-piece?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_003a6_RC1bHCpWZsSTTN3LUoBRWmDd/310x430/7f6ebebc.webp?s=36a81a1850f676d560ae7262550e36e2f115e971",
-    "addedAt": "2026-12-18T13:12:14.014Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~30€, sotto soglia"
-  },
-  {
     "id": "11256022060",
     "category": "Console",
     "title": "Switch lite",
@@ -14830,7 +14815,27 @@
     "url": "https://www.vinted.it/items/11294853049-nintendo-switch-dock-edition-limitee-super-smash-bros-ultimate-chargeur-cable-hdmi?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_00564_Rdq4mPCjm3jmp9JQCJbjFyah/310x430/5c0426a3.webp?s=c39113ca8ddcd2089e6c4cc70aa9f7fae2775263",
     "addedAt": "2026-12-22T13:07:49.818Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~20.3€, sotto soglia"
+  },
+  {
+    "id": "11294904534",
+    "category": "Console",
+    "title": "Switch 1 avec joy con et etuis",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11294904534-switch-1-avec-joy-con-et-etuis?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0138b_U9Q4YbzHZdkDaCff2sWG1sDC/310x430/8f9f8a1f.webp?s=1116dbcb7b2ec71ef517498440af80c416785c15",
+    "addedAt": "2026-12-22T13:14:03.937Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n2\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nSwitch 1 avec joy con et etuis\nVery good·Nintendo·Uploaded a minute ago\n\n€60.00\n\n€63.70\nincl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nVery good\nUploaded\na minute ago\nSans le socle juste la switch comme une switch light\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nyanis_grn11\n0\nLast seen 8 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n\nNintendo\n\nVery good\n\n€10.00\n€11.20\nincl.\n1\n\nBoîte Mario kart de rangement\n\nNew without tags\n\n€5.00\n€5.95\nincl.\n\nDeux jeux wii\n\nVery good\n\n€10.00\n€11.20\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States\nWe may allow third-party partners to collect data about your device and your activity on our website and use this data for the following purposes: providing personalized ads and content, conducting ad and content measurement, collecting audience insights, and product development. Click “I Accept” if you agree to the sharing of your data with these third parties.Cookie Policy\nDo Not Sell My Personal Information\nI Accept",
+    "geminiFault": "Manca la base TV (socle), viene venduta solo la console con i joy-con come una Switch Lite",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 56.3
   }
 ]
