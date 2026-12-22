@@ -14772,8 +14772,11 @@
     "url": "https://www.vinted.it/items/11291903357-ps4-funzionante?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_02401_EcABCya6ZL9eXqzstRHgBvsG/310x430/cf72f42f.webp?s=5d6be1e1b458a35167b0aba3ff604771fc0b394b",
     "addedAt": "2026-12-22T01:13:09.706Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11291948183",
