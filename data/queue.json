@@ -1,20 +1,5 @@
 [
   {
-    "id": "11256878051",
-    "category": "Console",
-    "title": "Alimentation officielle Microsoft Xbox One (Fat) Complète et fonctionnelle",
-    "price": 30,
-    "totalPrice": 32.2,
-    "reason": "prezzo 70% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11256878051-alimentation-officielle-microsoft-xbox-one-fat-complete-et-fonctionnelle?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_00cd7_BcFX1s2eXk5ESABDQ8pYNoAd/310x430/b75a04e5.webp?s=1e9c26f754b7a43d0aecd650556524a3b8d81bf0",
-    "addedAt": "2026-12-18T14:58:03.639Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-12.2€, sotto soglia"
-  },
-  {
     "id": "11257004813",
     "category": "Console",
     "title": "Ps4 normal",
@@ -14750,5 +14735,33 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~1€, sotto soglia"
+  },
+  {
+    "id": "11295799995",
+    "category": "Console",
+    "title": "Vendo ps4",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "prezzo 65% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11295799995-vendo-ps4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_0195d_UtWzazgxuHRHJBTKBJRHdS1U/310x430/36eff437.webp?s=51bdfc532062ad7b2658d0eb15a92f009f53bbd3",
+    "addedAt": "2026-12-22T15:03:59.100Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11295845897",
+    "category": "Console",
+    "title": "Protection pour Nintendo switch",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11295845897-protection-pour-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01d1e_jDMbB66kcYVLDczYKMzZamQt/310x430/43d3e017.webp?s=9a558f713e6a0cc39954bab39eac2cbf66b9ed7b",
+    "addedAt": "2026-12-22T15:08:07.801Z",
+    "processed": false,
+    "triaged": false
   }
 ]
