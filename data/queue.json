@@ -14765,5 +14765,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~26.3€, sotto soglia"
+  },
+  {
+    "id": "11295965136",
+    "category": "Console",
+    "title": "Lot de 10 sacoches switch",
+    "price": 19.99,
+    "totalPrice": 21.69,
+    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11295965136-lot-de-10-sacoches-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01cdb_KTc8nAAeC5NfLoxN1kC3pf6k/310x430/52d46925.webp?s=fbb3593b1e619af7076db80f228fd3d3c323ba64",
+    "addedAt": "2026-12-22T15:22:37.046Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25€, sotto soglia"
   }
 ]
