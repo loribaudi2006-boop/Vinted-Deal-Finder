@@ -1,20 +1,5 @@
 [
   {
-    "id": "11255701477",
-    "category": "Console",
-    "title": "Nintendo switch reservada",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 99% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11255701477-nintendo-switch-reservada?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_00238_71BfmBuR8dWxAYazsf1fBB1X/310x430/31fe26af.webp?s=0934b6422af9415a115b169fd956f18a1bf70de9",
-    "addedAt": "2026-12-18T12:43:12.626Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
     "id": "11255852034",
     "category": "Console",
     "title": "Nintendo switch",
@@ -14786,5 +14771,23 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 42.3
+  },
+  {
+    "id": "11294698156",
+    "category": "Console",
+    "title": "Ps4 slim",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11294698156-ps4-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00606_BTwEesCT5kjgLhCEr2iJNSqx/310x430/5f6756a2.webp?s=6f8403733998cbaa78dafdfec9fdeb2ded3e172c",
+    "addedAt": "2026-12-22T12:47:02.628Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPs4 slim\nGood·PlayStation·Uploaded just now\n\n€55.00\n\n€58.45\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\nJust now\nBenutzte Ps4 slim konsole\nKein HDMI Kabel und Stromkabel\nShipping\nfrom €10.25\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nkaik942\n0\nLast seen just now\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n\nGlasknoten Skulptur\n\nVery good\n\n€5.00\n€5.95\nincl.\n2\n\nSony\n\nGood\n\n€25.00\n€26.95\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWe may allow third-party partners to collect data about your device and your activity on our website and use this data for the following purposes: providing personalized ads and content, conducting ad and content measurement, collecting audience insights, and product development. Click “I Accept” if you agree to the sharing of your data with these third parties.Cookie Policy\nDo Not Sell My Personal Information\nI Accept\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Kein HDMI Kabel und Stromkabel",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 51.55
   }
 ]
