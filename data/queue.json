@@ -14836,7 +14836,10 @@
     "url": "https://www.vinted.it/items/11292189057-playstation-4-avec-2-jeux?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_01aae_ZrQke88wf19UGGjr18dF4Pmx/310x430/b79fb236.webp?s=39dfaa310e70d27ef9eeb86a00fee4ed96609b79",
     "addedAt": "2026-12-22T02:33:48.946Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
