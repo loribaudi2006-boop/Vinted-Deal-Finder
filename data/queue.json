@@ -1,20 +1,5 @@
 [
   {
-    "id": "11253507393",
-    "category": "Console",
-    "title": "Carcasa completa PS4 Slim",
-    "price": 8,
-    "totalPrice": 9.1,
-    "reason": "prezzo 94% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11253507393-carcasa-completa-ps4-slim?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_01228_tZ3HyKzyAsLxEePmWLuv5hyB/310x430/b700f57a.webp?s=06fd6026fe2dc0f65efaed6dc3e3d66c560fced6",
-    "addedAt": "2026-12-18T06:36:39.658Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~3.9€, sotto soglia"
-  },
-  {
     "id": "11253747508",
     "category": "Console",
     "title": "Jeu Nintendo Switch instant sports all stars",
@@ -14852,8 +14837,11 @@
     "url": "https://www.vinted.it/items/11292705996-xbox-one-prima-generazione?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_0075e_MGvkwaWTChJWg8kYDhxp7ZWT/310x430/9d8d2e33.webp?s=e1c87a0d12ec60b43d85379a3914c56038fe88e1",
     "addedAt": "2026-12-22T06:07:10.667Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11292730449",
