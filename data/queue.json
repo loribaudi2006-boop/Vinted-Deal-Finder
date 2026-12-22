@@ -14858,5 +14858,20 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11292822015",
+    "category": "Console",
+    "title": "Nintendo Switch Weel Pro Deluxe Lenkrad",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "prezzo 76% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11292822015-nintendo-switch-weel-pro-deluxe-lenkrad?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00997_gFGPzHrgRCto3Zdsrr9tzBrw/310x430/3f685a5d.webp?s=8baec11d8b6fc2be983ebda655c308568be646e2",
+    "addedAt": "2026-12-22T07:01:01.531Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15.05€, sotto soglia"
   }
 ]
