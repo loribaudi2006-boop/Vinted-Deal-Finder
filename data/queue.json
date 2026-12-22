@@ -1,20 +1,5 @@
 [
   {
-    "id": "11256317438",
-    "category": "Console",
-    "title": "Witte PS5 - zijpanelen /faceplates set van 2",
-    "price": 30,
-    "totalPrice": 32.2,
-    "reason": "prezzo 92% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11256317438-witte-ps5-zijpanelen-faceplates-set-van-2?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00f10_Vu7WGQRQZouSe2Sx1TPQVYbh/310x430/6f404c1a.webp?s=e76bf80c583f1f18cc5a5a3f6d99e486dcccfc1d",
-    "addedAt": "2026-12-18T13:55:50.142Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-12.2€, sotto soglia"
-  },
-  {
     "id": "11256392044",
     "category": "Console",
     "title": "Lot console Nintendo switch + accessoire et jeu Mario Kart 8 Deluxe",
@@ -14804,5 +14789,18 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~21.8€, sotto soglia"
+  },
+  {
+    "id": "11295244375",
+    "category": "Console",
+    "title": "Équipement switch",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11295244375-equipement-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00f18_hPnXUftCJ6t6C22NUivYGYjt/310x430/eb4d617a.webp?s=d47df05f0a372abfda325e3ef08ed5bb6ac68a5c",
+    "addedAt": "2026-12-22T13:57:39.157Z",
+    "processed": false,
+    "triaged": false
   }
 ]
