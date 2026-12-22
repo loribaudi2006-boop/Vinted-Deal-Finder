@@ -14699,5 +14699,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~30€, sotto soglia"
+  },
+  {
+    "id": "11294168974",
+    "category": "Console",
+    "title": "Joystick ps2 funzionante + ps2 non funzionante",
+    "price": 18,
+    "totalPrice": 19.6,
+    "reason": "parola chiave: \"non funzionante\"",
+    "url": "https://www.vinted.it/items/11294168974-joystick-ps2-funzionante-ps2-non-funzionante?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_02086_UJXKgKT28C6AntiA84unTrza/310x430/c9aca64d.webp?s=d1e402fe94bd5041aa12fb998f330a4b5ed2e243",
+    "addedAt": "2026-12-22T11:35:03.330Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15.4€, sotto soglia"
   }
 ]
