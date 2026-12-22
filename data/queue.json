@@ -14804,8 +14804,11 @@
     "url": "https://www.vinted.it/items/11292076153-switch-classique-avec-jeu-super-mario-odysseeminecraft-et-super-mario-u-deluxe?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_0077a_mLrGxDmA9NujySsVzYdRTEb2/310x430/894e89f6.webp?s=46a021e091324e35bd6ba78839a5de1cf009395b",
     "addedAt": "2026-12-22T02:00:45.735Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11292112188",
@@ -14817,6 +14820,19 @@
     "url": "https://www.vinted.it/items/11292112188-switch-classique-avec-jeu-mario-odysseesuper-mario-u-deluxe-et-minecraft?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_00438_8MxP1X4bowUfvmMi5ydHijdM/310x430/b7853e41.webp?s=cbb759969dcd46e840a4990a13473fb86e912a34",
     "addedAt": "2026-12-22T02:11:05.065Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11292189057",
+    "category": "Console",
+    "title": "PlayStation 4 avec 2 jeux",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11292189057-playstation-4-avec-2-jeux?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01aae_ZrQke88wf19UGGjr18dF4Pmx/310x430/b79fb236.webp?s=39dfaa310e70d27ef9eeb86a00fee4ed96609b79",
+    "addedAt": "2026-12-22T02:33:48.946Z",
     "processed": false,
     "triaged": false
   }
