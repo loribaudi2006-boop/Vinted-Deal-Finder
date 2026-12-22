@@ -1,20 +1,5 @@
 [
   {
-    "id": "11254976144",
-    "category": "Console",
-    "title": "PS4 con mandos y cables",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11254976144-ps4-con-mandos-y-cables?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_02539_a2jg3XC4LAojHHgn7nqqdPsC/310x430/c8eb9756.webp?s=7377e184a2664820b38f6dc77f6edc85e93b1306",
-    "addedAt": "2026-12-18T11:09:24.135Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
     "id": "11254253571",
     "category": "Console",
     "title": "Kit vetro/pellicola protettiva Nintendo switch 1",
@@ -14699,5 +14684,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~15.05€, sotto soglia"
+  },
+  {
+    "id": "11294020003",
+    "category": "Console",
+    "title": "Console xbox one s HS",
+    "price": 14.99,
+    "totalPrice": 16.44,
+    "reason": "prezzo 85% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11294020003-console-xbox-one-s-hs?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_011a5_f3wyUtQ9EFuvjZni37xm91Nv/310x430/2170dc99.webp?s=9e9b48c5a5cfd10076f821d4302794107eb7a3c6",
+    "addedAt": "2026-12-22T11:12:15.849Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~30€, sotto soglia"
   }
 ]
