@@ -14873,5 +14873,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~15.05€, sotto soglia"
+  },
+  {
+    "id": "11292904678",
+    "category": "Console",
+    "title": "Xbox one",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11292904678-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0050c_ay3qPQnKkHjwip553yNAkmNf/310x430/9e996132.webp?s=872e42ec604f83cd5a88d2d44eab3387119293b6",
+    "addedAt": "2026-12-22T07:34:03.944Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15.8€, sotto soglia"
   }
 ]
