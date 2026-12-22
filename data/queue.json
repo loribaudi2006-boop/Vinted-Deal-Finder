@@ -14853,7 +14853,10 @@
     "url": "https://www.vinted.it/items/11292730449-playstation-4-firmware-95?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_0198a_GSdwPtoZTgrYKAm4keF7xJS7/310x430/30c42b16.webp?s=8b524d35081e7d917af9b982df79cef161f93e48",
     "addedAt": "2026-12-22T06:17:34.265Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
