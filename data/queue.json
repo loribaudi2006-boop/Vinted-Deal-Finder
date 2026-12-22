@@ -14888,5 +14888,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~15.8€, sotto soglia"
+  },
+  {
+    "id": "11292922078",
+    "category": "Console",
+    "title": "Pochette switch PSG",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "prezzo 87% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11292922078-pochette-switch-psg?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_024a7_eZ3BqG9oB49Cr4bJh2QR2QUN/310x430/a3d00ff4.webp?s=68425e7d7821ad77ec1d3c0738d0a37a6b1b10e8",
+    "addedAt": "2026-12-22T07:38:12.582Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-12.95€, sotto soglia"
   }
 ]
