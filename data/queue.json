@@ -1,23 +1,5 @@
 [
   {
-    "id": "11252454616",
-    "category": "Console",
-    "title": "Playstation 4",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11252454616-playstation-4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_001ef_DFxtkxWWVPC2kwdExiHsyUJA/310x430/154beabf.webp?s=0d0910ba7808bbe23c49c1604e42217a78e9ee23",
-    "addedAt": "2026-12-18T00:37:00.555Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nRemoved!\n+ 1\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlaystation 4\nGood·PlayStation·Uploaded a minute ago\n\n€60.00\n\n€63.70\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\na minute ago\n+ cables (HDMI incluido)\n+ Juegos\nShipping\nfrom €5.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\njorgeml5\n0\nLast seen 4 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n\nPlayStation\n\nGood\n\n€180.00\n€189.70\nincl.\n1\n\nPlayStation\n\nGood\n\n€150.00\n€158.20\nincl.\n3\n\nPlayStation\n\nGood\n\n€165.00\n€173.95\nincl.\n7\n\nPlayStation\n\nGood\n\n€64.00\n€67.90\nincl.\n2\n\nPlayStation\n\nGood\n\n€80.00\n€84.70\nincl.\n\nPlayStation\n\nGood\n\n€160.00\n€168.70\nincl.\n5\n\nPlayStation\n\nGood\n\n€150.00\n€158.20\nincl.\n1\n\nPlayStation\n\nGood\n\n€120.00\n€126.70\nincl.\n1\n\nPlayStation\n\nGood\n\n€205.00\n€215.95\nincl.\n1\n\nPlayStation\n\nGood\n\n€15.00\n€16.45\nincl.\n1\n\nPlayStation\n\nGood\n\n€150.00\n€158.20\nincl.\n\nPlayStation\n\nGood\n\n€115.00\n€121.45\nincl.\n2\n\nPlayStation\n\nGood\n\n€110.00\n€116.20\nincl.\n3\n\nPlayStation\n\nGood\n\n€135.00\n€142.45\nincl.\n7\n\nPlayStation\n\nGood\n\n€150.00\n€158.20\nincl.\n2\n\nPlayStation\n\nGood\n\n€129.00\n€136.15\nincl.\n4\n\nPlayStation\n\nGood\n\n€120.00\n€126.70\nincl.\n1\n\nPlayStation\n\nGood\n\n€230.00\n€242.20\nincl.\n\nPlayStation\n\nGood\n\n€180.00\n€189.70\nincl.\n17\n\nPlayStation\n\nGood\n\n€60.00\n€63.70\nincl.\n3\n\nPlayStation\n\nGood\n\n€150.00\n€158.20\nincl.\n2\n\nPlayStation\n\nGood\n\n€90.00\n€95.20\nincl.\n8\n\nPlayStation\n\nGood\n\n€70.00\n€74.20\nincl.\n\nPlayStation\n\nGood\n\n€100.00\n€105.70\nincl.\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belg",
-    "geminiFault": "",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 46.3
-  },
-  {
     "id": "11252475986",
     "category": "Console",
     "title": "Nintendo Switch Oled Edición Mario Bros Red",
@@ -14797,5 +14779,20 @@
     "geminiFault": "Senza manette",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 56.8
+  },
+  {
+    "id": "11291777640",
+    "category": "Console",
+    "title": "Capa Protetora Preta Gaming para Nintendo Switch Lite",
+    "price": 8,
+    "totalPrice": 9.1,
+    "reason": "prezzo 96% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11291777640-capa-protetora-preta-gaming-para-nintendo-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0123f_pyEHgr2jWLEGADxPnsFHQezx/310x430/519e2056.webp?s=9380314e17069c0b3077310ffcfa62889aa3af01",
+    "addedAt": "2026-12-22T00:40:04.820Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~0€, sotto soglia"
   }
 ]
