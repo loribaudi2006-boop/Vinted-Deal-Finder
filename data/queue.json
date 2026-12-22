@@ -1,20 +1,5 @@
 [
   {
-    "id": "11256818314",
-    "category": "Console",
-    "title": "Boîte vide console switch Edition pikachu et evoli",
-    "price": 35,
-    "totalPrice": 37.45,
-    "reason": "prezzo 82% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11256818314-boite-vide-console-switch-edition-pikachu-et-evoli?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_00951_ThT6451e6Xmm9cGAsfUTUJNS/310x430/fe7e0534.webp?s=a739dd789b27b8099c52c6974c79843f28e28287",
-    "addedAt": "2026-12-18T14:51:50.166Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-15.45€, sotto soglia"
-  },
-  {
     "id": "11256878051",
     "category": "Console",
     "title": "Alimentation officielle Microsoft Xbox One (Fat) Complète et fonctionnelle",
@@ -14735,5 +14720,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-3.45€, sotto soglia"
+  },
+  {
+    "id": "11295673451",
+    "category": "Console",
+    "title": "Nintendo switch (2017 )",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "prezzo 76% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11295673451-nintendo-switch-2017?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01dda_cfU9uHSBratMUMHQjiY458bH/310x430/6ce495e6.webp?s=047d7376c2c1eb0f11de622610b9f52489b3c507",
+    "addedAt": "2026-12-22T14:49:27.765Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11295724273",
+    "category": "Console",
+    "title": "Étui folio Play noir pour Nintendo Switch",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11295724273-etui-folio-play-noir-pour-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_011f4_1m2Kiw53nypW58UeeXELpbSH/310x430/f24ffa34.webp?s=d454522aaaa49c03b426c01c5d3054307ac466b7",
+    "addedAt": "2026-12-22T14:55:41.257Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~1€, sotto soglia"
   }
 ]
