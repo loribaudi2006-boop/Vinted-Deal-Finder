@@ -14820,7 +14820,10 @@
     "url": "https://www.vinted.it/items/11292610999-switch-lite?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_01554_MwomQjfdKGwrMWbgPePUtb6n/310x430/c2be78d1.webp?s=21833ebc5cf063821c03fa97736274ec6db6d196",
     "addedAt": "2026-12-22T05:23:44.797Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
