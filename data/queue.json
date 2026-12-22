@@ -15113,5 +15113,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~18.4€, sotto soglia"
+  },
+  {
+    "id": "11297569723",
+    "category": "Console",
+    "title": "Une Xbox one",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11297569723-une-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00169_fka3eWkBVekxj8Fcfks2fDad/310x430/89e879c6.webp?s=d7473c3ac202b972b32f7734af49fa2c6759c76a",
+    "addedAt": "2026-12-22T18:30:21.961Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15.8€, sotto soglia"
+  },
+  {
+    "id": "11297578881",
+    "category": "Console",
+    "title": "Juego protección Nintendo switch 2",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "prezzo 87% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11297578881-juego-proteccion-nintendo-switch-2?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00614_tvkmnyfDB7GMdaNLnJFCLhmk/310x430/007fdac4.webp?s=6b9fa398edb3aeadc3d2da56da3ea26416473da2",
+    "addedAt": "2026-12-22T18:32:26.695Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-15€, sotto soglia"
   }
 ]
