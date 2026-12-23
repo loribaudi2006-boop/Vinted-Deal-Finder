@@ -1,21 +1,5 @@
 [
   {
-    "id": "11261801297",
-    "category": "Console",
-    "title": "Ps5 digital",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11261801297-ps5-digital?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00bfe_KiDpAxSBQ2F3kBULBCitqp1S/310x430/e82beea5.webp?s=7e5154f621540deb22d897b70cffdefc26333b06",
-    "addedAt": "2026-12-19T02:35:13.628Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11262080536",
     "category": "Console",
     "title": "Ps4 pour piece ou a nettoyer s allume et s éteint 5minute apres",
@@ -15050,7 +15034,10 @@
     "url": "https://www.vinted.it/items/11300336115-location-ps5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00d50_ihdeaRSyBPCYAKyqk1eepmcy/310x430/eaea3d94.webp?s=6c7b0c68c12b16736bf1aa41451e1153b9cbde52",
     "addedAt": "2026-12-23T02:10:10.349Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
