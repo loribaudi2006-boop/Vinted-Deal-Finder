@@ -1,53 +1,5 @@
 [
   {
-    "id": "11264388920",
-    "category": "Console",
-    "title": "PlayStation 4",
-    "price": 20,
-    "totalPrice": 21.7,
-    "reason": "prezzo 85% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11264388920-playstation-4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_00a99_PhrgqtDxP21ihsKWydMeyhmu/310x430/14c8e8b5.webp?s=5240dd5ff6e110e0fff5213d6a7a4a2ffbe0176c",
-    "addedAt": "2026-12-19T11:44:16.231Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n3\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlayStation 4\nVery good·PlayStation·Uploaded a minute ago\n\n€20.00\n\n€21.70\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nVery good\nUploaded\na minute ago\nPs4 con un 4 sticker che si possono togliere tranquillamente\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\ngennaro10077\n9\nLast seen 12 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "4 sticker che si possono togliere tranquillamente",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 53.3
-  },
-  {
-    "id": "11264382109",
-    "category": "Console",
-    "title": "Copertura Console PlayStation 5 (2020 Disc)",
-    "price": 30,
-    "totalPrice": 32.2,
-    "reason": "prezzo 92% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11264382109-copertura-console-playstation-5-2020-disc?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_00cec_CLt4KPZVsPMb5v1p5ztdV9a7/310x430/01de2227.webp?s=f4be80e3f1bc1842bec89d068582a8611779274f",
-    "addedAt": "2026-12-19T11:44:16.231Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-12.2€, sotto soglia"
-  },
-  {
-    "id": "11264402346",
-    "category": "Console",
-    "title": "Protection latérale de ps5 en impression 3d",
-    "price": 42,
-    "totalPrice": 44.8,
-    "reason": "prezzo 89% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11264402346-protection-laterale-de-ps5-en-impression-3d?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_022cc_ka1tuMGJvuTSURg6Y62J28NY/310x430/a339e338.webp?s=82c28741862b961852c8599707a5ab2c4df66e14",
-    "addedAt": "2026-12-19T11:46:20.030Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-32.8€, sotto soglia"
-  },
-  {
     "id": "11264438740",
     "category": "Console",
     "title": "Copertura PlayStation 5 (2020)",
@@ -14805,8 +14757,13 @@
     "url": "https://www.vinted.it/items/11302218023-playstation-4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_00b20_msocUkCPLaSXDdneinYphANA/310x430/b1db4a54.webp?s=651ebcdba39a974efb5c0c7aad2520bc46ebc9df",
     "addedAt": "2026-12-23T11:38:50.692Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n1\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlayStation 4\nGood·PlayStation·Uploaded 2 min ago\n\n€65.00\n\n€68.95\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\n2 min ago\nPlayStation 4 avec 2 manettes\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nmelanierobert2\n125\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 12 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 31.05
   },
   {
     "id": "11302216291",
@@ -14818,7 +14775,9 @@
     "url": "https://www.vinted.it/items/11302216291-nintendo-switch-nand?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_0203e_ga2zsd53ihdqkrohXrEg7bNJ/310x430/daa22dad.webp?s=253c5f93d79db841776666cc9d0c91e95545d291",
     "addedAt": "2026-12-23T11:38:50.692Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15€, sotto soglia"
   }
 ]
