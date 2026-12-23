@@ -1,35 +1,5 @@
 [
   {
-    "id": "11269550762",
-    "category": "Console",
-    "title": "Socle officiel Nintendo switch",
-    "price": 18,
-    "totalPrice": 19.6,
-    "reason": "prezzo 91% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11269550762-socle-officiel-nintendo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_00d28_3JDFFFhKiScqL9RAVQ8aBFVS/310x430/9883e3e4.webp?s=fbbe11efbf944ab6874e57b6d03e7a7108e04ac0",
-    "addedAt": "2026-12-19T19:55:35.506Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~10.4€, sotto soglia"
-  },
-  {
-    "id": "11269600384",
-    "category": "Console",
-    "title": "Xbox one",
-    "price": 35,
-    "totalPrice": 37.45,
-    "reason": "prezzo 65% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11269600384-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_003d8_Lwn7wjkSh8QwRASLfCenRwg8/310x430/f519cdf5.webp?s=ca170dd85c25851f5f82e68cdd72ea6fa8287586",
-    "addedAt": "2026-12-19T19:59:43.067Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~15.55€, sotto soglia"
-  },
-  {
     "id": "11269614722",
     "category": "Console",
     "title": "Nintendo switch 1",
@@ -14101,5 +14071,50 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~16.3€, sotto soglia"
+  },
+  {
+    "id": "11305761954",
+    "category": "Console",
+    "title": "Scatolo PlayStation 4 ps4",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 96% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11305761954-scatolo-playstation-4-ps4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0050a_Y3dmjrGciLG1133KzRy5UV3A/310x430/d21e0e7d.webp?s=9c9d52077fd9942745063f62ae0502c65481eaa1",
+    "addedAt": "2026-12-23T19:59:30.819Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~9.05€, sotto soglia"
+  },
+  {
+    "id": "11305758059",
+    "category": "Console",
+    "title": "Scatolo ps4 PlayStation 4",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 96% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11305758059-scatolo-ps4-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0178f_1ugQgn7NpQwTT1oqTwYTRVag/310x430/77ca8094.webp?s=b0de58fe96f99a1f837d2fa95bca7f126a190553",
+    "addedAt": "2026-12-23T19:59:30.819Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~8.05€, sotto soglia"
+  },
+  {
+    "id": "11305751191",
+    "category": "Console",
+    "title": "PlayStation 2 non testata",
+    "price": 19,
+    "totalPrice": 20.65,
+    "reason": "parola chiave: \"non testata\"",
+    "url": "https://www.vinted.it/items/11305751191-playstation-2-non-testata?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_02061_js7LqrhLwtKxQfX9VrHk6Zby/310x430/33c97bc8.webp?s=591540b555eff7f5fb9f112a1bafac7ed8c08ae1",
+    "addedAt": "2026-12-23T19:59:30.819Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~14.35€, sotto soglia"
   }
 ]
