@@ -15018,8 +15018,11 @@
     "url": "https://www.vinted.it/items/11300310910-nintendo-3ds-azzurro-non-testatoper-pezzi?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_02423_Mocgw9CQt1KZFLSCtbymekYR/310x430/79f72ebd.webp?s=6906d668736d5ab09b71e76e1b0d0251b5f20981",
     "addedAt": "2026-12-23T02:01:55.720Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11300308763",
@@ -15031,8 +15034,11 @@
     "url": "https://www.vinted.it/items/11300308763-switch-lite?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_01860_ntLhcQcqpyYDBh8prLVTdRtU/310x430/cdf85b2e.webp?s=c3d4175074b5c234272bbe7c9236cefd1cc805b8",
     "addedAt": "2026-12-23T02:01:55.720Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11300336115",
