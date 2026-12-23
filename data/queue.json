@@ -14257,5 +14257,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~30.05€, sotto soglia"
+  },
+  {
+    "id": "11305238854",
+    "category": "Console",
+    "title": "Nintendo Switch Zubehör-Set von snakebyte – Tasche/Case",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11305238854-nintendo-switch-zubehor-set-von-snakebyte-taschecase-joy-con-hullen-schlaufen-tuch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01ab1_RRFU4CRLx5kfCDATGV4Lrrc1/310x430/36ccff22.webp?s=6017866292c80b9810f0ddb742a5d7f2e61960fe",
+    "addedAt": "2026-12-23T18:45:03.669Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-1.45€, sotto soglia"
   }
 ]
