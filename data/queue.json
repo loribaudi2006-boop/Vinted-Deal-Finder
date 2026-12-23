@@ -14152,5 +14152,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~1.55€, sotto soglia"
+  },
+  {
+    "id": "11305576222",
+    "category": "Console",
+    "title": "Nintendo Switch Lite Gialla",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11305576222-nintendo-switch-lite-gialla?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00e80_PQvQmbQTaeY5HpKiM4kmQHmH/310x430/742823fb.webp?s=93be3d0b79f64bbabf84cf9c04ca0f818cd9c7a5",
+    "addedAt": "2026-12-23T19:32:37.621Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~16.3€, sotto soglia"
   }
 ]
