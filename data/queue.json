@@ -15103,5 +15103,20 @@
     "geminiFault": "Console qui s'allume et on peut jouer mais vendu en l'état comme sur les photos",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 46.3
+  },
+  {
+    "id": "11301052965",
+    "category": "Console",
+    "title": "Étui pochette Nintendo switch lite",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11301052965-etui-pochette-nintendo-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00261_dFb6Jat89VbWhtkuoZjVMDeP/310x430/5a2e5d3e.webp?s=5c2970fa3e1dfaf1095e6a595e27e758f1765667",
+    "addedAt": "2026-12-23T07:31:42.305Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.05€, sotto soglia"
   }
 ]
