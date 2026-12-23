@@ -15088,5 +15088,20 @@
     "geminiFault": "A volte non legge il disco, da revisionare",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 35
+  },
+  {
+    "id": "11301278108",
+    "category": "Console",
+    "title": "Nintendo DS Lite Rosa Funzionante – Cerniera Rotta (Ottima per ricambi/reshell)",
+    "price": 35,
+    "totalPrice": 37.45,
+    "reason": "parola chiave: \"rotta\"",
+    "url": "https://www.vinted.it/items/11301278108-nintendo-ds-lite-rosa-funzionante-cerniera-rotta-ottima-per-ricambireshell?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_014b7_8qPTU82ZrGpG5MTxJcL95R9N/310x430/43eab0a8.webp?s=018b830957b0d429d47a59086536cf5a6e7c8fd8",
+    "addedAt": "2026-12-23T08:46:13.930Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~2.55€, sotto soglia"
   }
 ]
