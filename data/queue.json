@@ -1,20 +1,5 @@
 [
   {
-    "id": "11263365825",
-    "category": "Console",
-    "title": "Playstation 4",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11263365825-playstation-4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_007a9_hJ3n25SbjCZjarCu8tMg9MCx/310x430/e543b63c.webp?s=afe75f4a73adc0a3258b6635bf4fb5abd5e45e66",
-    "addedAt": "2026-12-19T09:55:07.758Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~21.3€, sotto soglia"
-  },
-  {
     "id": "11263495816",
     "category": "Console",
     "title": "Base ps5 stampato in 3d",
@@ -14890,5 +14875,23 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 55
+  },
+  {
+    "id": "11301611043",
+    "category": "Console",
+    "title": "Playstation 4",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 69% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11301611043-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00735_t3T7b5YHLwtCaCTY8d6Ftxd9/310x430/2fbb129a.webp?s=01bd577157a1db13d5ea5637aea1457f34208d31",
+    "addedAt": "2026-12-23T09:56:54.693Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlaystation 4\nGood·PlayStation·Uploaded just now\n\n€40.00\n\n€42.70\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\nJust now\nKaputte PS4 zu verkaufen. Ich weiß leider nicht was kaputt ist und kann es nicht reparieren aber die PS4 wenn man auf den anknopf drückt gibt es ein piepen und sie blinkt ganz kurz. Aber nach paar Sekunden geht sie aus.\n... more\nShipping\nfrom €10.25\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nmaximiliaus\n3\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 6 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n\nIKEA\n\nVery good\n\n€20.00\n€21.70\nincl.\n\nAldi\n\n41 · Good\n\n€5.00\n€5.95\nincl.\n1\n\nTopps\n\nVery good\n\n€40.00\n€42.70\nincl.\n\nEngelbert Strauss\n\n41 · Good\n\n€10.00\n€11.20\nincl.\n\nFiln Killerelite\n\nNew without tags\n\n€1.50\n€2.28\nincl.\n\nWorkzone\n\nNew with tags\n\n€10.00\n€11.20\nincl.\n\nOneal\n\nGood\n\n€45.00\n€47.95\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Beeps, flashes briefly, and turns off after a few seconds. Cause unknown.",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 37.3
   }
 ]
