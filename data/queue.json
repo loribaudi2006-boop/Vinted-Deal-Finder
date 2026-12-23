@@ -15008,5 +15008,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 50
+  },
+  {
+    "id": "11300100011",
+    "category": "Console",
+    "title": "Console ps5 Xbox",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11300100011-console-ps5-xbox?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_008b1_JAnauDd4KU7RAoJGFFK7HxgL/310x430/1fb405ce.webp?s=fbd786e978ee8a2382ea682b60c133c0d444b228",
+    "addedAt": "2026-12-23T00:55:29.641Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
   }
 ]
