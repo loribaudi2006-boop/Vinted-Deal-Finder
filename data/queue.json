@@ -15098,7 +15098,10 @@
     "url": "https://www.vinted.it/items/11300918799-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00c8c_BKiUeq4bVwBbSvoMERAKo3Yw/310x430/b2816acd.webp?s=2644e209567139f810677ea0d4c22f187477dd2b",
     "addedAt": "2026-12-23T06:27:30.930Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
