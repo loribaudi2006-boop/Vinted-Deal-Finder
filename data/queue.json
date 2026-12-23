@@ -15070,5 +15070,20 @@
     "geminiFault": "Joystick non originali",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 42.05
+  },
+  {
+    "id": "11301160217",
+    "category": "Console",
+    "title": "Nintendo Switch Boîte",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11301160217-nintendo-switch-boite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0200c_yR9h65sVen7Uc7eKB9bVAFB6/310x430/e2b7f4ae.webp?s=3ea8be49fee63d5c85c44ef332f5f3f85bd1ce57",
+    "addedAt": "2026-12-23T08:11:02.269Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-18.2€, sotto soglia"
   }
 ]
