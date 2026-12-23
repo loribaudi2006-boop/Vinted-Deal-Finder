@@ -1,20 +1,5 @@
 [
   {
-    "id": "11270376743",
-    "category": "Console",
-    "title": "PlayStation 5 winactie",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11270376743-playstation-5-winactie?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_00a97_MYqZigYDKaejr9AMY8cPGs2D/310x430/2329a58c.webp?s=68f85a60656110f89158b2dc5bf726dda7ac3d3b",
-    "addedAt": "2026-12-19T21:27:32.502Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-2€, sotto soglia"
-  },
-  {
     "id": "11270426974",
     "category": "Console",
     "title": "PlayStation 4 avec 4 jeux et pas de manettes",
@@ -14182,5 +14167,20 @@
     "geminiFault": "Zonder online",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 37.55
+  },
+  {
+    "id": "11306310696",
+    "category": "Console",
+    "title": "Giochi ps5 ps4",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 96% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11306310696-giochi-ps5-ps4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_025b1_AZakUP1r7RRqiCpGeXMpE45z/310x430/21708162.webp?s=f1b8b1c7d02b67b8ce3706522fa85e64a954fbed",
+    "addedAt": "2026-12-23T21:22:16.672Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15.55€, sotto soglia"
   }
 ]
