@@ -14242,5 +14242,20 @@
     "geminiFault": "Mancano i controller (Joy-Con), ma la console funziona perfettamente e ha pochi segni d'uso.",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 46.3
+  },
+  {
+    "id": "11305173718",
+    "category": "Console",
+    "title": "PlayStation 4 com cabo mais 2 jogos",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11305173718-playstation-4-com-cabo-mais-2-jogos?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0000f_BozJo9vQz3QRQAadjb614sic/310x430/15355f87.webp?s=8862d92064a6044d17cf8a0c4c6f3f8d4815c269",
+    "addedAt": "2026-12-23T18:34:43.974Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~30.05€, sotto soglia"
   }
 ]
