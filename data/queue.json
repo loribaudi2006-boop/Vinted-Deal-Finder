@@ -14155,5 +14155,20 @@
     "geminiFault": "Senza cavi e senza mando, solo console",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 46.8
+  },
+  {
+    "id": "11305464523",
+    "category": "Console",
+    "title": "F1 2025 PS5",
+    "price": 29,
+    "totalPrice": 31.15,
+    "reason": "prezzo 92% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11305464523-f1-2025-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_021f2_j83GJYjypQ7Ex2cAR6pAjFvP/310x430/eb14e243.webp?s=6d607ff4db8f37797e3f5b0a9c186764179c5a62",
+    "addedAt": "2026-12-23T19:18:09.056Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
