@@ -14158,5 +14158,18 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 93.25
+  },
+  {
+    "id": "11307119898",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11307119898-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_0229e_296UKAxxNCCUkv2eMEuzBLEV/310x430/e3efba94.webp?s=1b1ae1be8513db778dabdf15ed547f145968e3e6",
+    "addedAt": "2026-12-24T00:20:08.504Z",
+    "processed": false,
+    "triaged": false
   }
 ]
