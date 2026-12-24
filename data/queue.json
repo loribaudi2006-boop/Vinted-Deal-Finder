@@ -14060,7 +14060,10 @@
     "url": "https://www.vinted.it/items/11307769629-soporte-vertical-ps5-playstation-5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_006dd_HSDEcMrYp1sGcdRJxgBmR3E1/310x430/54c7bc56.webp?s=f0462cc6a399f1c0f26d4732eeea4428f2f53185",
     "addedAt": "2026-12-24T05:38:25.596Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
