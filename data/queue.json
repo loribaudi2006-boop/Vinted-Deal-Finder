@@ -12100,5 +12100,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-0.2€, sotto soglia"
+  },
+  {
+    "id": "11311025753",
+    "category": "Console",
+    "title": "Juego misterioso para Nintendo switch",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11311025753-juego-misterioso-para-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_016e0_MNzALwaT3wYPFN36vLhkvjUM/310x430/35464a2b.webp?s=7f33bda2aa0e2cb951f58025fdede89b7192bbd5",
+    "addedAt": "2026-12-24T19:28:50.099Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-20€, sotto soglia"
   }
 ]
