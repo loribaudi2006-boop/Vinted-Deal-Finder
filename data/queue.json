@@ -1,20 +1,5 @@
 [
   {
-    "id": "11282346963",
-    "category": "Console",
-    "title": "Xbox one",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11282346963-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_0209d_KohX6iP7RUcPVVeRBFnxsEgb/310x430/9f335e9a.webp?s=12f2a1a85bcec4017a1e051d93da6ff162cf6adc",
-    "addedAt": "2026-12-20T23:19:36.336Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~10€, sotto soglia"
-  },
-  {
     "id": "11282432575",
     "category": "Console",
     "title": "Xbox Series X",
@@ -11407,5 +11392,23 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~18.05€, sotto soglia"
+  },
+  {
+    "id": "11311788040",
+    "category": "Console",
+    "title": "PlayStation 5",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 87% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11311788040-playstation-5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_00af8_vpbyriaJcVgiyfrwCVPY5XM3/310x430/9123cde8.webp?s=ee1495bc58ca5a94d8fe6f1e6fa046b858b31acd",
+    "addedAt": "2026-12-24T23:18:49.474Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n1\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlayStation 5\nNew with tags·PlayStation·Uploaded 2 min ago\n\n€50.00\n\n€53.20\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 5\nCondition\nNew with tags\nUploaded\n2 min ago\nNeuf avec étiquette\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nnathanp9030\n0\nLast seen 4 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n\nPlayStation\n\nNew with tags\n\n€750.00\n€788.20\nincl.\n\nPlayStation\n\nNew with tags\n\n€200.00\n€210.70\nincl.\n15\n\nPlayStation\n\nNew with tags\n\n€400.00\n€420.70\nincl.\n28\n\nPlayStation\n\nNew with tags\n\n€450.00\n€473.20\nincl.\n40\n\nPlayStation\n\nNew with tags\n\n€350.00\n€368.20\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€650.00\n€683.20\nincl.\n\nPlayStation\n\nNew with tags\n\n€700.00\n€735.70\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€699.00\n€734.65\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€175.00\n€184.45\nincl.\n2\n\nPlayStation\n\nNew with tags\n\n€720.00\n€756.70\nincl.\n56\n\nPlayStation\n\nNew with tags\n\n€440.00\n€462.70\nincl.\n\nPlayStation\n\nNew with tags\n\n€749.99\n€788.19\nincl.\n2\n\nPlayStation\n\nNew with tags\n\n€850.00\n€893.20\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€825.00\n€866.95\nincl.\n3\n\nPlayStation\n\nNew with tags\n\n€650.00\n€683.20\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€890.00\n€935.20\nincl.\n2\n\nPlayStation\n\nNew with tags\n\n€849.99\n€893.19\nincl.\n\nPlayStation\n\nNew with tags\n\n€1000.00\n€1050.70\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€700.00\n€735.70\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€640.00\n€672.70\nincl.\n\nPlayStation\n\nNew with tags\n\n€870.00\n€914.20\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€850.00\n€893.20\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€799.00\n€839.65\nincl.\n2\n\nPlayStation\n\nNew with tags\n\n€850.00\n€893.20\nincl.\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVin",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": true,
+    "geminiRoughMargin": 250
   }
 ]
