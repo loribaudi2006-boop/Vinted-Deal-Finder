@@ -14076,7 +14076,10 @@
     "url": "https://www.vinted.it/items/11307618703-ps4-venduta-per-pezzi-di-ricambio-o-riparazione?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_0268d_J7kiJmzz6pGV9CBFDqnmhc19/310x430/a4c2bb1a.webp?s=18797307218eac459e6b0522b0d12b62b41a3b38",
     "addedAt": "2026-12-24T03:45:55.182Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
