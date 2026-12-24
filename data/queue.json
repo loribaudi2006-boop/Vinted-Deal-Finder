@@ -13954,5 +13954,20 @@
     "geminiFault": "sans manette",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 46.3
+  },
+  {
+    "id": "11308148154",
+    "category": "Console",
+    "title": "Housse de protection noire pour Nintendo Switch",
+    "price": 3,
+    "totalPrice": 3.85,
+    "reason": "prezzo 98% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11308148154-housse-de-protection-noire-pour-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01924_LDRQsCRWWRhyZNGX5DJkS4eK/310x430/2116c2d6.webp?s=5b77fea14b6c9d1296d4196c3ce3880869f82c64",
+    "addedAt": "2026-12-24T08:45:59.217Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.15€, sotto soglia"
   }
 ]
