@@ -14124,7 +14124,10 @@
     "url": "https://www.vinted.it/items/11307236964-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_02459_tYJ9c5vMSsR9ZXsBhhzM4iEG/310x430/1b6ac340.webp?s=2548805e1653eab2291432c8ce77c63f79cc4a87",
     "addedAt": "2026-12-24T01:01:19.209Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
