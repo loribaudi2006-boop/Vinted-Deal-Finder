@@ -14065,5 +14065,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11307906849",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11307906849-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00b77_hwvFbtP4chTfRbZDsjquTA1D/310x430/90d32ade.webp?s=1160b80d612ddc3cdd7c497efa4389c8d7f553fd",
+    "addedAt": "2026-12-24T06:52:53.161Z",
+    "processed": false,
+    "triaged": false
   }
 ]
