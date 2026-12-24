@@ -1,20 +1,5 @@
 [
   {
-    "id": "11274678840",
-    "category": "Console",
-    "title": "PlayStation 4",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11274678840-playstation-4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_015dd_G4BTQXV22bgLxXgPJxZByjYd/310x430/da4a937d.webp?s=afcebd875fa3d90a6220b0b1543cd8d1784cdf33",
-    "addedAt": "2026-12-20T11:53:05.200Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
     "id": "11274763265",
     "category": "Console",
     "title": "Nintendo switch 1 strumenti",
@@ -13252,5 +13237,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~4€, sotto soglia"
+  },
+  {
+    "id": "11308858523",
+    "category": "Console",
+    "title": "Pochette pour ranger une switch",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11308858523-pochette-pour-ranger-une-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00e79_41sYDgNPxxc6ckiMEx9atqFs/310x430/3c7fb7c5.webp?s=9e94b40056460bd2bb13976538bb453b64987c7f",
+    "addedAt": "2026-12-24T11:51:21.270Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~2€, sotto soglia"
   }
 ]
