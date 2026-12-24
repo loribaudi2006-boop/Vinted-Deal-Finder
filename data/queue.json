@@ -14081,5 +14081,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11307730713",
+    "category": "Console",
+    "title": "Goldrake gioco ps5",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 95% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11307730713-goldrake-gioco-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_008c4_JF6yDhAh23DkcmUUh76QLrmX/310x430/cafdc82b.webp?s=4b1df60059f4e9c933cc854f97027ce440b0ae34",
+    "addedAt": "2026-12-24T04:51:43.595Z",
+    "processed": false,
+    "triaged": false
   }
 ]
