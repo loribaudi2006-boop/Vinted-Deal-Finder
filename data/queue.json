@@ -1,20 +1,5 @@
 [
   {
-    "id": "11290170787",
-    "category": "Console",
-    "title": "PlayStation 4 Pro 1TB Original Karton",
-    "price": 29.99,
-    "totalPrice": 32.19,
-    "reason": "prezzo 77% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11290170787-playstation-4-pro-1tb-original-karton?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_02587_UGTjcTvHVVghPkRNV2fCBw7i/310x430/d9bd2bae.webp?s=718c7e5fc1c285e6a41ec9b13a27a6319b41f79d",
-    "addedAt": "2026-12-21T20:28:48.508Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-35€, sotto soglia"
-  },
-  {
     "id": "11290312506",
     "category": "Console",
     "title": "I am looking for ps5",
@@ -10947,5 +10932,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~24.6€, sotto soglia"
+  },
+  {
+    "id": "11316123542",
+    "category": "Console",
+    "title": "Nintendo switch PlayStation compro",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 99% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11316123542-nintendo-switch-playstation-compro?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00c9e_zgZADnadKkA7PkqYxZBsVMYL/310x430/c176f41c.webp?s=345c3e7b20383c8d545a0a0990ca6486a355bbf4",
+    "addedAt": "2026-12-25T20:22:10.183Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11316165330",
+    "category": "Console",
+    "title": "Boîte vide Nintendo Switch Lite jaune",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11316165330-boite-vide-nintendo-switch-lite-jaune?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_015f4_YPuB8kmuCysbW5CFs3jGE98E/310x430/3c7df251.webp?s=064a1cd01b429a48e673679be9fe35b5fb08573d",
+    "addedAt": "2026-12-25T20:28:20.035Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.05€, sotto soglia"
   }
 ]
