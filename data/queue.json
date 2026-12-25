@@ -1,21 +1,5 @@
 [
   {
-    "id": "11283152858",
-    "category": "Console",
-    "title": "jeux ps4 fifa 22",
-    "price": 12,
-    "totalPrice": 13.3,
-    "reason": "prezzo 91% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11283152858-jeux-ps4-fifa-22?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_01689_SVazZsMCTCs74nbKqQxCyfVK/310x430/6028bdb7.webp?s=5940b47c099d2af45753e7f5fb7b7c3247421102",
-    "addedAt": "2026-12-21T02:30:39.566Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11283366077",
     "category": "Console",
     "title": "Ventilador PS4",
@@ -11275,8 +11259,11 @@
     "url": "https://www.vinted.it/items/11312089063-placa-frontal-ps5-gris?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_022f6_ojfQ51DuNbUfUq7n2qWsbT1z/310x430/6c38ebdc.webp?s=71fa433719b77a7992abc1142b2142fde18cb2af",
     "addedAt": "2026-12-25T02:01:51.586Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11312093322",
@@ -11288,7 +11275,10 @@
     "url": "https://www.vinted.it/items/11312093322-consola-nintendo-switch-1?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_00c5f_D3KXiHTLHV8Kh22vU9EFn9YJ/310x430/fe81376a.webp?s=e66a7ff769f01ee526793d47236974f92e20ac05",
     "addedAt": "2026-12-25T02:05:59.794Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
