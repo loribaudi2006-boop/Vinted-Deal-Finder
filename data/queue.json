@@ -11291,7 +11291,10 @@
     "url": "https://www.vinted.it/items/11312320565-decoration-gaming-ps5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_01e14_ZPUHYKXZS6vHWHFqsQyTEQRg/310x430/c097046f.webp?s=9654d3ea198ce6d60f7796b1a2ef8fc94ab92442",
     "addedAt": "2026-12-25T05:26:41.557Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
