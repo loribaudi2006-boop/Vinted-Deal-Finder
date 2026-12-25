@@ -11279,5 +11279,20 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11312416617",
+    "category": "Console",
+    "title": "Nintendo Wii funzionante manca solo controller",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "parola chiave: \"manca\"",
+    "url": "https://www.vinted.it/items/11312416617-nintendo-wii-funzionante-manca-solo-controller?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_02282_KEPWseo9aJDC4RaP4zxx2rds/310x430/c94cda52.webp?s=5170cdf6a69de79a26c1f2fb6b9a92fa3e7a4f7f",
+    "addedAt": "2026-12-25T07:08:55.249Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~23.3€, sotto soglia"
   }
 ]
