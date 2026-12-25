@@ -11291,8 +11291,11 @@
     "url": "https://www.vinted.it/items/11312303568-facade-ps5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_01e85_SnJZU8q7NTno2wtHZfCTjpdw/310x430/f8b67381.webp?s=a38af355956133769e81a74d8aebb04ff5f87e3c",
     "addedAt": "2026-12-25T05:08:04.002Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11312320565",
