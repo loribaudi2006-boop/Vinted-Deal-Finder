@@ -1,20 +1,5 @@
 [
   {
-    "id": "11284644958",
-    "category": "Console",
-    "title": "Xbox one / 360",
-    "price": 35,
-    "totalPrice": 37.45,
-    "reason": "prezzo 65% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11284644958-xbox-one-360?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_01109_KF6mAfmtuhTUuxp6Ef2YpmoT/310x430/2b3e1496.webp?s=2cd2ff440aa5b572339bd5a4727ecaf7b559eb52",
-    "addedAt": "2026-12-21T10:09:35.960Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~22.55€, sotto soglia"
-  },
-  {
     "id": "11284728694",
     "category": "Console",
     "title": "Solo caja VACÍA Nintendo Switch Gris original (sin consola)",
@@ -11189,5 +11174,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-0.2€, sotto soglia"
+  },
+  {
+    "id": "11312847789",
+    "category": "Console",
+    "title": "Nintendo Switch Boîte",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11312847789-nintendo-switch-boite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00430_JX6rtRTVokdqTJUveixWhhiD/310x430/83eaf176.webp?s=789597ccf070e3db4dc7167bc943dddde969b644",
+    "addedAt": "2026-12-25T10:16:25.974Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-20€, sotto soglia"
   }
 ]
