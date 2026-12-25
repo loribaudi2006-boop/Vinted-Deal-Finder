@@ -11291,7 +11291,10 @@
     "url": "https://www.vinted.it/items/11312211027-console-xbox-one-con-2-controller?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_00e5d_6rXzatEQW37WA6R3ZiJsXgpp/310x430/c88e2b64.webp?s=5813526e0e3d95426cbab110d831ef415e1565ca",
     "addedAt": "2026-12-25T03:37:00.904Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
