@@ -11281,5 +11281,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-1.75€, sotto soglia"
+  },
+  {
+    "id": "11311980888",
+    "category": "Console",
+    "title": "goldhen ps4 & ps5  installation est chargement de jeux",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11311980888-goldhen-ps4-ps5-installation-est-chargement-de-jeux?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00f58_eQHPPonZLMvgpbc8EMyqozV8/310x430/9eb7df03.webp?s=8900b63208fc9a82360a932d0a7875222dba6d4f",
+    "addedAt": "2026-12-25T00:53:34.345Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
   }
 ]
