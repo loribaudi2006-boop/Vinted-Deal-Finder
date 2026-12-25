@@ -11266,5 +11266,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 46.8
+  },
+  {
+    "id": "11311945116",
+    "category": "Console",
+    "title": "Ps5 recherche",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11311945116-ps5-recherche?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01a13_nM3pBhnLYP6g6J7B98Hhmr7M/310x430/7162adea.webp?s=bb7cbce9d208a8783a934eee3569caa144d02c8b",
+    "addedAt": "2026-12-25T00:32:52.001Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-1.75€, sotto soglia"
   }
 ]
