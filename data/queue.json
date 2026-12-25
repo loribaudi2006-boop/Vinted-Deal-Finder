@@ -11081,5 +11081,20 @@
     "geminiFault": "Problema al sensore eject (espelle i dischi da sola), ventola rumorosa, necessita pulizia interna",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 45
+  },
+  {
+    "id": "11313655412",
+    "category": "Console",
+    "title": "Vendre ps4",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11313655412-vendre-ps4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_002a4_7acKXKuzfphuaHWoiDVrJN5M/310x430/0a2a6789.webp?s=f61e5df08b92716a626db6d69e9538683d4951ae",
+    "addedAt": "2026-12-25T13:06:02.784Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~21.8€, sotto soglia"
   }
 ]
