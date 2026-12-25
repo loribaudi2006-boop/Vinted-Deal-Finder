@@ -11264,5 +11264,31 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-2€, sotto soglia"
+  },
+  {
+    "id": "11312089063",
+    "category": "Console",
+    "title": "Placa Frontal PS5 Gris",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11312089063-placa-frontal-ps5-gris?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_022f6_ojfQ51DuNbUfUq7n2qWsbT1z/310x430/6c38ebdc.webp?s=71fa433719b77a7992abc1142b2142fde18cb2af",
+    "addedAt": "2026-12-25T02:01:51.586Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11312093322",
+    "category": "Console",
+    "title": "Consola Nintendo Switch 1",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 66% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11312093322-consola-nintendo-switch-1?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00c5f_D3KXiHTLHV8Kh22vU9EFn9YJ/310x430/fe81376a.webp?s=e66a7ff769f01ee526793d47236974f92e20ac05",
+    "addedAt": "2026-12-25T02:05:59.794Z",
+    "processed": false,
+    "triaged": false
   }
 ]
