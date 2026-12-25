@@ -11296,5 +11296,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11312351701",
+    "category": "Console",
+    "title": "Nintendo switch lite",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 71% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11312351701-nintendo-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0059b_CZTKtFoEwzvXpjTabKi78zri/310x430/c2148e97.webp?s=61afb06438b19a900db593f7f0a438acfb4a865d",
+    "addedAt": "2026-12-25T06:03:58.843Z",
+    "processed": false,
+    "triaged": false
   }
 ]
