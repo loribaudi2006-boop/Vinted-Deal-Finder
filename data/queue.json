@@ -11237,5 +11237,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 46.8
+  },
+  {
+    "id": "11312666262",
+    "category": "Console",
+    "title": "Nintendo switch ricambi no console",
+    "price": 49,
+    "totalPrice": 52.15,
+    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11312666262-nintendo-switch-ricambi-no-console?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_006ba_sucJVxJhQ3qg5GakbzW4yUv8/310x430/42daad9c.webp?s=2c3b4e493b5ca2ad3479c13c4bc221bd99038a9a",
+    "addedAt": "2026-12-25T09:20:49.620Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~7.85€, sotto soglia"
   }
 ]
