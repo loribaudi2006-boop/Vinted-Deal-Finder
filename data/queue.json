@@ -10983,5 +10983,61 @@
     "geminiFault": "Joysticks difettosi (da riparare o sostituire)",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 30
+  },
+  {
+    "id": "11316294415",
+    "category": "Console",
+    "title": "Fc27 ps5",
+    "price": 47,
+    "totalPrice": 50.05,
+    "reason": "prezzo 88% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11316294415-fc27-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01d3f_FVD2vG9BVhLhyKFbPMWh66cj/310x430/80872964.webp?s=bfcb98f38be087a7fd9fc069d553fc75330c28bf",
+    "addedAt": "2026-12-25T20:50:59.000Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-5€, sotto soglia"
+  },
+  {
+    "id": "11316310919",
+    "category": "Console",
+    "title": "Coppia Joy-Con Nintendo Switch viola/giallo + base ricarica per 4",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 71% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11316310919-coppia-joy-con-nintendo-switch-violagiallo-base-ricarica-per-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01bff_hC3GUErRJVY4tipbjJZwxF8T/310x430/17aa37fb.webp?s=33a43887586387a50ef43141415fc14924192a8b",
+    "addedAt": "2026-12-25T20:53:02.424Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-18.45€, sotto soglia"
+  },
+  {
+    "id": "11316345752",
+    "category": "Console",
+    "title": "Switch Case Naruto Shippuden",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11316345752-switch-case-naruto-shippuden?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00390_Hguxv51VSorm2hwyAU58bu7e/310x430/3e2ea412.webp?s=d170835427a028b387706342e0141402f2ffbd4e",
+    "addedAt": "2026-12-25T20:59:12.460Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11316187611",
+    "category": "Console",
+    "title": "Nintendo Switch Joy-Con Handschlaufen – Schwarz (2 Stück)",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11316187611-nintendo-switch-joy-con-handschlaufen-schwarz-2-stuck?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_018f9_uCtaTPypGyKrRaFSFrLa7H35/310x430/96882a96.webp?s=0933d082d7e4a0234ca9617211a88853938fe685",
+    "addedAt": "2026-12-25T20:59:12.460Z",
+    "processed": false,
+    "triaged": false
   }
 ]
