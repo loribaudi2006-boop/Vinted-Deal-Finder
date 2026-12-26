@@ -11803,7 +11803,24 @@
     "url": "https://www.vinted.it/items/11319987198-nintendo-switch-lite-funciona-perfectamente-pantalla-para-reparar?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_004af_YcvGv86YK9JVsLSTrH9mUiBn/310x430/d78a59c9.webp?s=bac5fe7e3ad1ae66c38a793107dda591bac3d427",
     "addedAt": "2026-12-26T12:35:42.708Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~26.3€, sotto soglia"
+  },
+  {
+    "id": "11320025717",
+    "category": "Console",
+    "title": "CRKD Nitro Deck Weiß für Nintendo Switch & OLED – wie neu (nur Halterung)",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11320025717-crkd-nitro-deck-weiss-fur-nintendo-switch-oled-wie-neu-nur-halterung?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00ba6_t8RWseypFeVnCJMBMT21aHXS/310x430/e476bef2.webp?s=9d04e679ed6394970f6dece01e99135b8c965cbf",
+    "addedAt": "2026-12-26T12:39:49.803Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~12.8€, sotto soglia"
   }
 ]
