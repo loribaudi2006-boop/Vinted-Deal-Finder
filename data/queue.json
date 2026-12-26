@@ -1,20 +1,5 @@
 [
   {
-    "id": "11293642547",
-    "category": "Console",
-    "title": "xbox one con scatola",
-    "price": 45,
-    "totalPrice": 47.95,
-    "reason": "prezzo 55% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11293642547-xbox-one-con-scatola?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_02056_ngAqyfZX69fwqAfBu6Df4DfH/310x430/434abb56.webp?s=bf0a38e0b6a46d78bc6e3980756a73585b2faa00",
-    "addedAt": "2026-12-22T10:16:22.079Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~17.05€, sotto soglia"
-  },
-  {
     "id": "11293719293",
     "category": "Console",
     "title": "Xbox One Nera【XboxOne】",
@@ -11444,5 +11429,23 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~1.7€, sotto soglia"
+  },
+  {
+    "id": "11318863599",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11318863599-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00a27_DotLN1kn1R4XwqeK6CEU5QeW/310x430/8338f76d.webp?s=8cdad443b2f33fb531ff0a476f0c28afb8c1d06f",
+    "addedAt": "2026-12-26T10:19:38.193Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n1\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlayStation 4\nVery good·PlayStation·Uploaded a minute ago\n\n€60.00\n\n€63.70\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nVery good\nUploaded\na minute ago\nVendo PlayStation 4\nNon la uso da almeno 5/6 anni\nFunziona perfettamente\nPer altre info scrivetemi\nShipping\nfrom €4.09\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nmiloaosta\n52\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 21 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 36.3
   }
 ]
