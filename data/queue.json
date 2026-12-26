@@ -1,20 +1,5 @@
 [
   {
-    "id": "11299231016",
-    "category": "Console",
-    "title": "PlayStation 4 + controller",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11299231016-playstation-4-controller?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_023a0_5Y3Tq4kjPBwEoG8MXTLN8a9n/310x430/d0f07094.webp?s=83f33c64e818bd61c632d42b4cb29dbbcca664d0",
-    "addedAt": "2026-12-22T21:53:09.915Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~11.55€, sotto soglia"
-  },
-  {
     "id": "11299299481",
     "category": "Console",
     "title": "Switch Station für Fernseher oder Monitor",
@@ -12221,5 +12206,23 @@
     "geminiFault": "ne peu plus rentrer de disque",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 31.3
+  },
+  {
+    "id": "11325528777",
+    "category": "Console",
+    "title": "Switch lite usée par la vie",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11325528777-switch-lite-usee-par-la-vie?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_02258_myKjZH3ZfT5DtieVcfwsyx4a/310x430/1cf803d9.webp?s=dcd8f9c7a53e2d6e4729ecfbdd7304067fbfe245",
+    "addedAt": "2026-12-26T21:55:25.687Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n4\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nSwitch lite usée par la vie\nGood·Nintendo·Uploaded just now\n\n€30.00\n\n€32.20\nincl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nGood\nUploaded\nJust now\nUne Nintendo Switch fonctionnelles sans boit sans chargeur\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nddos18\n0\nLast seen 13 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n2\n\nNintendo\n\nGood\n\n€190.00\n€200.20\nincl.\n1\n\nNintendo\n\nGood\n\n€85.00\n€89.95\nincl.\n2\n\nNintendo\n\nGood\n\n€85.00\n€89.95\nincl.\n1\n\nNintendo\n\nGood\n\n€189.00\n€199.15\nincl.\n2\n\nNintendo\n\nGood\n\n€179.00\n€188.65\nincl.\n1\n\nNintendo\n\nGood\n\n€149.99\n€158.19\nincl.\n1\n\nNintendo\n\nGood\n\n€109.00\n€115.15\nincl.\n\nNintendo\n\nGood\n\n€150.00\n€158.20\nincl.\n5\n\nNintendo\n\nGood\n\n€65.00\n€68.95\nincl.\n5\n\nNintendo\n\nGood\n\n€100.00\n€105.70\nincl.\n1\n\nNintendo\n\nGood\n\n€125.00\n€131.95\nincl.\n1\n\nNintendo\n\nGood\n\n€165.00\n€173.95\nincl.\n16\n\nNintendo\n\nGood\n\n€70.00\n€74.20\nincl.\n3\n\nNintendo\n\nGood\n\n€75.00\n€79.45\nincl.\n\nNintendo\n\nGood\n\n€199.99\n€210.69\nincl.\n2\n\nNintendo\n\nGood\n\n€105.00\n€110.95\nincl.\n\nNintendo\n\nGood\n\n€85.00\n€89.95\nincl.\n3\n\nNintendo\n\nGood\n\n€129.00\n€136.15\nincl.\n11\n\nNintendo\n\nGood\n\n€110.00\n€116.20\nincl.\n2\n\nNintendo\n\nGood\n\n€140.00\n€147.70\nincl.\n\nNintendo\n\nGood\n\n€165.00\n€173.95\nincl.\n4\n\nNintendo\n\nGood\n\n€130.00\n€137.20\nincl.\n4\n\nNintendo\n\nGood\n\n€179.00\n€188.65\nincl.\n1\n\nNintendo\n\nGood\n\n€140.00\n€147.70\nincl.\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nE",
+    "geminiFault": "usée par la vie, sans boite sans chargeur",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 45
   }
 ]
