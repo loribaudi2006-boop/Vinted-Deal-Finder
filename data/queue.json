@@ -11234,8 +11234,11 @@
     "url": "https://www.vinted.it/items/11317697927-console-ps4-sony-noire-a-reparer-fonctionnelle?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_01b61_ELX2M4EH1CJ8KocMnJKTNPUm/310x430/e45651cd.webp?s=e257070c93422437fd4cce32db7f23fec710cd9e",
     "addedAt": "2026-12-26T03:23:52.846Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11317729781",
