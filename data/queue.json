@@ -1,21 +1,5 @@
 [
   {
-    "id": "11292112188",
-    "category": "Console",
-    "title": "Switch classique avec jeu Mario odyssée",
-    "price": 45,
-    "totalPrice": 47.95,
-    "reason": "prezzo 76% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11292112188-switch-classique-avec-jeu-mario-odysseesuper-mario-u-deluxe-et-minecraft?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_00438_8MxP1X4bowUfvmMi5ydHijdM/310x430/b7853e41.webp?s=cbb759969dcd46e840a4990a13473fb86e912a34",
-    "addedAt": "2026-12-22T02:11:05.065Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11292189057",
     "category": "Console",
     "title": "PlayStation 4 avec 2 jeux",
@@ -11234,7 +11218,10 @@
     "url": "https://www.vinted.it/items/11317429390-playstation-4-mit-controllern?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_0139e_gVnAjZZ6muNN1owfuCZPbm6h/310x430/5ecc021b.webp?s=e0bcadb0d7239453dcd8ee93b25c90547e261124",
     "addedAt": "2026-12-26T01:36:22.058Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
