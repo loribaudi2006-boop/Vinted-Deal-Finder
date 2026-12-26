@@ -11615,5 +11615,53 @@
     "geminiFault": "Vendu en l etat je ne sais pas si ca fonctionne, elle s allume",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 37.8
+  },
+  {
+    "id": "11319358144",
+    "category": "Console",
+    "title": "Nintendo Switch spiel",
+    "price": 9,
+    "totalPrice": 10.15,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11319358144-nintendo-switch-spiel?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0185e_PDd5WAwzzRHBgf9sZak5pLJK/310x430/3b8fd475.webp?s=b354377354025774339694a734a980eb39791df0",
+    "addedAt": "2026-12-26T11:21:29.846Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.85€, sotto soglia"
+  },
+  {
+    "id": "11319400219",
+    "category": "Console",
+    "title": "Console playstation 4 slim - lettore disco guasto",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "parola chiave: \"guasto\" + prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11319400219-console-playstation-4-slim-lettore-disco-guasto?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00767_kbNr5nDVsBFNSYqLcYN1WaLo/310x430/900023be.webp?s=e63cdaa7ba8d88efce2367222deac3bd38ec8440",
+    "addedAt": "2026-12-26T11:25:37.408Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~26.3€, sotto soglia"
+  },
+  {
+    "id": "11319398217",
+    "category": "Console",
+    "title": "Vend PS4 classique",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11319398217-vend-ps4-classique?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_008b8_rpcUTZPukRUC51GgB8R2BbkR/310x430/9f6d880b.webp?s=c8f8e4930358afdf4a58dc81d94143f7ccadd237",
+    "addedAt": "2026-12-26T11:25:37.408Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n3\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nVend PS4 classique\nSatisfactory·PlayStation·Uploaded a minute ago\n\n€50.00\n\n€53.20\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nSatisfactory\nUploaded\na minute ago\nVend PS4 avec 1 manette et 4 jeux\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\npolovm\n17\nLast seen 17 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 36.8
   }
 ]
