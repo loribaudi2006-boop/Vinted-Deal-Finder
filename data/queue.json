@@ -11207,5 +11207,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11317648457",
+    "category": "Console",
+    "title": "switch lite + chargeur + sacoche sonic + fifa 20",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 66% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11317648457-switch-lite-chargeur-sacoche-sonic-fifa-20?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0152a_e9EX1St2CaucZHNhMaMuFi4g/310x430/42a02033.webp?s=01ed05395c7e6af0a44479046815b93e92a66fd6",
+    "addedAt": "2026-12-26T03:01:14.814Z",
+    "processed": false,
+    "triaged": false
   }
 ]
