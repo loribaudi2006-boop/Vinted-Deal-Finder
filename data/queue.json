@@ -1,20 +1,5 @@
 [
   {
-    "id": "11293286656",
-    "category": "Console",
-    "title": "Juego nintedo switch",
-    "price": 25,
-    "totalPrice": 26.95,
-    "reason": "prezzo 87% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11293286656-juego-nintedo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_01d21_xZ86PXxy4pVBQgmThAWxad4S/310x430/8105b626.webp?s=1e0ccd9494e7eb6ae728f8748b250e53e47d7920",
-    "addedAt": "2026-12-22T09:13:17.171Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~8.05€, sotto soglia"
-  },
-  {
     "id": "11293309228",
     "category": "Console",
     "title": "PS4 PlayStation 4",
@@ -11291,5 +11276,18 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~0€, sotto soglia"
+  },
+  {
+    "id": "11318462327",
+    "category": "Console",
+    "title": "Playstation 4",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11318462327-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0123e_g54sZzthPvfhrM5M1VNRb6cJ/310x430/7aed2803.webp?s=5a21c3803ca8ad6fcdd0191a60d033d0ed50436e",
+    "addedAt": "2026-12-26T09:15:42.956Z",
+    "processed": false,
+    "triaged": false
   }
 ]
