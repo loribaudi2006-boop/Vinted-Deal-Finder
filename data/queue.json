@@ -1,35 +1,5 @@
 [
   {
-    "id": "11292904678",
-    "category": "Console",
-    "title": "Xbox one",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11292904678-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_0050c_ay3qPQnKkHjwip553yNAkmNf/310x430/9e996132.webp?s=872e42ec604f83cd5a88d2d44eab3387119293b6",
-    "addedAt": "2026-12-22T07:34:03.944Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~15.8€, sotto soglia"
-  },
-  {
-    "id": "11292922078",
-    "category": "Console",
-    "title": "Pochette switch PSG",
-    "price": 25,
-    "totalPrice": 26.95,
-    "reason": "prezzo 87% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11292922078-pochette-switch-psg?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_024a7_eZ3BqG9oB49Cr4bJh2QR2QUN/310x430/a3d00ff4.webp?s=68425e7d7821ad77ec1d3c0738d0a37a6b1b10e8",
-    "addedAt": "2026-12-22T07:38:12.582Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-12.95€, sotto soglia"
-  },
-  {
     "id": "11292948749",
     "category": "Console",
     "title": "Xbox one avec câble alimentation",
@@ -11192,5 +11162,20 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11316547404",
+    "category": "Console",
+    "title": "Scocca Switch Lite",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11316547404-scocca-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00e82_22tpC3JmJtDFdUUqERbuQooK/310x430/1c2c3882.webp?s=29aebecc52195062dd4b4b28f78c8ae58634bd7e",
+    "addedAt": "2026-12-26T07:35:46.215Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~6.55€, sotto soglia"
   }
 ]
