@@ -1,20 +1,5 @@
 [
   {
-    "id": "11295724273",
-    "category": "Console",
-    "title": "Étui folio Play noir pour Nintendo Switch",
-    "price": 5,
-    "totalPrice": 5.95,
-    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11295724273-etui-folio-play-noir-pour-nintendo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_011f4_1m2Kiw53nypW58UeeXELpbSH/310x430/f24ffa34.webp?s=d454522aaaa49c03b426c01c5d3054307ac466b7",
-    "addedAt": "2026-12-22T14:55:41.257Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~1€, sotto soglia"
-  },
-  {
     "id": "11295799995",
     "category": "Console",
     "title": "Vendo ps4",
@@ -12058,7 +12043,9 @@
     "url": "https://www.vinted.it/items/11321267015-fc26-ps4-versione-disco-perfetto?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_0017e_j6cHB9vsDPs1jRUD7KWmHEdP/310x430/4e329d6b.webp?s=e5a9542171a78f220313de79da44e7f77e31837a",
     "addedAt": "2026-12-26T14:53:23.171Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~4.1€, sotto soglia"
   }
 ]
