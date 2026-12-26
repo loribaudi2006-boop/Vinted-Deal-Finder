@@ -1,35 +1,5 @@
 [
   {
-    "id": "11298696427",
-    "category": "Console",
-    "title": "original Steam deck lcd",
-    "price": 20,
-    "totalPrice": 21.7,
-    "reason": "prezzo 95% sotto il tipico per Steam Deck (~380€)",
-    "url": "https://www.vinted.it/items/11298696427-original-steam-deck-lcd?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00148_ZTnRdx24RYUz9naVxtW5UCSG/310x430/e3ef9452.webp?s=e78a9a1b3e479e63025107ff23a7f2597b4d306b",
-    "addedAt": "2026-12-22T20:42:48.892Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~28.3€, sotto soglia"
-  },
-  {
-    "id": "11298727528",
-    "category": "Console",
-    "title": "Xbox One + Controller",
-    "price": 31.99,
-    "totalPrice": 34.29,
-    "reason": "prezzo 68% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11298727528-xbox-one-controller?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_01262_Tak5Rr7LnU5iLTuHYuLLee3r/310x430/adde77b9.webp?s=8bd7393c590db72d0cd9f72f667e34f4081753da",
-    "addedAt": "2026-12-22T20:46:57.977Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~25.71€, sotto soglia"
-  },
-  {
     "id": "11298779425",
     "category": "Console",
     "title": "Ps4+Kabel",
@@ -12239,5 +12209,20 @@
     "geminiFault": "Defaut sur ecran comme vu sur les photos",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 56.8
+  },
+  {
+    "id": "11324880822",
+    "category": "Console",
+    "title": "Cerco Xbox series s",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per Xbox Series S (~200€)",
+    "url": "https://www.vinted.it/items/11324880822-cerco-xbox-series-s?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_02491_gJcjTdAXRGPLawqbhPQWQPoP/310x430/fe9374f0.webp?s=c6d6dbd67f8083c6bf5ab4f9b7ee1ddcb3c5687e",
+    "addedAt": "2026-12-26T20:45:04.960Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
   }
 ]
