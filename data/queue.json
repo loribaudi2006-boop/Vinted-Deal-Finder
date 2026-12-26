@@ -1,20 +1,5 @@
 [
   {
-    "id": "11297773730",
-    "category": "Console",
-    "title": "Jeux switch",
-    "price": 30,
-    "totalPrice": 32.2,
-    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11297773730-jeux-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_004ed_4djZZzWxp7ra5SqM2wBF2PnS/310x430/e88c7718.webp?s=c7400e729688b4e9dbd6145587e4ca2704218ae3",
-    "addedAt": "2026-12-22T21:11:46.584Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~10.8€, sotto soglia"
-  },
-  {
     "id": "11298941061",
     "category": "Console",
     "title": "Ps5 slim",
@@ -12206,5 +12191,23 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-2€, sotto soglia"
+  },
+  {
+    "id": "11325098320",
+    "category": "Console",
+    "title": "Nintendo Switch Lite",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 66% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11325098320-nintendo-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_008b7_TwQVLPdAdpsvEYnMj9JmbUiA/310x430/0fbcecc2.webp?s=af1ef6f7d4a40006bdbf0df1c6f10654df9dbdb9",
+    "addedAt": "2026-12-26T21:07:50.356Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\n+ 1\nElectronicsVideo games & consolesConsolesNintendo Consoles\nNintendo Switch Lite\nVery good·Nintendo·Uploaded just now\n\n€65.00\n\n€68.95\nincl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nVery good\nUploaded\nJust now\nTout marche\nShipping\nfrom €5.29\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nmaiteh39\n0\nLast seen 17 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 35.05
   }
 ]
