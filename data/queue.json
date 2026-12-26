@@ -11261,5 +11261,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~26.31€, sotto soglia"
+  },
+  {
+    "id": "11318386521",
+    "category": "Console",
+    "title": "Jeux ps5 the Texas chain saw",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 92% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11318386521-jeux-ps5-the-texas-chain-saw?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_000fb_9q5NFGocUm6hoCLN8oJMjNVF/310x430/5c2e0b7a.webp?s=49c33bbfa5b0515667007fec960fb7696683c5d9",
+    "addedAt": "2026-12-26T08:59:13.394Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-9.2€, sotto soglia"
+  },
+  {
+    "id": "11318393924",
+    "category": "Console",
+    "title": "Original Leerkarton Nintendo Switch 1 !!",
+    "price": 6,
+    "totalPrice": 7,
+    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11318393924-original-leerkarton-nintendo-switch-1?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_004eb_b1p1D69YCtAj7uiJWaNRs8QP/310x430/0ffcb646.webp?s=8794ec7a696477f737dfb4ac664908036bb5e071",
+    "addedAt": "2026-12-26T09:01:16.874Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~0€, sotto soglia"
   }
 ]
