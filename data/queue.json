@@ -11213,5 +11213,35 @@
     "geminiFault": "Da testare / per ricambi, senza cavi per provarle",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 32
+  },
+  {
+    "id": "11317634790",
+    "category": "Console",
+    "title": "Caja Nintendo Switch 2",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11317634790-caja-nintendo-switch-2?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01479_totBPQfN1sRpRayyqCtE61zr/310x430/a8e98b03.webp?s=24ce9324c285bac65ade0785497bf30dbecf2f36",
+    "addedAt": "2026-12-26T08:28:18.578Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-1.2€, sotto soglia"
+  },
+  {
+    "id": "11318260777",
+    "category": "Console",
+    "title": "Façade PSG Ps5 slim",
+    "price": 22,
+    "totalPrice": 23.8,
+    "reason": "prezzo 94% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11318260777-facade-psg-ps5-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_010ff_MyMMTJkHjrG1AEWy1C59P5zA/310x430/2a78f79a.webp?s=4a9ab29725f3051be3fd6f33b05b1909c1f1854d",
+    "addedAt": "2026-12-26T08:28:18.578Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~8.2€, sotto soglia"
   }
 ]
