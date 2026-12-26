@@ -11253,5 +11253,33 @@
     "geminiFault": "problema lettore disco (non tira dentro il disco)",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 42.8
+  },
+  {
+    "id": "11317267983",
+    "category": "Console",
+    "title": "Nintendo Switch avec Joy-Con bleu et rouge",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11317267983-nintendo-switch-avec-joy-con-bleu-et-rouge?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_00237_SK3Dcbz5BSbo6SDYfP6Sypvz/310x430/64b085c9.webp?s=74e3285609aace848da676dd510dfbf8197c290f",
+    "addedAt": "2026-12-26T00:31:14.083Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11317288206",
+    "category": "Console",
+    "title": "Ps4 qui marche très bien le prix n est ps négociable avec manette habime tout les boutons marche",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11317288206-ps4-qui-marche-tres-bien-le-prix-n-est-ps-negociable-avec-manette-habime-tout-les-boutons-marche?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_006aa_8oeSiusY2x7rj1HNFcb6PVsp/310x430/fe387927.webp?s=3b85e5483ccbd01cdf0dc2179a10fc00264b60b0",
+    "addedAt": "2026-12-26T00:39:27.814Z",
+    "processed": false,
+    "triaged": false
   }
 ]
