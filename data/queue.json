@@ -1,20 +1,5 @@
 [
   {
-    "id": "11299754578",
-    "category": "Console",
-    "title": "cerco ps5",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11299754578-cerco-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_007d0_6DztXQLsWnam6C26jtTrDpsQ/310x430/bf0df430.webp?s=b9b14da582d582215a5d5e4ea35d306051304096",
-    "addedAt": "2026-12-22T23:25:37.873Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-2€, sotto soglia"
-  },
-  {
     "id": "11299775672",
     "category": "Console",
     "title": "Lot Nintendo switch lite 2 jeux + mannette",
@@ -12226,7 +12211,9 @@
     "url": "https://www.vinted.it/items/11326159423-ps4-caja-original-sony-playstation-4-slim-1tb-jet-black-modelo-cuh-2016b?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_00a40_yb9QDAEMc36vfjUUEUo1ysRL/310x430/f11dad4a.webp?s=60fd67c2d4e848c0e074cb05d8111caf49cb10ae",
     "addedAt": "2026-12-26T23:22:19.407Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-0.3€, sotto soglia"
   }
 ]
