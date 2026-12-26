@@ -11250,8 +11250,11 @@
     "url": "https://www.vinted.it/items/11317729781-ps4-repuesto?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_01907_2ouqAbXSJh8oyQbRAzR6ru2n/310x430/da473ae5.webp?s=b5059f970136355cb1cee74ab18aef68e1985e6a",
     "addedAt": "2026-12-26T03:40:19.406Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11317771971",
