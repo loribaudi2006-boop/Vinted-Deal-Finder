@@ -1,20 +1,5 @@
 [
   {
-    "id": "11294168974",
-    "category": "Console",
-    "title": "Joystick ps2 funzionante + ps2 non funzionante",
-    "price": 18,
-    "totalPrice": 19.6,
-    "reason": "parola chiave: \"non funzionante\"",
-    "url": "https://www.vinted.it/items/11294168974-joystick-ps2-funzionante-ps2-non-funzionante?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_02086_UJXKgKT28C6AntiA84unTrza/310x430/c9aca64d.webp?s=d1e402fe94bd5041aa12fb998f330a4b5ed2e243",
-    "addedAt": "2026-12-22T11:35:03.330Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~15.4€, sotto soglia"
-  },
-  {
     "id": "11294227797",
     "category": "Console",
     "title": "xbox one avec manette",
@@ -11663,5 +11648,35 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.8
+  },
+  {
+    "id": "11319424373",
+    "category": "Console",
+    "title": "Nintendo DSi XL - da riparare/per ricambi",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "parola chiave: \"per ricambi\"",
+    "url": "https://www.vinted.it/items/11319424373-nintendo-dsi-xl-da-riparareper-ricambi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01200_1vgVFNS8hFVNYZMsmyCjUZBb/310x430/b47e9fa6.webp?s=c5a0a0136a69200c161b712a84a791cae155ea2d",
+    "addedAt": "2026-12-26T11:27:40.954Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~27.8€, sotto soglia"
+  },
+  {
+    "id": "11319450238",
+    "category": "Console",
+    "title": "Wii Console Nintendo Wii nera – Solo corpo macchina (non testata)",
+    "price": 8,
+    "totalPrice": 9.1,
+    "reason": "parola chiave: \"non testata\"",
+    "url": "https://www.vinted.it/items/11319450238-wii-console-nintendo-wii-nera-solo-corpo-macchina-non-testata?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_017ca_kZzT2SU7xJz9AUwEv9YcdRyb/310x430/6f5209d7.webp?s=d497700119a354bd71cc61ce217307f322889477",
+    "addedAt": "2026-12-26T11:31:48.024Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~10.9€, sotto soglia"
   }
 ]
