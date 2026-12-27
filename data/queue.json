@@ -12567,5 +12567,38 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-2.2€, sotto soglia"
+  },
+  {
+    "id": "11329800479",
+    "category": "Console",
+    "title": "Xbox one",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11329800479-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00de2_edcnUWcD43Sr3L1FJEHsLMWs/310x430/76e4a35f.webp?s=93e49da11a66b151a1158117ec10f7264cd14a0f",
+    "addedAt": "2026-12-27T11:49:26.124Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15€, sotto soglia"
+  },
+  {
+    "id": "11329888141",
+    "category": "Console",
+    "title": "Switch 1",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 71% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11329888141-switch-1?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_0075e_4wVD9ntbPaTy2d5XHh3wc15q/310x430/26f3725d.webp?s=927abb7baab9135ac0cccd48c52b1a7f87758e10",
+    "addedAt": "2026-12-27T11:57:44.763Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n3\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nSwitch 1\nSatisfactory·Nintendo·Uploaded just now\n\n€55.00\n\n€58.45\nincl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nSatisfactory\nUploaded\nJust now\nÉtat ok\nFonctionne bien\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\ngloriavanot\n158\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen an hour ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n5\n\nBershka\n\nS · Very good\n\n€10.00\n€11.20\nincl.\n3\n\nAmerican Vintage\n\nS · Very good\n\n€50.00\n€53.20\nincl.\n19\n\nMellow Yellow\n\n39 · New with tags\n\n€95.00\n€100.45\nincl.\n9\n\nMario kart deluxe 8\n\nNew without tags\n\n€28.00\n€30.10\nincl.\n\nRing fit adventure\n\nVery good\n\n€10.00\n€11.20\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Condizioni discrete (Satisfactory), testata come funzionante (Fonctionne bien)",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 60.55
   }
 ]
