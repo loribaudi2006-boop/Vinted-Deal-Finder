@@ -12390,5 +12390,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~21.8€, sotto soglia"
+  },
+  {
+    "id": "11329114705",
+    "category": "Console",
+    "title": "Boite ps5",
+    "price": 8,
+    "totalPrice": 9.1,
+    "reason": "prezzo 98% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11329114705-boite-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00ad2_x2XbXr4X3AzY7p7cCNtSmLXn/310x430/94f87b55.webp?s=2290bf0343119ff6403daae55ffe482fc222b786",
+    "addedAt": "2026-12-27T10:49:19.125Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.9€, sotto soglia"
   }
 ]
