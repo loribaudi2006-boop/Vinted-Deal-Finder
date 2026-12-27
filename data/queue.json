@@ -1,35 +1,5 @@
 [
   {
-    "id": "11306952719",
-    "category": "Console",
-    "title": "Cerco Ps5",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11306952719-cerco-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_017a9_DGUqTp8GJ9Bt4N2cyywPmzNJ/310x430/0dad8373.webp?s=033e6de872c8d525fe6633238082188cd4b3cf77",
-    "addedAt": "2026-12-23T23:30:44.655Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
-    "id": "11306971898",
-    "category": "Console",
-    "title": "Jeu les sisters 2 switch avec pochette de protection",
-    "price": 15,
-    "totalPrice": 16.45,
-    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11306971898-jeu-les-sisters-2-switch-avec-pochette-de-protection?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_006db_xTkDDJWJ1HTxA78kbjrc7ErM/310x430/2b2430f5.webp?s=63f827c6b2f1cfd8e73511f65fe8da780bb1db7b",
-    "addedAt": "2026-12-23T23:34:51.331Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-3.45€, sotto soglia"
-  },
-  {
     "id": "11306988441",
     "category": "Console",
     "title": "PS4 Slim 500 GB con mando azul – Funciona perfectamente 🎮",
@@ -13514,5 +13484,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~13.8€, sotto soglia"
+  },
+  {
+    "id": "11337615475",
+    "category": "Console",
+    "title": "Cerco una PS5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11337615475-cerco-una-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_012b2_AsnMu7BVZKdeRy9b1gEAwDY7/310x430/405171ed.webp?s=7e0bcbbc52b20a83433b342833792e5dc7381a7f",
+    "addedAt": "2026-12-27T23:27:21.075Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-1.75€, sotto soglia"
+  },
+  {
+    "id": "11338870591",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "prezzo 81% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11338870591-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_013a0_vjURw7NMS4fG231ADTtV24HW/310x430/1e05f213.webp?s=0985b2357450b1d088840e37724855d879300141",
+    "addedAt": "2026-12-27T23:29:25.058Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.05€, sotto soglia"
   }
 ]
