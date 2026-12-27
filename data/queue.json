@@ -12234,8 +12234,11 @@
     "url": "https://www.vinted.it/items/11326995189-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_01df5_QkxriVyDtypKVoyaHYt8G1Nn/310x430/77bd36b5.webp?s=f9c65d55fbf9d222b3660bc6c2049a7f70fe6ef2",
     "addedAt": "2026-12-27T02:29:50.031Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11326978278",
@@ -12247,8 +12250,11 @@
     "url": "https://www.vinted.it/items/11326978278-fur-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_00b4a_SZUEt6i6fJiJ3Q41tK3yq5MK/310x430/8f4bfe1c.webp?s=fd6428533494172ab73de21f15db7b0959778eeb",
     "addedAt": "2026-12-27T02:29:50.031Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11327077768",
@@ -12260,7 +12266,10 @@
     "url": "https://www.vinted.it/items/11327077768-ps4-sem-os-cabos?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_0263c_qRVyCFiCCDtB46ZfKiQ66XHY/310x430/71e7ab1e.webp?s=aa3f71ed10a35981dc45011c5bcd3bc95223cbbb",
     "addedAt": "2026-12-27T02:33:56.541Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
