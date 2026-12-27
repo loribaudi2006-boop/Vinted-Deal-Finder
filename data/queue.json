@@ -12191,5 +12191,31 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~25€, sotto soglia"
+  },
+  {
+    "id": "11326737372",
+    "category": "Console",
+    "title": "Cover ps5 slim",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 92% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11326737372-cover-ps5-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00abc_Kmw7Z2Dt2qTd323ghokGe4V5/310x430/111ae4bd.webp?s=5f8eae63b934d6c03a2990acfac8d3cb3b0c835b",
+    "addedAt": "2026-12-27T01:14:04.623Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11326753740",
+    "category": "Console",
+    "title": "Xbox One senza controller",
+    "price": 35,
+    "totalPrice": 37.45,
+    "reason": "prezzo 65% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11326753740-xbox-one-senza-controller?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0003a_McusZgxeF7ndUnLUsoihc5wc/310x430/dc924acb.webp?s=641d2bedaaf9c44205013bbcab56b8151926eac3",
+    "addedAt": "2026-12-27T01:18:12.908Z",
+    "processed": false,
+    "triaged": false
   }
 ]
