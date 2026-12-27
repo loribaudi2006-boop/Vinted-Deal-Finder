@@ -1,53 +1,5 @@
 [
   {
-    "id": "11300310910",
-    "category": "Console",
-    "title": "Nintendo 3ds azzurro non testato/per pezzi",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "parola chiave: \"per pezzi\"",
-    "url": "https://www.vinted.it/items/11300310910-nintendo-3ds-azzurro-non-testatoper-pezzi?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_02423_Mocgw9CQt1KZFLSCtbymekYR/310x430/79f72ebd.webp?s=6906d668736d5ab09b71e76e1b0d0251b5f20981",
-    "addedAt": "2026-12-23T02:01:55.720Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
-    "id": "11300308763",
-    "category": "Console",
-    "title": "Switch lite",
-    "price": 40,
-    "totalPrice": 42.7,
-    "reason": "prezzo 79% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11300308763-switch-lite?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_01860_ntLhcQcqpyYDBh8prLVTdRtU/310x430/cdf85b2e.webp?s=c3d4175074b5c234272bbe7c9236cefd1cc805b8",
-    "addedAt": "2026-12-23T02:01:55.720Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
-    "id": "11300336115",
-    "category": "Console",
-    "title": "Location ps5",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 84% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11300336115-location-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00d50_ihdeaRSyBPCYAKyqk1eepmcy/310x430/eaea3d94.webp?s=6c7b0c68c12b16736bf1aa41451e1153b9cbde52",
-    "addedAt": "2026-12-23T02:10:10.349Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11300519814",
     "category": "Console",
     "title": "Grand Theft Auto VI (GTA 6) PS5",
@@ -12234,8 +12186,11 @@
     "url": "https://www.vinted.it/items/11326804127-boite-ps5-slim-tres-bonne-etat?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_01e40_6oVgSnFNNVCvNLtLM4tzv4YQ/310x430/abb3454d.webp?s=1cb6b0545e9e709ec0633d469d8b5ac7ed0f2ce7",
     "addedAt": "2026-12-27T01:47:11.742Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11326895616",
@@ -12247,8 +12202,11 @@
     "url": "https://www.vinted.it/items/11326895616-ps4-normale?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_00474_6tbM7SGnkW8zVMem5rrAb7wX/310x430/25fda2ed.webp?s=cefa001e958794a2f22c03f17d08b25bc1503543",
     "addedAt": "2026-12-27T01:49:16.796Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11326910506",
@@ -12260,6 +12218,48 @@
     "url": "https://www.vinted.it/items/11326910506-cercasi-ps5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_01462_Mr3XgnzWrZ3fNgAmG2uV7pbM/310x430/8852afbe.webp?s=8eefe45072d5a924d711fa3fb4c056b5355358ca",
     "addedAt": "2026-12-27T01:53:25.595Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11326995189",
+    "category": "Console",
+    "title": "nintendo switch",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11326995189-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01df5_QkxriVyDtypKVoyaHYt8G1Nn/310x430/77bd36b5.webp?s=f9c65d55fbf9d222b3660bc6c2049a7f70fe6ef2",
+    "addedAt": "2026-12-27T02:29:50.031Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11326978278",
+    "category": "Console",
+    "title": "Für Nintendo switch",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11326978278-fur-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00b4a_SZUEt6i6fJiJ3Q41tK3yq5MK/310x430/8f4bfe1c.webp?s=fd6428533494172ab73de21f15db7b0959778eeb",
+    "addedAt": "2026-12-27T02:29:50.031Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11327077768",
+    "category": "Console",
+    "title": "Ps4 sem os cabos",
+    "price": 42,
+    "totalPrice": 44.8,
+    "reason": "prezzo 68% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11327077768-ps4-sem-os-cabos?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0263c_qRVyCFiCCDtB46ZfKiQ66XHY/310x430/71e7ab1e.webp?s=aa3f71ed10a35981dc45011c5bcd3bc95223cbbb",
+    "addedAt": "2026-12-27T02:33:56.541Z",
     "processed": false,
     "triaged": false
   }
