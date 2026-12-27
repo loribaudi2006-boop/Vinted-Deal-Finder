@@ -1,20 +1,5 @@
 [
   {
-    "id": "11305576222",
-    "category": "Console",
-    "title": "Nintendo Switch Lite Gialla",
-    "price": 60,
-    "totalPrice": 63.7,
-    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11305576222-nintendo-switch-lite-gialla?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_00e80_PQvQmbQTaeY5HpKiM4kmQHmH/310x430/742823fb.webp?s=93be3d0b79f64bbabf84cf9c04ca0f818cd9c7a5",
-    "addedAt": "2026-12-23T19:32:37.621Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~16.3€, sotto soglia"
-  },
-  {
     "id": "11305761954",
     "category": "Console",
     "title": "Scatolo PlayStation 4 ps4",
@@ -13444,7 +13429,9 @@
     "url": "https://www.vinted.it/items/11336113692-playstation-4-spiele?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_017ea_RmCLrKn1febyLagHkiND8Exa/310x430/fc171ddb.webp?s=4d2948d917bfdb22770df05f1ba3ba84ea4c3562",
     "addedAt": "2026-12-27T19:28:15.148Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~6.55€, sotto soglia"
   }
 ]
