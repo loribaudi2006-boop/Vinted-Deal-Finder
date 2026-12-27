@@ -12213,5 +12213,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.3
+  },
+  {
+    "id": "11328276580",
+    "category": "Console",
+    "title": "Boîte collector The Legend of Zelda Switch 2",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11328276580-boite-collector-the-legend-of-zelda-switch-2?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0014b_r9n7pybSXdS39Gm1eSC2eADS/310x430/0dc6b619.webp?s=57245ad04a2806c7feecfe23bc0315b4d3dc91bb",
+    "addedAt": "2026-12-27T09:36:53.440Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-10€, sotto soglia"
   }
 ]
