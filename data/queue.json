@@ -12375,5 +12375,20 @@
     "geminiFault": "lievi graffi su schermo, manca stand di appoggio",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 79.4
+  },
+  {
+    "id": "11329102475",
+    "category": "Console",
+    "title": "Console de jeux vidéo Xbox one",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11329102475-console-de-jeux-video-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_021eb_sLPNBtbwLUKUyZ8MNtoXW586/310x430/fa389a8a.webp?s=07c85478efe524cc31d8f0bf4767ae1949ddb7ea",
+    "addedAt": "2026-12-27T10:47:13.113Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~21.8€, sotto soglia"
   }
 ]
