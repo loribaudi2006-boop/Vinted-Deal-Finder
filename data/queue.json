@@ -12201,5 +12201,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-2.3€, sotto soglia"
+  },
+  {
+    "id": "11328173913",
+    "category": "Console",
+    "title": "Nintendo Switch Boîte",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11328173913-nintendo-switch-boite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00a45_ewYtkyucvSpfF2tnG3mDuTB1/310x430/aa6d7d43.webp?s=d6eb8d4094c9bbd80c0ebf2e33c0f63af0b15e8f",
+    "addedAt": "2026-12-27T09:00:40.777Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-20.2€, sotto soglia"
+  },
+  {
+    "id": "11328243714",
+    "category": "Console",
+    "title": "Nintendo SWITCH doos",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11328243714-nintendo-switch-doos?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01f53_rDHZJGRjxj2vvtdPCDFms8bz/310x430/4dc3f8a0.webp?s=756213589fcce6ee925e2641aa89094b1a41739b",
+    "addedAt": "2026-12-27T09:06:52.791Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.05€, sotto soglia"
   }
 ]
