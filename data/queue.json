@@ -12250,7 +12250,10 @@
     "url": "https://www.vinted.it/items/11327678001-ps4-repair-parts?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_00826_KbKydyP8xcDqQvsGvYWzTads/310x430/974241b7.webp?s=4a250c643b4e64d8ee808b29c2310db845915e66",
     "addedAt": "2026-12-27T06:01:37.147Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
