@@ -1,20 +1,5 @@
 [
   {
-    "id": "11306813709",
-    "category": "Console",
-    "title": "Xbox Original Classic Non Funzionante – Per Riparazione o Ricambi",
-    "price": 35,
-    "totalPrice": 37.45,
-    "reason": "parola chiave: \"non funzionante\"",
-    "url": "https://www.vinted.it/items/11306813709-xbox-original-classic-non-funzionante-per-riparazione-o-ricambi?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_02567_L6Yr5qm9Tmqsfj6yTs5wKM4u/310x430/01e95d58.webp?s=7647218ade10ed77ebf974bb8135c6d640a66377",
-    "addedAt": "2026-12-23T23:20:27.427Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~25€, sotto soglia"
-  },
-  {
     "id": "11306952719",
     "category": "Console",
     "title": "Cerco Ps5",
@@ -13499,5 +13484,35 @@
     "geminiFault": "Problema interno dell'hard disk o della connessione video (si accende ma schermata nera), dovuto a spedizione.",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 31.55
+  },
+  {
+    "id": "11338826665",
+    "category": "Console",
+    "title": "PlayStation 4",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11338826665-playstation-4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_02132_tVfvgiq3Q99UPGHxavqZg4aA/310x430/39a149b1.webp?s=0eb991131bc644f143ff2da0f4b3d8e55a528459",
+    "addedAt": "2026-12-27T23:23:12.542Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~21.55€, sotto soglia"
+  },
+  {
+    "id": "11338822625",
+    "category": "Console",
+    "title": "Case vervanger zwart ps5",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11338822625-case-vervanger-zwart-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00ef7_RzYuQ1UeNV6osfcHaSEkH4BT/310x430/135e442e.webp?s=27eb9730ec1664a77d34e0d28064f6e72de9ac07",
+    "addedAt": "2026-12-27T23:23:12.542Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~13.8€, sotto soglia"
   }
 ]
