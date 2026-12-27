@@ -12191,5 +12191,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 31.3
+  },
+  {
+    "id": "11326609762",
+    "category": "Console",
+    "title": "Console Nintendo Wii bianca funzionante + cavi e telecomando (manca sensor bar)",
+    "price": 12,
+    "totalPrice": 13.3,
+    "reason": "parola chiave: \"manca\"",
+    "url": "https://www.vinted.it/items/11326609762-console-nintendo-wii-bianca-funzionante-cavi-e-telecomando-manca-sensor-bar?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00590_uoGmY2y3gJDZZ1mk8zQRhjZQ/310x430/2e205f07.webp?s=2ad35da6df5e011a58d1b93dfa35af58d8e8911a",
+    "addedAt": "2026-12-27T00:45:06.498Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25€, sotto soglia"
   }
 ]
