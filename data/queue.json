@@ -12202,8 +12202,11 @@
     "url": "https://www.vinted.it/items/11326737372-cover-ps5-slim?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_00abc_Kmw7Z2Dt2qTd323ghokGe4V5/310x430/111ae4bd.webp?s=5f8eae63b934d6c03a2990acfac8d3cb3b0c835b",
     "addedAt": "2026-12-27T01:14:04.623Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11326753740",
@@ -12215,6 +12218,35 @@
     "url": "https://www.vinted.it/items/11326753740-xbox-one-senza-controller?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_0003a_McusZgxeF7ndUnLUsoihc5wc/310x430/dc924acb.webp?s=641d2bedaaf9c44205013bbcab56b8151926eac3",
     "addedAt": "2026-12-27T01:18:12.908Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11326804127",
+    "category": "Console",
+    "title": "Boîte ps5 slim très bonne état",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "prezzo 95% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11326804127-boite-ps5-slim-tres-bonne-etat?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01e40_6oVgSnFNNVCvNLtLM4tzv4YQ/310x430/abb3454d.webp?s=1cb6b0545e9e709ec0633d469d8b5ac7ed0f2ce7",
+    "addedAt": "2026-12-27T01:47:11.742Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11326895616",
+    "category": "Console",
+    "title": "Ps4 normale",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11326895616-ps4-normale?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00474_6tbM7SGnkW8zVMem5rrAb7wX/310x430/25fda2ed.webp?s=cefa001e958794a2f22c03f17d08b25bc1503543",
+    "addedAt": "2026-12-27T01:49:16.796Z",
     "processed": false,
     "triaged": false
   }
