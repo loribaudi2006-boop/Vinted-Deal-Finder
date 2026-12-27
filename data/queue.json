@@ -13195,7 +13195,9 @@
     "url": "https://www.vinted.it/items/11334550973-jsaux-steam-deck-screen-protector-9h-tempered-glass-the-pac?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_01f00_iXWTTKLahbzFkVbDpKAxkkLf/310x430/7528fa34.webp?s=75d3706538d17e13f6aca0f9389a06fc4c8bd9f4",
     "addedAt": "2026-12-27T17:38:47.283Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~0€, sotto soglia"
   }
 ]
