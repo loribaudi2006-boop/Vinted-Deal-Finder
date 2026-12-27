@@ -1,21 +1,5 @@
 [
   {
-    "id": "11300794389",
-    "category": "Console",
-    "title": "Playstation PS4",
-    "price": 65,
-    "totalPrice": 68.95,
-    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11300794389-playstation-ps4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00c6b_up2naRXu3SPdFp8pi5wgzGdr/310x430/ab519068.webp?s=23ebaa022bb59c5e60945a2538ca8b9d37ee3467",
-    "addedAt": "2026-12-23T05:20:44.807Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11300815061",
     "category": "Console",
     "title": "Platine USB pour Console PS5 standard",
@@ -12271,5 +12255,31 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11327600709",
+    "category": "Console",
+    "title": "Play 2 non funzionante",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "parola chiave: \"non funzionante\"",
+    "url": "https://www.vinted.it/items/11327600709-play-2-non-funzionante?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_02533_ZzXNJR5BpM5iQMHhj8npEW7r/310x430/c56dcb52.webp?s=ac727a07204397d19fcde32dadf1477590e523ee",
+    "addedAt": "2026-12-27T05:22:35.213Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11327610244",
+    "category": "Console",
+    "title": "PlayStation 2 non funzionante 2 joystick rotti",
+    "price": 12,
+    "totalPrice": 13.3,
+    "reason": "parola chiave: \"non funzionante\"",
+    "url": "https://www.vinted.it/items/11327610244-playstation-2-non-funzionante-2-joystick-rotti?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0064a_gxcHue2U8kGYifCEH1TBikeb/310x430/3246d0de.webp?s=c9feae06d5ea3aa5f5e41b8e5e43a376a55c8a86",
+    "addedAt": "2026-12-27T05:28:45.013Z",
+    "processed": false,
+    "triaged": false
   }
 ]
