@@ -12266,7 +12266,9 @@
     "url": "https://www.vinted.it/items/11327778132-pad-ps4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_017e4_peMzkDsZFBjr1ijHgbz5Mwoh/310x430/f7273d4a.webp?s=e3937dec6f0b3ec28e3de50dd4db7d70664dc520",
     "addedAt": "2026-12-27T06:53:03.333Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-9.2€, sotto soglia"
   }
 ]
