@@ -12237,5 +12237,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-9.2€, sotto soglia"
+  },
+  {
+    "id": "11327898955",
+    "category": "Console",
+    "title": "Nintendo switch ricambi",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "prezzo 76% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11327898955-nintendo-switch-ricambi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01b23_XJnK4oTCZow2ubD4cPRFUfJd/310x430/6824d25d.webp?s=42495faa62b5cf288e228294c1f39274b6118d4d",
+    "addedAt": "2026-12-27T07:44:37.821Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15€, sotto soglia"
   }
 ]
