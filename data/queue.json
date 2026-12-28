@@ -13603,8 +13603,11 @@
     "url": "https://www.vinted.it/items/11339906679-nintendo-switch-lite?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_0215c_GbtrdwrBMr7Uck6sEGAfboZc/310x430/a2ac7133.webp?s=3dd78b6a50538e2d8731a08c7f956019e7fdc9a8",
     "addedAt": "2026-12-28T02:19:13.713Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11339914314",
@@ -13616,7 +13619,10 @@
     "url": "https://www.vinted.it/items/11339914314-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_02026_5seUy7B8E2YswjEcBLiEZ2g5/310x430/8a24331a.webp?s=9fc675222adf068b1be15e92541ff3f9f092f31b",
     "addedAt": "2026-12-28T02:21:17.686Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
