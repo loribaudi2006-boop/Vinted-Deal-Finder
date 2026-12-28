@@ -13539,8 +13539,11 @@
     "url": "https://www.vinted.it/items/11339521814-jogos-ps4-comando?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_01703_ZaqAEG8T3HfNNnHm8sW6MzSt/310x430/cab1c128.webp?s=a74844721e523a5e3ecbee851a9ffd7a51b32877",
     "addedAt": "2026-12-28T01:08:51.410Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11339624097",
@@ -13552,6 +13555,19 @@
     "url": "https://www.vinted.it/items/11339624097-xbox-one-completa-con-mando-y-juegos?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_0259e_g6LyBke47Qnacu4B5dxtPdqT/310x430/40a11a16.webp?s=ef993d06187a7a0eabbafbf3abd55f6ad7153786",
     "addedAt": "2026-12-28T01:27:27.966Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11339699880",
+    "category": "Console",
+    "title": "Vend Nintendo Switch Lite (bleu)",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11339699880-vend-nintendo-switch-lite-bleu?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00909_eWxy8rPBCRE3tbejonfk9iQU/310x430/27afce61.webp?s=a1c0a47054aa46dc6d7e815930716e1d4a486a2b",
+    "addedAt": "2026-12-28T01:39:52.715Z",
     "processed": false,
     "triaged": false
   }
