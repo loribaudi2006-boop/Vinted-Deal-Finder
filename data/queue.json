@@ -1,20 +1,5 @@
 [
   {
-    "id": "11311524247",
-    "category": "Console",
-    "title": "Nintendo Switch Joy Con Griff",
-    "price": 20,
-    "totalPrice": 21.7,
-    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11311524247-nintendo-switch-joy-con-griff?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_0055e_BF32u6dGgXYn217nGUtVfZ6e/310x430/c6b5e782.webp?s=6a661126ba7e33301e2d6631d77f3c24c967c594",
-    "addedAt": "2026-12-24T21:47:36.082Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-6.7€, sotto soglia"
-  },
-  {
     "id": "11311535433",
     "category": "Console",
     "title": "Playstation 4",
@@ -15339,7 +15324,9 @@
     "url": "https://www.vinted.it/items/11351001272-porte-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_002f5_FK48tx1HV1sDWerepRzKHwHk/310x430/a4b881bd.webp?s=3621e6d32bc9c57fd6ee459460e68d8f7e1ce020",
     "addedAt": "2026-12-28T21:39:40.643Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~7€, sotto soglia"
   }
 ]
