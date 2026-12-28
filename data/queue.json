@@ -1,20 +1,5 @@
 [
   {
-    "id": "11310975484",
-    "category": "Console",
-    "title": "Ps5 Digital Edition Ovp",
-    "price": 10,
-    "totalPrice": 11.2,
-    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11310975484-ps5-digital-edition-ovp?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_01d1b_ePUoduAhGQ2u4xWAhqe1GYi1/310x430/11dfd046.webp?s=d9adc087a7a5d8cf4e789c0363236dede99ec4ee",
-    "addedAt": "2026-12-24T19:16:23.410Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-0.2€, sotto soglia"
-  },
-  {
     "id": "11311025753",
     "category": "Console",
     "title": "Juego misterioso para Nintendo switch",
@@ -15022,5 +15007,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~26.3€, sotto soglia"
+  },
+  {
+    "id": "11349001744",
+    "category": "Console",
+    "title": "Lenkrad für die Switchkontroller",
+    "price": 6.5,
+    "totalPrice": 7.53,
+    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11349001744-lenkrad-fur-die-switchkontroller?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00c22_dz4L19gMirMaCmHg8yo29sj7/310x430/771ca291.webp?s=7440fb2052d2da231d77801d9af257117a95e728",
+    "addedAt": "2026-12-28T19:13:00.958Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~1.47€, sotto soglia"
+  },
+  {
+    "id": "11349022916",
+    "category": "Console",
+    "title": "Steam Deck Docking Station oficial Valve - Base dock",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 87% sotto il tipico per Steam Deck (~380€)",
+    "url": "https://www.vinted.it/items/11349022916-steam-deck-docking-station-oficial-valve-base-dock?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_000d7_rrD6SioVpD6ZuxFUgTKHULG2/310x430/ebf1188e.webp?s=239409118cff8950bcf1a022a82d99f8fcd7463e",
+    "addedAt": "2026-12-28T19:15:04.874Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15.8€, sotto soglia"
   }
 ]
