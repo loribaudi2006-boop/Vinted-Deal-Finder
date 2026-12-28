@@ -13603,5 +13603,20 @@
     "geminiFault": "le falta mando (mancante di controller)",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 68.76
+  },
+  {
+    "id": "11340902745",
+    "category": "Console",
+    "title": "Switch",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11340902745-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_011bc_Wmeua9f7QYMeQ6ypsFvv1HCA/310x430/e9a2fbb6.webp?s=0805e37c0c885f8f3768368974020505b91cce33",
+    "addedAt": "2026-12-28T07:35:40.254Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-3.45€, sotto soglia"
   }
 ]
