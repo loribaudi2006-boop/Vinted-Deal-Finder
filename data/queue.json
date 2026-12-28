@@ -13603,8 +13603,11 @@
     "url": "https://www.vinted.it/items/11340425149-ps4-con-mando-y-cables?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_02029_Zzpb1gSiiH2mg3EKQWpqMU3i/310x430/d5b507ed.webp?s=4dc739b28e5e2bfa1e97fdd21dd8ea239bf2fb8f",
     "addedAt": "2026-12-28T06:13:55.747Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11337730286",
