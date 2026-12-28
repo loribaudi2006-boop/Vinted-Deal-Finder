@@ -1,20 +1,5 @@
 [
   {
-    "id": "11309022938",
-    "category": "Console",
-    "title": "Sorteo Playstation 5 (Leer antes de comprar)",
-    "price": 2.5,
-    "totalPrice": 3.33,
-    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11309022938-sorteo-playstation-5-leer-antes-de-comprar?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00996_8pV4jgpjJvMe6UxWbuAQhgVo/310x430/f3f863a7.webp?s=2610717156d5154395bbf5100ec9d9c7194aacad",
-    "addedAt": "2026-12-24T12:22:17.652Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-3.33€, sotto soglia"
-  },
-  {
     "id": "11309093643",
     "category": "Console",
     "title": "Ps555",
@@ -14100,8 +14085,10 @@
     "url": "https://www.vinted.it/items/11340949671-ps4-con-difetto-video-controller-originale-cavi-e-2-giochi?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_000b4_CVpYuA8Yz8NDWecEXLFzNwzV/310x430/8bd31ca8.webp?s=86da12884502ba24876abf0680e7b57d6329a8fc",
     "addedAt": "2026-12-28T12:19:02.315Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~26.3€, sotto soglia"
   },
   {
     "id": "11343106114",
@@ -14113,7 +14100,45 @@
     "url": "https://www.vinted.it/items/11343106114-verkaufe-ps4-inkl-spiele?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_00c41_AfUdWre3MCej85XPufifMFvT/310x430/411d6e93.webp?s=428ed0740a26fb870e60b02af80119909553da93",
     "addedAt": "2026-12-28T12:19:02.315Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n1\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nVerkaufe PS4 inkl. Spiele\nGood·PlayStation·Uploaded 2 min ago\n\n€60.00\n\n€63.70\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\n2 min ago\nPS4 mit Spielen\nShipping\nfrom €10.25\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nmarlonfinn\n6\nLast seen 8 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n28\n\nTommy Hilfiger\n\nS · Good\n\n€25.00\n€26.95\nincl.\n3\n\nNike\n\nM · Very good\n\n€15.00\n€16.45\nincl.\n3\n\nadidas\n\nM · Very good\n\n€30.00\n€32.20\nincl.\n11\n\nadidas\n\nM · Very good\n\n€8.00\n€9.10\nincl.\n\nPC Spiele\n\nVery good\n\n€14.00\n€15.40\nincl.\n2\n\nCalvin Klein\n\nM · Very good\n\n€8.00\n€9.10\nincl.\n1\n\nCargo\n\nS · Very good\n\n€10.00\n€11.20\nincl.\n3\n\nCotton\n\nM / 38 / 10 · Very good\n\n€10.00\n€11.20\nincl.\n1\n\nUrban Classics\n\nS · Very good\n\n€20.00\n€21.70\nincl.\n\nBasic\n\nL · Very good\n\n€8.00\n€9.10\nincl.\n\nSnipes\n\nS · Very good\n\n€8.00\n€9.10\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 36.3
+  },
+  {
+    "id": "11343221786",
+    "category": "Console",
+    "title": "Scocca ps5 slim dx bassa",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 86% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11343221786-scocca-ps5-slim-dx-bassa?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01328_MJw7YfZBRjKb2HcRJg2TtYo4/310x430/eb08eb99.webp?s=93a73a12295ebcae911c6ef90d87af98d12daffe",
+    "addedAt": "2026-12-28T12:27:17.099Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-38.45€, sotto soglia"
+  },
+  {
+    "id": "11343207511",
+    "category": "Console",
+    "title": "Nintendo switch avec son équipement",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 99% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11343207511-nintendo-switch-avec-son-equipement?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_0077c_XhPZJBQP35HUa3bphfN14VC8/310x430/2261c226.webp?s=6f5ead9aa0260aa954e747ddeb0d35d38cd57ebf",
+    "addedAt": "2026-12-28T12:27:17.100Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\n+ 6\nElectronicsVideo games & consolesConsolesNintendo Consoles\nNintendo switch avec son équipement\nVery good·Nintendo·Uploaded 2 min ago\n\n€1.00\n\n€1.75\nincl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nVery good\nUploaded\n2 min ago\nNintendo switch qui fonctionne très bien.\nAttention ⚠️ ne pas acheter a 1€ propose votre offre\n\nSoyez raisonnable\n... more\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nayoubl793\n4\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 22 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": true,
+    "geminiRoughMargin": 128
   }
 ]
