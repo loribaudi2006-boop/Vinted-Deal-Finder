@@ -13493,5 +13493,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-0.3€, sotto soglia"
+  },
+  {
+    "id": "11339313621",
+    "category": "Console",
+    "title": "Notice ps5",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11339313621-notice-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_014c2_4mVocYUoB8Acz584ntbpaRE5/310x430/433917a1.webp?s=e12b3f92e7f9cc72d7a04f08ceccffce2b8c94bf",
+    "addedAt": "2026-12-28T00:33:40.327Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
   }
 ]
