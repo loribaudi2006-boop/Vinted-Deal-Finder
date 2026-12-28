@@ -15109,5 +15109,50 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~8.3€, sotto soglia"
+  },
+  {
+    "id": "11349683853",
+    "category": "Console",
+    "title": "griglietta per PS5",
+    "price": 3,
+    "totalPrice": 3.85,
+    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11349683853-griglietta-per-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01c16_KMNsFL4t3opWWBu6SxfPDSG1/310x430/de11ea8e.webp?s=0f8694b5fc97a99a57eff9587c1e29687690a901",
+    "addedAt": "2026-12-28T20:00:28.657Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~5€, sotto soglia"
+  },
+  {
+    "id": "11349729618",
+    "category": "Console",
+    "title": "Scatola Nintendo switch",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11349729618-scatola-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01e9e_SdeqHNkmUkjho42hEe7u2V5Z/310x430/d19072db.webp?s=65ccb3fda7c8711bc8cafa3f85beec4c37d1ac87",
+    "addedAt": "2026-12-28T20:04:36.140Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-8.45€, sotto soglia"
+  },
+  {
+    "id": "11349725873",
+    "category": "Console",
+    "title": "Xbox One",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "prezzo 55% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11349725873-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_0074e_U2H5yF1LAeMez1ik4XtKiwBx/310x430/c3ebbb27.webp?s=a0b659f7317c6ea4383c3763f30b451c601020bd",
+    "addedAt": "2026-12-28T20:04:36.140Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~22.05€, sotto soglia"
   }
 ]
