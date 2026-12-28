@@ -15094,5 +15094,20 @@
     "geminiFault": "Quelques traces d’utilisation sur la manette et sur la console",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 31.05
+  },
+  {
+    "id": "11349609895",
+    "category": "Console",
+    "title": "Console Xbox 360 Slim nera per ricambi con alimentatore e cavi",
+    "price": 20,
+    "totalPrice": 21.7,
+    "reason": "parola chiave: \"per ricambi\"",
+    "url": "https://www.vinted.it/items/11349609895-console-xbox-360-slim-nera-per-ricambi-con-alimentatore-e-cavi?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_026e2_SH273pSbApQp5kBfMeJa7VtX/310x430/50b62595.webp?s=9e2d17fa86b9aac8cf9a40450bcee92a38c152bc",
+    "addedAt": "2026-12-28T19:56:20.746Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~8.3€, sotto soglia"
   }
 ]
