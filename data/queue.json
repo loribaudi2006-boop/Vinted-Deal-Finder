@@ -13635,7 +13635,10 @@
     "url": "https://www.vinted.it/items/11340380599-nintendo-switch-bleu-rouge?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_0241b_XFpcX5k8vHjoZByZbFLmzXnd/310x430/724dfa4d.webp?s=e5db9bd1e477fa0815b8bfd0527e1db3fb4b183a",
     "addedAt": "2026-12-28T04:09:43.437Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
