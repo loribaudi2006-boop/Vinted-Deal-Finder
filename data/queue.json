@@ -13587,8 +13587,11 @@
     "url": "https://www.vinted.it/items/11339877290-ps4-da-testare?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_013e2_A2vZaE5HAi2WmpaaekD4dMYJ/310x430/c91f2238.webp?s=c0e619778a8919dd32800686e244cfeaf50555fd",
     "addedAt": "2026-12-28T02:13:01.363Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11339906679",
