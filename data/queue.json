@@ -13591,5 +13591,35 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11340834375",
+    "category": "Console",
+    "title": "Xbox one complete",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 60% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11340834375-xbox-one-complete?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0159b_8JLJzuW7JEyxAJ6kbTk2YjTe/310x430/cdd66705.webp?s=9b915d022e723a135ce5f462f0d0ff06ab7fecb1",
+    "addedAt": "2026-12-28T07:09:48.216Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~22.3€, sotto soglia"
+  },
+  {
+    "id": "11340856264",
+    "category": "Console",
+    "title": "Nintendo switch dockin station",
+    "price": 4,
+    "totalPrice": 4.9,
+    "reason": "prezzo 98% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11340856264-nintendo-switch-dockin-station?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_008ed_Qyr9yL3RihFgfPnRBtykipHb/310x430/13460eee.webp?s=1cbcfb9c440b5cd0adc10885eed0a57a412135d7",
+    "addedAt": "2026-12-28T07:18:04.695Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~15.1€, sotto soglia"
   }
 ]
