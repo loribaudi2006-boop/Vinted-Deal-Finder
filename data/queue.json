@@ -13618,5 +13618,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-3.45€, sotto soglia"
+  },
+  {
+    "id": "11339727848",
+    "category": "Console",
+    "title": "playstation 5",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11339727848-playstation-5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_001e4_1BEbhUZLUpKNgrGcYSLVnuWh/310x430/a05b3973.webp?s=de7e34b59bae3d4fd68136383919bda537b205ee",
+    "addedAt": "2026-12-28T07:38:46.242Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
   }
 ]
