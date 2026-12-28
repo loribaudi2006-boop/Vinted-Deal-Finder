@@ -13651,5 +13651,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-30€, sotto soglia"
+  },
+  {
+    "id": "11341847787",
+    "category": "Console",
+    "title": "Xbox one 1tb",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 60% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11341847787-xbox-one-1tb?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_01f4f_Dfto6u5zr947sgdbHn7uVZ4u/310x430/83994703.webp?s=2e2d2ddb1a3ad12708733b1e3a6e0db245bbc62d",
+    "addedAt": "2026-12-28T10:20:17.412Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25.3€, sotto soglia"
   }
 ]
