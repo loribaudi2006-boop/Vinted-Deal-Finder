@@ -1,53 +1,5 @@
 [
   {
-    "id": "11309534658",
-    "category": "Console",
-    "title": "Xbox one + giochi",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11309534658-xbox-one-giochi?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_00ef9_4Qi3ZtYnV2f47r4gn2B5SzM8/310x430/cf4a6057.webp?s=5f1404b55b30db67366b8e5da3937c9aa2f88a1d",
-    "addedAt": "2026-12-24T14:01:19.684Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~21.8€, sotto soglia"
-  },
-  {
-    "id": "11309532125",
-    "category": "Console",
-    "title": "PlayStation 2 Fat SCPH-30004 PAL non testata",
-    "price": 59,
-    "totalPrice": 62.65,
-    "reason": "parola chiave: \"non testata\"",
-    "url": "https://www.vinted.it/items/11309532125-playstation-2-fat-scph-30004-pal-non-testata?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_01995_z8REbhVWZKU89DriXuf3Hzer/310x430/beeba7e9.webp?s=cf84b16418fbc28bc7997ddfc36b5b7b614b0439",
-    "addedAt": "2026-12-24T14:01:19.684Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-5.65€, sotto soglia"
-  },
-  {
-    "id": "11309556050",
-    "category": "Console",
-    "title": "Xbox One s para reparar o piezas",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11309556050-xbox-one-s-para-reparar-o-piezas?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_00e71_YuM9yTS8t5tQffKJQLKGfAu1/310x430/57d8f7e5.webp?s=ebd597f673bb820bf7d7888ceb5fb130f312298c",
-    "addedAt": "2026-12-24T14:05:27.030Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesXbox Consoles\nXbox One s para reparar o piezas\nGood·Xbox·Uploaded 2 min ago\n\n€50.00\n\n€53.20\nincl. Vinted fee\nBrandXbox\nPlatform\nXbox One\nCondition\nGood\nUploaded\n2 min ago\nEnciende y da imagen con normalidad, pero se queda en la pantalla de solución de problemas con el error del sistema E102 00000C01 80070003\nShipping\nfrom €5.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nthebestjoke\n85\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 3 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "Errore di sistema E102 00000C01 80070003 nella schermata di risoluzione problemi",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 31.8
-  },
-  {
     "id": "11309593009",
     "category": "Console",
     "title": "Nintendo switch",
@@ -14430,7 +14382,12 @@
     "url": "https://www.vinted.it/items/11344384286-nintendo-switch-lite-con-pantalla-rota?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_006b6_YP1Vny8HP33VqoWcHuHNQdfd/310x430/d837044e.webp?s=e66937ceab5afda06e47d1976067b8a3b46a25a2",
     "addedAt": "2026-12-28T13:59:08.305Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nNintendo switch lite con pantalla rota\nGood·Nintendo·Uploaded 2 min ago\n\n€40.00\n\n€42.70\nincl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nGood\nUploaded\n2 min ago\nLa consola funciona lo único que tiene es la pantalla rota pero por lo demás todo bien\nShipping\nfrom €5.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\njesus12322q\n0\nLast seen 33 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n6\n\nTrapstar\n\nL · Very good\n\n€5.00\n€5.95\nincl.\n5\n\nPlayStation\n\nGood\n\n€50.00\n€53.20\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Pantalla rota, consola funciona",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 42.3
   }
 ]
