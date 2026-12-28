@@ -13555,8 +13555,11 @@
     "url": "https://www.vinted.it/items/11339624097-xbox-one-completa-con-mando-y-juegos?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_0259e_g6LyBke47Qnacu4B5dxtPdqT/310x430/40a11a16.webp?s=ef993d06187a7a0eabbafbf3abd55f6ad7153786",
     "addedAt": "2026-12-28T01:27:27.966Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11339699880",
