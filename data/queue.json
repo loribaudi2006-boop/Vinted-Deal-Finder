@@ -13571,6 +13571,22 @@
     "url": "https://www.vinted.it/items/11339699880-vend-nintendo-switch-lite-bleu?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_00909_eWxy8rPBCRE3tbejonfk9iQU/310x430/27afce61.webp?s=a1c0a47054aa46dc6d7e815930716e1d4a486a2b",
     "addedAt": "2026-12-28T01:39:52.715Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11339877290",
+    "category": "Console",
+    "title": "PS4 da testare",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11339877290-ps4-da-testare?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_013e2_A2vZaE5HAi2WmpaaekD4dMYJ/310x430/c91f2238.webp?s=c0e619778a8919dd32800686e244cfeaf50555fd",
+    "addedAt": "2026-12-28T02:13:01.363Z",
     "processed": false,
     "triaged": false
   }
