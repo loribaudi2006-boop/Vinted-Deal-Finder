@@ -13589,5 +13589,31 @@
     "addedAt": "2026-12-28T02:13:01.363Z",
     "processed": false,
     "triaged": false
+  },
+  {
+    "id": "11339906679",
+    "category": "Console",
+    "title": "Nintendo switch lite",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 79% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11339906679-nintendo-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0215c_GbtrdwrBMr7Uck6sEGAfboZc/310x430/a2ac7133.webp?s=3dd78b6a50538e2d8731a08c7f956019e7fdc9a8",
+    "addedAt": "2026-12-28T02:19:13.713Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11339914314",
+    "category": "Console",
+    "title": "Nintendo switch",
+    "price": 66,
+    "totalPrice": 70,
+    "reason": "prezzo 65% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11339914314-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_02026_5seUy7B8E2YswjEcBLiEZ2g5/310x430/8a24331a.webp?s=9fc675222adf068b1be15e92541ff3f9f092f31b",
+    "addedAt": "2026-12-28T02:21:17.686Z",
+    "processed": false,
+    "triaged": false
   }
 ]
