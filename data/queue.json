@@ -15358,5 +15358,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~3.05€, sotto soglia"
+  },
+  {
+    "id": "11352034229",
+    "category": "Console",
+    "title": "Boite Nintendo Switch Oled Vide",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 96% sotto il tipico per Switch OLED (~260€)",
+    "url": "https://www.vinted.it/items/11352034229-boite-nintendo-switch-oled-vide?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01a27_kYtXV7EtDZWe5Qa2jwvQENQ7/310x430/7d574a51.webp?s=04de0e2fccc510450d29c1035d5af71b765ae651",
+    "addedAt": "2026-12-28T23:23:42.620Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.8€, sotto soglia"
+  },
+  {
+    "id": "11352056992",
+    "category": "Console",
+    "title": "Xbox one attention regarder bien la description",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11352056992-xbox-one-attention-regarder-bien-la-description?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_0225b_icw3VaGDTtouHWyeMmHizFmB/310x430/d0a47737.webp?s=fe9aeb05352d1aedf29158230b96feeeb40b60e6",
+    "addedAt": "2026-12-28T23:27:50.626Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~21.8€, sotto soglia"
   }
 ]
