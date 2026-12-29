@@ -16293,8 +16293,10 @@
     "url": "https://www.vinted.it/items/11361861396-cerco-ps4-slim-o-ps4-pro?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_01451_cccWhQnrHatNxhftkKxVKrA1/310x430/d8e295c8.webp?s=9516fea587511ce2b7c37aee5523d48f1395d9e5",
     "addedAt": "2026-12-29T18:23:55.069Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   },
   {
     "id": "11361832683",
@@ -16306,7 +16308,9 @@
     "url": "https://www.vinted.it/items/11361832683-nintendo-switch-2-empty-box-only-good-condition?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00add_rwkBWPTGMaknVoRUDxKunA9w/310x430/61c14286.webp?s=cb1240288c0438a5434dc013f912cfcf734a2e99",
     "addedAt": "2026-12-29T18:23:55.069Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-11.2€, sotto soglia"
   }
 ]
