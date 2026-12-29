@@ -15606,5 +15606,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 31.8
+  },
+  {
+    "id": "11354507284",
+    "category": "Console",
+    "title": "Sony PlayStation 4 PS4 Fat CUH-1216A 500 Gb Solo Consola No Probada",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11354507284-sony-playstation-4-ps4-fat-cuh-1216a-500-gb-solo-consola-no-probada?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00341_GrDwF6jQFwnJGeAuz1GeVuUy/310x430/62d05b98.webp?s=749230b236e50e7f542badca40989b14fbeff522",
+    "addedAt": "2026-12-29T08:28:10.709Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~26.3€, sotto soglia"
   }
 ]
