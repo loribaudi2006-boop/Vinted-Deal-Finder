@@ -15570,7 +15570,10 @@
     "url": "https://www.vinted.it/items/11353907616-xbox-series-x-xbox-one?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00880_ddU1e8dCXoqLQgwpy9N511hr/310x430/f5270ff5.webp?s=ecc6ec51e4d28629d2bdc1e19807e7861cb917f5",
     "addedAt": "2026-12-29T05:11:03.445Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
