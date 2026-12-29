@@ -1,20 +1,5 @@
 [
   {
-    "id": "11313655412",
-    "category": "Console",
-    "title": "Vendre ps4",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11313655412-vendre-ps4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_002a4_7acKXKuzfphuaHWoiDVrJN5M/310x430/0a2a6789.webp?s=f61e5df08b92716a626db6d69e9538683d4951ae",
-    "addedAt": "2026-12-25T13:06:02.784Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~21.8€, sotto soglia"
-  },
-  {
     "id": "11313709658",
     "category": "Console",
     "title": "Nintendo switch avec un jeux",
@@ -15864,7 +15849,24 @@
     "url": "https://www.vinted.it/items/11357173456-xbox-one-s-all-digital-edition-scocca?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_003db_yGRUwuqLrwBWeMBt5fqVo1gL/310x430/558946ed.webp?s=6026569b686599378f9d86d01ae38de6ed57059b",
     "addedAt": "2026-12-29T13:00:50.568Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~4€, sotto soglia"
+  },
+  {
+    "id": "11357253837",
+    "category": "Console",
+    "title": "1 Controller Xbox One Fat",
+    "price": 12.5,
+    "totalPrice": 13.83,
+    "reason": "prezzo 88% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11357253837-1-controller-xbox-one-fat?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00914_waduxb8dhTgppcwp5bJ14Kx4/310x430/112896e6.webp?s=189ce568441df7f22af9f9f15a021da25ddbedb6",
+    "addedAt": "2026-12-29T13:07:02.647Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
