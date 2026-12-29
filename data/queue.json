@@ -1,20 +1,5 @@
 [
   {
-    "id": "11315828458",
-    "category": "Console",
-    "title": "Titre : PS4 Sony PlayStation 4 – Très bon état – Console seule",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 62% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11315828458-titre-ps4-sony-playstation-4-tres-bon-etat-console-seule?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_01445_jgH1wpYBhVkxHF8sEAThJDiT/310x430/5dc3a94f.webp?s=ec43c3280b8d43c166e16e092963d8fc2ef8044f",
-    "addedAt": "2026-12-25T19:34:47.557Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~21.8€, sotto soglia"
-  },
-  {
     "id": "11315900942",
     "category": "Console",
     "title": "Nintendo Switch + Joy-Con originales + Dock + Cargador + Funda",
@@ -16327,5 +16312,35 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.3
+  },
+  {
+    "id": "11362916306",
+    "category": "Console",
+    "title": "Nintendo switch beschermhoes met FIFA 23",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11362916306-nintendo-switch-beschermhoes-met-fifa-23?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_003d3_hFVw7vA2U7oZGN1yTimJBovX/310x430/016b0b8c.webp?s=2e1973953610f73621203ef9411efb844d327438",
+    "addedAt": "2026-12-29T19:37:57.023Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2.45€, sotto soglia"
+  },
+  {
+    "id": "11362990171",
+    "category": "Console",
+    "title": "Caja vacia Nintendo Switch Lite",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11362990171-caja-vacia-nintendo-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00e63_LFrRWvzSz8NCzC6XzNu8QWBK/310x430/b2696e00.webp?s=7daa99c562295c5c35bbda452422391854a59ef8",
+    "addedAt": "2026-12-29T19:42:03.879Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
   }
 ]
