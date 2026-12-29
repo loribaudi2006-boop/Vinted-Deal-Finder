@@ -16276,5 +16276,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-1.75€, sotto soglia"
+  },
+  {
+    "id": "11365747261",
+    "category": "Console",
+    "title": "Ps5 Karton",
+    "price": 3.99,
+    "totalPrice": 4.89,
+    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11365747261-ps5-karton?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_00bc5_iyUcAPLYhVR3r3XqGhftHzh5/310x430/3deac3cd.webp?s=56ceff819c6c4db4c0ab9e2f69f5ed17c2fdbb1c",
+    "addedAt": "2026-12-29T23:43:04.268Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~14.11€, sotto soglia"
+  },
+  {
+    "id": "11365790486",
+    "category": "Console",
+    "title": "Estuche Nintendo Switch Oled",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 96% sotto il tipico per Switch OLED (~260€)",
+    "url": "https://www.vinted.it/items/11365790486-estuche-nintendo-switch-oled?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_00bfa_YpxFrustAxjmwAxF5YvBHuUE/310x430/63dfeae1.webp?s=8d6fadea6bea1b7ecc1c98e258f9e066f274112e",
+    "addedAt": "2026-12-29T23:49:19.972Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~2€, sotto soglia"
   }
 ]
