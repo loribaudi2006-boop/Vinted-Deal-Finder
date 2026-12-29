@@ -15598,13 +15598,15 @@
     "url": "https://www.vinted.it/items/11353040268-ps5-bonne-etats?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_00a62_sTNsmDU7b5Amwv4ncALtVY2s/310x430/2b88f034.webp?s=9944c02a209baf5edbb6a3adbd9b6046ec2e2a5b",
     "addedAt": "2026-12-29T01:54:49.075Z",
-    "processed": false,
+    "processed": true,
     "triaged": true,
     "triageResult": "promising",
     "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\n2\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPS5 bonne états\nNew with tags·PlayStation·Uploaded 3 min ago\n\n€15.00\n\n€16.45\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 5\nCondition\nNew with tags\nUploaded\n3 min ago\nPS5 15 €\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nmarvine5991\n34\nLast seen 26 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n\nPlayStation\n\nNew with tags\n\n€68.00\n€72.10\nincl.\n2\n\nPlayStation\n\nNew with tags\n\n€1150.00\n€1208.20\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€690.00\n€725.20\nincl.\n2\n\nPlayStation\n\nNew with tags\n\n€850.00\n€893.20\nincl.\n2\n\nPlayStation\n\nNew with tags\n\n€850.00\n€893.20\nincl.\n2\n\nPlayStation\n\nNew with tags\n\n€700.00\n€735.70\nincl.\n\nPlayStation\n\nNew with tags\n\n€850.00\n€893.20\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€700.00\n€735.70\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€800.00\n€840.70\nincl.\n3\n\nPlayStation\n\nNew with tags\n\n€700.00\n€735.70\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€880.00\n€924.70\nincl.\n7\n\nPlayStation\n\nNew with tags\n\n€55.00\n€58.45\nincl.\n6\n\nPlayStation\n\nNew with tags\n\n€590.00\n€620.20\nincl.\n3\n\nPlayStation\n\nNew with tags\n\n€600.00\n€630.70\nincl.\n\nPlayStation\n\nNew with tags\n\n€865.00\n€908.95\nincl.\n\nPlayStation\n\nNew with tags\n\n€900.00\n€945.70\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€700.00\n€735.70\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€910.00\n€956.20\nincl.\n31\n\nPlayStation\n\nNew with tags\n\n€450.00\n€473.20\nincl.\n\nPlayStation\n\nNew with tags\n\n€750.00\n€788.20\nincl.\n\nPlayStation\n\nNew with tags\n\n€900.00\n€945.70\nincl.\n2\n\nPlayStation\n\nNew with tags\n\n€700.00\n€735.70\nincl.\n3\n\nPlayStation\n\nNew with tags\n\n€775.00\n€814.45\nincl.\n1\n\nPlayStation\n\nNew with tags\n\n€795.00\n€835.45\nincl.\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide",
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
-    "geminiRoughMargin": 300
+    "geminiRoughMargin": 300,
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11353063344",
@@ -15616,7 +15618,10 @@
     "url": "https://www.vinted.it/items/11353063344-ps5-bonne-etats?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_00a62_sTNsmDU7b5Amwv4ncALtVY2s/310x430/2b88f034.webp?s=9944c02a209baf5edbb6a3adbd9b6046ec2e2a5b",
     "addedAt": "2026-12-29T01:58:57.263Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
