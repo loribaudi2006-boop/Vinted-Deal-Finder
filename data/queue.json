@@ -16192,5 +16192,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~21.05€, sotto soglia"
+  },
+  {
+    "id": "11365268056",
+    "category": "Console",
+    "title": "Support de jeux Nintendo Switch 2 – 12 emplacements",
+    "price": 17.9,
+    "totalPrice": 19.5,
+    "reason": "prezzo 91% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11365268056-support-de-jeux-nintendo-switch-2-12-emplacements?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_02258_XfKUe3vfWCBSPx8p3wvmf5a5/310x430/219471df.webp?s=87fc03cbf05c167ec5e26614bdd2e97352a2ef8b",
+    "addedAt": "2026-12-29T22:47:26.473Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-4.5€, sotto soglia"
   }
 ]
