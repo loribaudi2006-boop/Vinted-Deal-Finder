@@ -1,20 +1,5 @@
 [
   {
-    "id": "11311980888",
-    "category": "Console",
-    "title": "goldhen ps4 & ps5  installation est chargement de jeux",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11311980888-goldhen-ps4-ps5-installation-est-chargement-de-jeux?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00f58_eQHPPonZLMvgpbc8EMyqozV8/310x430/9eb7df03.webp?s=8900b63208fc9a82360a932d0a7875222dba6d4f",
-    "addedAt": "2026-12-25T00:53:34.345Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-2€, sotto soglia"
-  },
-  {
     "id": "11312089063",
     "category": "Console",
     "title": "Placa Frontal PS5 Gris",
@@ -15454,5 +15439,18 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 33.15
+  },
+  {
+    "id": "11352715161",
+    "category": "Console",
+    "title": "PlayStation 4 jet",
+    "price": 63,
+    "totalPrice": 66.85,
+    "reason": "prezzo 52% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11352715161-playstation-4-jet?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0127d_WL33neLkLSHNiw1JRTKQQTyr/310x430/d7881841.webp?s=b61afde4f7e3da600ce3b3c867a219be3f8dda8c",
+    "addedAt": "2026-12-29T01:01:01.646Z",
+    "processed": false,
+    "triaged": false
   }
 ]
