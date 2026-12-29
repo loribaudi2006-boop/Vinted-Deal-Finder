@@ -1,35 +1,5 @@
 [
   {
-    "id": "11316294415",
-    "category": "Console",
-    "title": "Fc27 ps5",
-    "price": 47,
-    "totalPrice": 50.05,
-    "reason": "prezzo 88% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11316294415-fc27-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_01d3f_FVD2vG9BVhLhyKFbPMWh66cj/310x430/80872964.webp?s=bfcb98f38be087a7fd9fc069d553fc75330c28bf",
-    "addedAt": "2026-12-25T20:50:59.000Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-5€, sotto soglia"
-  },
-  {
-    "id": "11316310919",
-    "category": "Console",
-    "title": "Coppia Joy-Con Nintendo Switch viola/giallo + base ricarica per 4",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "prezzo 71% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11316310919-coppia-joy-con-nintendo-switch-violagiallo-base-ricarica-per-4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_01bff_hC3GUErRJVY4tipbjJZwxF8T/310x430/17aa37fb.webp?s=33a43887586387a50ef43141415fc14924192a8b",
-    "addedAt": "2026-12-25T20:53:02.424Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-18.45€, sotto soglia"
-  },
-  {
     "id": "11316345752",
     "category": "Console",
     "title": "Switch Case Naruto Shippuden",
@@ -16312,5 +16282,18 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11363994736",
+    "category": "Console",
+    "title": "Pack accesorios originales Nintendo Switch (Grip + 2 correas) - Nuevos",
+    "price": 19,
+    "totalPrice": 20.65,
+    "reason": "prezzo 90% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11363994736-pack-accesorios-originales-nintendo-switch-grip-2-correas-nuevos?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_013fa_YLT4Y1KTwVjxbiHrsofRcMJQ/310x430/59b8849f.webp?s=6efd48dc05942714cafc1a5a1e1093667f4ac553",
+    "addedAt": "2026-12-29T20:54:18.024Z",
+    "processed": false,
+    "triaged": false
   }
 ]
