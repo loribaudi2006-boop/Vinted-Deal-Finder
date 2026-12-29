@@ -15570,8 +15570,11 @@
     "url": "https://www.vinted.it/items/11354113982-mannette-ps4?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_026c3_f99tByesG6vc7qfxpPXzNPBV/310x430/e4e6369d.webp?s=d291e14cbb845a17473c68e8ba686394e7c1bf2f",
     "addedAt": "2026-12-29T06:25:44.972Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11350440125",
@@ -15583,7 +15586,10 @@
     "url": "https://www.vinted.it/items/11350440125-xbox-series-s?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_021e0_PecnqtHzsCSmmYmXoUPUdL8w/310x430/d6a2e955.webp?s=a81c50c9789bcf7e085d1a9a80892d1063cf6f58",
     "addedAt": "2026-12-29T06:25:44.972Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
