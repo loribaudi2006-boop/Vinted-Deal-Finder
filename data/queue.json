@@ -1,20 +1,5 @@
 [
   {
-    "id": "11312666262",
-    "category": "Console",
-    "title": "Nintendo switch ricambi no console",
-    "price": 49,
-    "totalPrice": 52.15,
-    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11312666262-nintendo-switch-ricambi-no-console?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_006ba_sucJVxJhQ3qg5GakbzW4yUv8/310x430/42daad9c.webp?s=2c3b4e493b5ca2ad3479c13c4bc221bd99038a9a",
-    "addedAt": "2026-12-25T09:20:49.620Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~7.85€, sotto soglia"
-  },
-  {
     "id": "11312711544",
     "category": "Console",
     "title": "PlayStation 4 slim",
@@ -15627,5 +15612,20 @@
     "geminiFault": "La console ne fonctionne pas, ne s'allume pas du tout, vendue pour pièce, aucun chargeur fourni",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 32.3
+  },
+  {
+    "id": "11354812294",
+    "category": "Console",
+    "title": "Xbox one 500 GB *leggere descrizione*",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 60% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11354812294-xbox-one-500-gb-leggere-descrizione?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01fb5_mDrGgjtvh9QsHfrywYnZcy6X/310x430/17179b52.webp?s=5873793331fb54166764684db0902118dc936f50",
+    "addedAt": "2026-12-29T09:26:16.703Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~17.3€, sotto soglia"
   }
 ]
