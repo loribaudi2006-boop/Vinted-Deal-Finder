@@ -16655,5 +16655,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~-2.45€, sotto soglia"
+  },
+  {
+    "id": "11378732017",
+    "category": "Console",
+    "title": "Négociable Ps4 ne démarre pu+manette",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11378732017-negociable-ps4-ne-demarre-pumanette?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01aa7_vFFnUzKFzwXMJDNYZJAr2S4V/310x430/82fda58d.webp?s=c9e900d936d3f342ba9d9b9195927a2df94afbf3",
+    "addedAt": "2026-12-30T23:30:55.687Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~16.55€, sotto soglia"
   }
 ]
