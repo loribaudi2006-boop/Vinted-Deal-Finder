@@ -16472,5 +16472,35 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.3
+  },
+  {
+    "id": "11377851952",
+    "category": "Console",
+    "title": "Caja Nintendo Switch 2",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11377851952-caja-nintendo-switch-2?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_004c6_hNifDaZ7Fd55P5oJjP8gzeWd/310x430/413dddbe.webp?s=111b84be3b71eacd0991ac35c88f99da11e880f3",
+    "addedAt": "2026-12-30T21:53:34.274Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-6€, sotto soglia"
+  },
+  {
+    "id": "11376176903",
+    "category": "Console",
+    "title": "Doc originale Nintendo switch oled bianco modello HEG -007 con porta lan",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 85% sotto il tipico per Switch OLED (~260€)",
+    "url": "https://www.vinted.it/items/11376176903-doc-originale-nintendo-switch-oled-bianco-modello-heg-007-con-porta-lan?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01351_fHxQoMmiKx3t6cVS6yh5wdzk/310x430/5a396144.webp?s=d57511468456fe7cb06c1e7b33885563e7a75e22",
+    "addedAt": "2026-12-30T21:53:34.275Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~10.3€, sotto soglia"
   }
 ]
