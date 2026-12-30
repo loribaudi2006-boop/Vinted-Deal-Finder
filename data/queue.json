@@ -16344,7 +16344,10 @@
     "url": "https://www.vinted.it/items/11366672448-nintendo-switch-1-cable?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_02567_puc6dFhCNiDTgv7WJfXAR9Hk/310x430/7e126921.webp?s=fddc449810804b1d686661515d83e7d63a8fe818",
     "addedAt": "2026-12-30T02:08:02.450Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
