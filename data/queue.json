@@ -16511,5 +16511,53 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~26.8€, sotto soglia"
+  },
+  {
+    "id": "11376437164",
+    "category": "Console",
+    "title": "Xbox one",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 60% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11376437164-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01ceb_R4jYqBUrJryyNAF1cKR6K8Q3/310x430/17aa46a2.webp?s=ec83d165bba8a83a8358c13325690ec266e6efd2",
+    "addedAt": "2026-12-30T19:59:29.443Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~27.3€, sotto soglia"
+  },
+  {
+    "id": "11376436883",
+    "category": "Console",
+    "title": "Ps4 slim",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11376436883-ps4-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00bd5_gdhWVKQ6aFrhhgxkWCXrJUmq/310x430/3f25e9f3.webp?s=c63d45f16f5c830fdee2c80a3cf4c833b27e8354",
+    "addedAt": "2026-12-30T19:59:29.443Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPs4 slim\nVery good·PlayStation·Uploaded a minute ago\n\n€60.00\n\n€63.70\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nVery good\nUploaded\na minute ago\nPs4 slim avec cents câble de très bonne état\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nmarwan212k\n4\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 15 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n1\n\nPlayStation\n\nVery good\n\n€180.00\n€189.70\nincl.\n1\n\nAcer Aspire 1\n\nNew without tags\n\n€50.00\n€53.20\nincl.\n\nMomi\n\nNewborns / 44 cm · New without tags\n\n€45.00\n€47.95\nincl.\n\nJeux ps4\n\nVery good\n\n€15.00\n€16.45\nincl.\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nDigital Services Act\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States\nWe may allow third-party partners to collect data about your device and your activity on our website and use this data for the following purposes: providing personalized ads and content, conducting ad and content measurement, collecting audience insights, and product development. Click “I Accept” if you agree to the sharing of your data with these t",
+    "geminiFault": "senza cavi (o cavi mancanti/da verificare in base alla traduzione dal francese 'sans câble')",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 46.3
+  },
+  {
+    "id": "11376233708",
+    "category": "Console",
+    "title": "Sony PlayStation 4 – 500 GB – mit defektem Laufwerk",
+    "price": 55,
+    "totalPrice": 58.45,
+    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11376233708-sony-playstation-4-500-gb-mit-defektem-laufwerk?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_00cee_yScmHcLm3KLyTNrEfsk9dXDt/310x430/3c2baa9b.webp?s=ecdcb391a8b27e5672f847de0382eb2993f01332",
+    "addedAt": "2026-12-30T20:01:33.940Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~11.55€, sotto soglia"
   }
 ]
