@@ -16333,5 +16333,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11366987726",
+    "category": "Console",
+    "title": "Xbox one s",
+    "price": 35,
+    "totalPrice": 37.45,
+    "reason": "prezzo 65% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11366987726-xbox-one-s?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_012ec_Nrju2a4XX5FUpZNBbBoeLT7U/310x430/b9bcf861.webp?s=8cf49ea57ce55755f7d318fa7c6d1f41c0a6176a",
+    "addedAt": "2026-12-30T03:05:58.034Z",
+    "processed": false,
+    "triaged": false
   }
 ]
