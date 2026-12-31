@@ -1,20 +1,5 @@
 [
   {
-    "id": "11335638189",
-    "category": "Console",
-    "title": "Digiblast non funzionante+gioco",
-    "price": 5,
-    "totalPrice": 5.95,
-    "reason": "parola chiave: \"non funzionante\"",
-    "url": "https://www.vinted.it/items/11335638189-digiblast-non-funzionantegioco?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_013a9_XZxiRwCC6YjaAZkv9MneoTmf/310x430/59c89d58.webp?s=3e265a9269fae044d51c1016d153ff0ebb1bda4c",
-    "addedAt": "2026-12-27T18:55:12.707Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~14.05€, sotto soglia"
-  },
-  {
     "id": "11335829083",
     "category": "Console",
     "title": "PlayStation 5 acessório",
@@ -15423,5 +15408,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 345.25
+  },
+  {
+    "id": "11386565723",
+    "category": "Console",
+    "title": "Caja Nintendo switch",
+    "price": 6,
+    "totalPrice": 7,
+    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11386565723-caja-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_006a4_QqeSQKz7N2vxCDMwhfi46jSd/310x430/9d009f02.webp?s=771849addee920e104e5b2bf8de07b84cab46da7",
+    "addedAt": "2026-12-31T18:57:42.780Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~8€, sotto soglia"
   }
 ]
