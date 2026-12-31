@@ -16505,8 +16505,11 @@
     "url": "https://www.vinted.it/items/11380076501-switch-avec-manette-zelda-violette?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_01b6a_utXbJsoCLzibrTfbDQXDsoba/310x430/26d92d74.webp?s=1d5d78ce92256076606455ae06399632b81740be",
     "addedAt": "2026-12-31T03:27:43.372Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11380124696",
