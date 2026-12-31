@@ -1,20 +1,5 @@
 [
   {
-    "id": "11329944424",
-    "category": "Console",
-    "title": "Supporti per Nintendo Switch",
-    "price": 10,
-    "totalPrice": 11.2,
-    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11329944424-supporti-per-nintendo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_01dd7_ELA5GLaXFyAs1JUkeYU8mt5F/310x430/ba9f15d2.webp?s=ad1982a9b86a50c181ce6fa0c61bf6197b1ae5ac",
-    "addedAt": "2026-12-27T12:06:03.539Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~3.8€, sotto soglia"
-  },
-  {
     "id": "11330071967",
     "category": "Console",
     "title": "Sony Ps4 Fat",
@@ -16304,5 +16289,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~15.3€, sotto soglia"
+  },
+  {
+    "id": "11382394013",
+    "category": "Console",
+    "title": "Nintendo switch",
+    "price": 10,
+    "totalPrice": 11.2,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11382394013-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_01fc3_8G2VP6PwqvGPtF1TGVWwqsQ4/310x430/3ba113aa.webp?s=9f56dc73a0676147c779d6eb4b49b8ee5bfc48c3",
+    "addedAt": "2026-12-31T12:10:42.521Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~1.8€, sotto soglia"
   }
 ]
