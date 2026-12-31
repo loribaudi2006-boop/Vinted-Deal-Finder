@@ -16521,6 +16521,22 @@
     "url": "https://www.vinted.it/items/11380124696-switch-avec-manette-zelda-violette?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_01b6a_utXbJsoCLzibrTfbDQXDsoba/310x430/26d92d74.webp?s=1d5d78ce92256076606455ae06399632b81740be",
     "addedAt": "2026-12-31T03:38:00.220Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11380242107",
+    "category": "Console",
+    "title": "Ps4 negociável",
+    "price": 59,
+    "totalPrice": 62.65,
+    "reason": "prezzo 55% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11380242107-ps4-negociavel?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00c0e_LuEQcmsWTT17MGzHnrHYdc2q/310x430/3fa20960.webp?s=8cd4c3a244d449badb5110ca029697a40cc2607e",
+    "addedAt": "2026-12-31T04:08:52.130Z",
     "processed": false,
     "triaged": false
   }
