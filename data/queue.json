@@ -1,35 +1,5 @@
 [
   {
-    "id": "11338826665",
-    "category": "Console",
-    "title": "PlayStation 4",
-    "price": 55,
-    "totalPrice": 58.45,
-    "reason": "prezzo 58% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11338826665-playstation-4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_02132_tVfvgiq3Q99UPGHxavqZg4aA/310x430/39a149b1.webp?s=0eb991131bc644f143ff2da0f4b3d8e55a528459",
-    "addedAt": "2026-12-27T23:23:12.542Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~21.55€, sotto soglia"
-  },
-  {
-    "id": "11338822625",
-    "category": "Console",
-    "title": "Case vervanger zwart ps5",
-    "price": 10,
-    "totalPrice": 11.2,
-    "reason": "prezzo 97% sotto il tipico per PS5 (~380€)",
-    "url": "https://www.vinted.it/items/11338822625-case-vervanger-zwart-ps5?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00ef7_RzYuQ1UeNV6osfcHaSEkH4BT/310x430/135e442e.webp?s=27eb9730ec1664a77d34e0d28064f6e72de9ac07",
-    "addedAt": "2026-12-27T23:23:12.542Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~13.8€, sotto soglia"
-  },
-  {
     "id": "11337615475",
     "category": "Console",
     "title": "Cerco una PS5",
@@ -15156,5 +15126,23 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 46.8
+  },
+  {
+    "id": "11388253378",
+    "category": "Console",
+    "title": "PS5 avec lecteur de disque + manette DualSense",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 87% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11388253378-ps5-avec-lecteur-de-disque-manette-dualsense?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00241_AbHEVRFKE392CwYqYTbyTRxV/310x430/7d1b1964.webp?s=2f8c6d82d607534141b3305b48548f0d2900c865",
+    "addedAt": "2026-12-31T23:20:11.288Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "ntent\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\n+ 1\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPS5 avec lecteur de disque + manette DualSense\nGood·PlayStation·Uploaded a minute ago\n\n€50.00\n\n€53.20\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 5\nCondition\nGood\nUploaded\na minute ago\nNE PAS ACHETER !!\nProposer moi un prix raisonnable\n\nPS5 version lecteur de disque, utilisée environ 3 ans. Elle fonctionne très bien, ne freeze pas et n'est pas abîmée (légères traces d'usage).\nLa manette a été utilisé environ 4 mois et a un léger drift sur le joystick gauche mais en augmentant la zone morte il disparaît. Il y a aussi une petite tache à l'arrière de la manette (voir photo 5) Tout le reste fonctionne parfaitement.\nVendue avec le socle, le câble d'alimentation et le câble HDMI. Câble de la manette non fourni.\n... more\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\ndams14271\n0\nLast seen 2 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nDigital Services Act\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Manette con leggero drift sullo stick sinistro e piccola macchia sul retro",
+    "geminiBaitPriceSuspected": true,
+    "geminiRoughMargin": 250
   }
 ]
