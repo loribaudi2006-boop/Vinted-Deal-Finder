@@ -16624,7 +16624,9 @@
     "url": "https://www.vinted.it/items/11381182939-xbox-one-500gb-controller?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_02485_UfZAujraNR7Rn2oGWPCt5Lxs/310x430/7a01e53c.webp?s=a1a072e4e5695bbf003c96e2e7d2650f81512d4f",
     "addedAt": "2026-12-31T09:13:24.397Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~16.8€, sotto soglia"
   }
 ]
