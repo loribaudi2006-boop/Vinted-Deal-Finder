@@ -1,20 +1,5 @@
 [
   {
-    "id": "11328858951",
-    "category": "Console",
-    "title": "Lot accessoire switch",
-    "price": 20,
-    "totalPrice": 21.7,
-    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11328858951-lot-accessoire-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/01_00fcf_YHsWppkcKR91G2FgaSxawxT6/310x430/48aba4c8.webp?s=948444ad24ce370c81ea8d6bc83d335bfc19143f",
-    "addedAt": "2026-12-27T10:24:25.979Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~8.3€, sotto soglia"
-  },
-  {
     "id": "11328961806",
     "category": "Console",
     "title": "Nintendo switch 1 modello standard solo console",
@@ -16466,5 +16451,18 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 40
+  },
+  {
+    "id": "11381722929",
+    "category": "Console",
+    "title": "Ps5 slim digital 1 tb con scatolo originale",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11381722929-ps5-slim-digital-1-tb-con-scatolo-originale?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_00862_Cue221XQoxfdxbw3rvZBmFGC/310x430/a623bfe1.webp?s=11f84d2fe8deea2604d07d89a0ad58473635a52e",
+    "addedAt": "2026-12-31T10:31:09.955Z",
+    "processed": false,
+    "triaged": false
   }
 ]
