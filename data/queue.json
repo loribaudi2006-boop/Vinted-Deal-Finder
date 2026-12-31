@@ -16104,5 +16104,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~11.3€, sotto soglia"
+  },
+  {
+    "id": "11384131917",
+    "category": "Console",
+    "title": "Station d'accueil officielle Nintendo Switch noire + chargeur + HDMI + boîte",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11384131917-station-daccueil-officielle-nintendo-switch-noire-chargeur-hdmi-boite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_01502_wYQBFXtdaQQ58e4TXcyupFHW/310x430/d2d21922.webp?s=8621d0b543c46e197922228e9aafda1815560489",
+    "addedAt": "2026-12-31T14:42:03.667Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-3.2€, sotto soglia"
+  },
+  {
+    "id": "11384174904",
+    "category": "Console",
+    "title": "Lot manette DualShock 4 PS4 noire + 3 jeux PS4 (Battlefield 1",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "prezzo 81% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11384174904-lot-manette-dualshock-4-ps4-noire-3-jeux-ps4-battlefield-1-pes-2016-motogp-19?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01823_KyE6fBp2Jv8DSi7kSm4Q2rNN/310x430/d88ad8d1.webp?s=aea17bb51bce51d97cd478ebbc206fe12f66bc62",
+    "addedAt": "2026-12-31T14:46:11.727Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~13.05€, sotto soglia"
   }
 ]
