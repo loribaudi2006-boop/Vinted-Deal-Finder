@@ -1,20 +1,5 @@
 [
   {
-    "id": "11336746864",
-    "category": "Console",
-    "title": "Nintendo switch de 2019",
-    "price": 1,
-    "totalPrice": 1.75,
-    "reason": "prezzo 99% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11336746864-nintendo-switch-de-2019?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_01582_HzBbJxRGu1zR6tytTAhn8jPm/310x430/1a975791.webp?s=28b1acf8c6d988e4d04e7cf6c88f2e4f120533c3",
-    "addedAt": "2026-12-27T20:13:51.331Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
     "id": "11336912365",
     "category": "Console",
     "title": "Ps4 à vendre",
@@ -15327,5 +15312,63 @@
     "geminiFault": "Mancano molte viti esterne, lettore disco non testato, include cavi ma non il controller originale (inclusi Nacon trasparente e HDD esterno da 400gb)",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 85
+  },
+  {
+    "id": "11387139701",
+    "category": "Console",
+    "title": "PS4 + jeux",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 54% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11387139701-ps4-jeux?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_01817_oJN2H7628gHMjRVEXxvqkyQ4/310x430/a8baf848.webp?s=195b58f5b36f0d08a553bbea4a3a7bbdab8ec756",
+    "addedAt": "2026-12-31T20:15:06.171Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~11.3€, sotto soglia"
+  },
+  {
+    "id": "11387138093",
+    "category": "Console",
+    "title": "Mini Switch Gameboy",
+    "price": 8,
+    "totalPrice": 9.1,
+    "reason": "prezzo 96% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11387138093-mini-switch-gameboy?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00464_Ym3y9uyQXsvwQ8m4J7kKsGXx/310x430/5b510162.webp?s=63851841367d0aa26bdfc8ae53356e9d21429ba4",
+    "addedAt": "2026-12-31T20:15:06.171Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~3.9€, sotto soglia"
+  },
+  {
+    "id": "11387155605",
+    "category": "Console",
+    "title": "PS5 avec lecteur de disque + manette DualSense",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 87% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11387155605-ps5-avec-lecteur-de-disque-manette-dualsense?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00241_AbHEVRFKE392CwYqYTbyTRxV/310x430/7d1b1964.webp?s=2f8c6d82d607534141b3305b48548f0d2900c865",
+    "addedAt": "2026-12-31T20:21:17.981Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11387186301",
+    "category": "Console",
+    "title": "Nintendo switch leggere descrizione",
+    "price": 59.99,
+    "totalPrice": 63.69,
+    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11387186301-nintendo-switch-leggere-descrizione?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_02046_2LzcpAQ6pM1Ti9EQwwmoFAhY/310x430/45eef52c.webp?s=e29434c423d66cdce46eb54062250d108032e28d",
+    "addedAt": "2026-12-31T20:23:21.818Z",
+    "processed": false,
+    "triaged": false
   }
 ]
