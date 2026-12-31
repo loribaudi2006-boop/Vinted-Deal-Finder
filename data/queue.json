@@ -16542,5 +16542,18 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~10.8€, sotto soglia"
+  },
+  {
+    "id": "11379610435",
+    "category": "Console",
+    "title": "Nintendo switch",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "prezzo 87% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11379610435-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0139a_kMAg8kTY6ZXUosHBFftQeQNy/310x430/320c8929.webp?s=b12912bf1c48b288d1dc02857e79660c8fbf4192",
+    "addedAt": "2026-12-31T01:54:52.555Z",
+    "processed": false,
+    "triaged": false
   }
 ]
