@@ -1,20 +1,5 @@
 [
   {
-    "id": "11327778132",
-    "category": "Console",
-    "title": "Pad PS4",
-    "price": 20,
-    "totalPrice": 21.7,
-    "reason": "prezzo 85% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11327778132-pad-ps4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/06_017e4_peMzkDsZFBjr1ijHgbz5Mwoh/310x430/f7273d4a.webp?s=e3937dec6f0b3ec28e3de50dd4db7d70664dc520",
-    "addedAt": "2026-12-27T06:53:03.333Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-9.2€, sotto soglia"
-  },
-  {
     "id": "11327898955",
     "category": "Console",
     "title": "Nintendo switch ricambi",
@@ -16521,7 +16506,10 @@
     "url": "https://www.vinted.it/items/11380594380-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_003fa_rNaGqAMM7NoQgLupdCHjMHwL/310x430/f520b339.webp?s=8ec9c25b7c07679ac6be6cbed153b5cf3d704f14",
     "addedAt": "2026-12-31T06:14:28.400Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
