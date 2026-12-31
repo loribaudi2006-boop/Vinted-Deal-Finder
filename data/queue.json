@@ -15101,7 +15101,27 @@
     "url": "https://www.vinted.it/items/11387970547-x-box-360-bianca-non-funzionante?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_0173a_ySG39HX9NQKBps8sDUyrNfAQ/310x430/dbe89d09.webp?s=ccb62e9caad902c18ed51b9573c71b39919d458b",
     "addedAt": "2026-12-31T22:23:16.597Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~10€, sotto soglia"
+  },
+  {
+    "id": "11388003249",
+    "category": "Console",
+    "title": "Écran de Switch 1",
+    "price": 53,
+    "totalPrice": 56.35,
+    "reason": "prezzo 72% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11388003249-ecran-de-switch-1?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0200e_q1T8yxhfc2ddfaA5e8oet3M4/310x430/a8d23651.webp?s=90a5ccfe6e6abbac9597a1c4b25a8e4e5dc86e5d",
+    "addedAt": "2026-12-31T22:29:29.279Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nÉcran de Switch 1\nGood·Nintendo·Uploaded 2 min ago\n\n€53.00\n\n€56.35\nincl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nGood\nUploaded\n2 min ago\nÉcran de Switch 1 fonctionne parfaitement sans manette ni chargeur ect juste écran\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nlilia-9111\n28\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen an hour ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nDigital Services Act\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 38.65
   }
 ]
