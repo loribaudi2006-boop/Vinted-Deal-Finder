@@ -1,53 +1,5 @@
 [
   {
-    "id": "11326995189",
-    "category": "Console",
-    "title": "nintendo switch",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11326995189-nintendo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/03_01df5_QkxriVyDtypKVoyaHYt8G1Nn/310x430/77bd36b5.webp?s=f9c65d55fbf9d222b3660bc6c2049a7f70fe6ef2",
-    "addedAt": "2026-12-27T02:29:50.031Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
-    "id": "11326978278",
-    "category": "Console",
-    "title": "Für Nintendo switch",
-    "price": 20,
-    "totalPrice": 21.7,
-    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11326978278-fur-nintendo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_00b4a_SZUEt6i6fJiJ3Q41tK3yq5MK/310x430/8f4bfe1c.webp?s=fd6428533494172ab73de21f15db7b0959778eeb",
-    "addedAt": "2026-12-27T02:29:50.031Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
-    "id": "11327077768",
-    "category": "Console",
-    "title": "Ps4 sem os cabos",
-    "price": 42,
-    "totalPrice": 44.8,
-    "reason": "prezzo 68% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11327077768-ps4-sem-os-cabos?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_0263c_qRVyCFiCCDtB46ZfKiQ66XHY/310x430/71e7ab1e.webp?s=aa3f71ed10a35981dc45011c5bcd3bc95223cbbb",
-    "addedAt": "2026-12-27T02:33:56.541Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11327224040",
     "category": "Console",
     "title": "Switch lite gris",
@@ -16553,7 +16505,10 @@
     "url": "https://www.vinted.it/items/11379610435-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_0139a_kMAg8kTY6ZXUosHBFftQeQNy/310x430/320c8929.webp?s=b12912bf1c48b288d1dc02857e79660c8fbf4192",
     "addedAt": "2026-12-31T01:54:52.555Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
