@@ -15176,5 +15176,18 @@
     "addedAt": "2027-01-01T02:50:32.393Z",
     "processed": false,
     "triaged": false
+  },
+  {
+    "id": "11389038309",
+    "category": "Console",
+    "title": "Ps5 normal",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 100% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11389038309-ps5-normal?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0093f_r7XLTLFBSsDRrvrpLyYhE6HD/310x430/26da7584.webp?s=e4a22d2fa10b8be8ce132d42e3e7f0956c200e8d",
+    "addedAt": "2027-01-01T03:00:51.642Z",
+    "processed": false,
+    "triaged": false
   }
 ]
