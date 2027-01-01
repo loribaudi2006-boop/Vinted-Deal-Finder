@@ -14555,5 +14555,20 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 73.8
+  },
+  {
+    "id": "11399939389",
+    "category": "Console",
+    "title": "Xbox one S",
+    "price": 48,
+    "totalPrice": 51.1,
+    "reason": "prezzo 52% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11399939389-xbox-one-s?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01a08_i1Bpz5j4kQbGfNsT9B59ApKS/310x430/ff4a7378.webp?s=3d9276f5e2deb45cace66ae8d9911bf7ece47efe",
+    "addedAt": "2027-01-01T23:44:46.882Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~30.9€, sotto soglia"
   }
 ]
