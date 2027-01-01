@@ -1,20 +1,5 @@
 [
   {
-    "id": "11341847787",
-    "category": "Console",
-    "title": "Xbox one 1tb",
-    "price": 40,
-    "totalPrice": 42.7,
-    "reason": "prezzo 60% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11341847787-xbox-one-1tb?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/02_01f4f_Dfto6u5zr947sgdbHn7uVZ4u/310x430/83994703.webp?s=2e2d2ddb1a3ad12708733b1e3a6e0db245bbc62d",
-    "addedAt": "2026-12-28T10:20:17.412Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~25.3€, sotto soglia"
-  },
-  {
     "id": "11341527092",
     "category": "Console",
     "title": "Nintendo switch",
@@ -15143,5 +15128,23 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": true,
     "geminiRoughMargin": 345
+  },
+  {
+    "id": "11390128628",
+    "category": "Console",
+    "title": "Consolle xbox one.",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 70% sotto il tipico per Xbox One (~100€)",
+    "url": "https://www.vinted.it/items/11390128628-consolle-xbox-one?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_008e8_oxeAMMejJjWboqSa789Zupa4/310x430/fc27ea5b.webp?s=de759ba77b703c573e9fea099605849a84638729",
+    "addedAt": "2027-01-01T10:17:47.441Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesXbox Consoles\nConsolle xbox one.\nGood·Xbox·Uploaded a minute ago\n\n€30.00\n\n€32.20\nincl. Vinted fee\nBrandXbox\nPlatform\nXbox One\nCondition\nGood\nUploaded\na minute ago\nManca la scocca anteriore in alto, per il resto è perfetta.\nShipping\nfrom €4.15\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\ndemianpach\n212\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 17 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nDigital Services Act\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Manca la scocca anteriore in alto, per il resto è perfetta",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 32.8
   }
 ]
