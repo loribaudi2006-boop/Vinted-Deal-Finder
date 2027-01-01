@@ -14714,5 +14714,53 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~250€, sotto soglia"
+  },
+  {
+    "id": "11394058089",
+    "category": "Console",
+    "title": "nintendo Switch",
+    "price": 60,
+    "totalPrice": 63.7,
+    "reason": "prezzo 68% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11394058089-nintendo-switch?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_00710_K7dQVPKBMcy5hYWKAzrZCgSu/310x430/014c70a8.webp?s=1998769e9ec1e91cb691b623f338cbde881e6bd3",
+    "addedAt": "2027-01-01T16:13:23.587Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n1\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nnintendo Switch\nVery good·Nintendo·Uploaded a minute ago\n\n€60.00\n\n€63.70\nincl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nVery good\nUploaded\na minute ago\n🎮 Nintendo Switch – Fonctionnelle\n\nJe vends ma Nintendo Switch en bon état général.\n\n✅ La console s’allume correctement.\n✅ Elle prend la charge sans problème.\n✅ Elle fonctionne malgré un petit défaut visible sur les photos.\n\n⚠️ À noter : la console présente un petit défaut esthétique au niveau de la coque (voir première photo). Cela n’empêche pas son allumage ni sa recharge.\n\nJe préfère être transparent sur son état afin d’éviter toute mauvaise surprise à l’achat.\n\n📦 Vendue avec les accessoires visibles sur les photos plus une manette compatible switch .\n\nN’hésitez pas à me contacter pour plus d’informations ou de photos !\n... more\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nlefdu67k\n94\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 29 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nDigital Services Act\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika",
+    "geminiFault": "piccolo difetto estetico sulla coque",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 50.3
+  },
+  {
+    "id": "11394147852",
+    "category": "Console",
+    "title": "Soporte de cascos de ps5",
+    "price": 5,
+    "totalPrice": 5.95,
+    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11394147852-soporte-de-cascos-de-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_0122a_5J1j61T13tL2qoxeEXs723Z7/310x430/38073795.webp?s=c5d739876180c68d60b823ca1506aa0aca04dba6",
+    "addedAt": "2027-01-01T16:19:33.970Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~8.05€, sotto soglia"
+  },
+  {
+    "id": "11394183789",
+    "category": "Console",
+    "title": "Nintendo Switch 2 empty Box only",
+    "price": 8,
+    "totalPrice": 9.1,
+    "reason": "prezzo 96% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11394183789-nintendo-switch-2-empty-box-only-good-condition-fixed-price?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_02110_5kJzGus2hsitZxsw6d778E4H/310x430/b69873c1.webp?s=44c9cff3cda375d1e8a0c6388305831b09d29560",
+    "addedAt": "2027-01-01T16:21:37.774Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-15€, sotto soglia"
   }
 ]
