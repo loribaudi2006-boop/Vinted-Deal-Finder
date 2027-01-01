@@ -15092,5 +15092,35 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 41.55
+  },
+  {
+    "id": "11387679661",
+    "category": "Console",
+    "title": "Nintendo Switch Original Joy-Con Grip mit 2 Handgelenkschlaufe – Zubehör",
+    "price": 15,
+    "totalPrice": 16.45,
+    "reason": "prezzo 92% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11387679661-nintendo-switch-original-joy-con-grip-mit-2-handgelenkschlaufe-zubehor?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/06_009ab_N66hshVa2t1g18WeCxhN17hj/310x430/21253e48.webp?s=8bd82a59bc37764adda1f7c70a641cbcbd4d176a",
+    "addedAt": "2027-01-01T09:09:55.963Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-2€, sotto soglia"
+  },
+  {
+    "id": "11388281720",
+    "category": "Console",
+    "title": "Nintendo Switch Joy-Con Grip mit 2 Handgelenkschlaufel",
+    "price": 30,
+    "totalPrice": 32.2,
+    "reason": "prezzo 84% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11388281720-nintendo-switch-joy-con-grip-mit-2-handgelenkschlaufel?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00684_U7WgYF142g2YZSneufs6kHuq/310x430/7ed794e6.webp?s=0289130b7c510037684b055e9531d925ea637b46",
+    "addedAt": "2027-01-01T09:09:55.963Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-19.2€, sotto soglia"
   }
 ]
