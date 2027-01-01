@@ -1,21 +1,5 @@
 [
   {
-    "id": "11316980426",
-    "category": "Console",
-    "title": "Funda protectora transparente rígida Nintendo Switch consola y Joy-Con nueva precintada",
-    "price": 17,
-    "totalPrice": 18.55,
-    "reason": "prezzo 91% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11316980426-funda-protectora-transparente-rigida-nintendo-switch-consola-y-joy-con-nueva-precintada?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_00782_wFfSmj625axnoFV9q8kAeiCZ/310x430/103f9db0.webp?s=e8ecab27b69b96cc84da6859bcaf32a1cfcb192f",
-    "addedAt": "2026-12-28T03:08:57.202Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "staleDiscarded": true,
-    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
-  },
-  {
     "id": "11340380599",
     "category": "Console",
     "title": "Nintendo switch bleu rouge",
@@ -15161,8 +15145,11 @@
     "url": "https://www.vinted.it/items/11388964498-capa-de-silicone-preta-para-nintendo-switch-2?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_01112_nB68uF14XBu8t1cRUTi8uYyD/310x430/30c507bc.webp?s=78f6f4f744ab299f843e853d4dcd42186f79613b",
     "addedAt": "2027-01-01T02:36:03.475Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11389012388",
