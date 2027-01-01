@@ -14483,5 +14483,38 @@
     "geminiFault": "Controller con crepa vicino al tasto PS, richiede pressione decisa per accendersi",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 36.3
+  },
+  {
+    "id": "11399580538",
+    "category": "Console",
+    "title": "Ps5 slim",
+    "price": 50,
+    "totalPrice": 53.2,
+    "reason": "prezzo 87% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11399580538-ps5-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_02606_vY83oVSvjwFEZ7kvmaW8TUBc/310x430/275c0f61.webp?s=fd028738fcad57da2ca0949e26d472b1095f519a",
+    "addedAt": "2027-01-01T23:01:25.859Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nAd\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPs5 slim\nVery good·PlayStation·Uploaded just now\n\n€50.00\n\n€53.20\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 5\nCondition\nVery good\nUploaded\nJust now\nSlim ps5\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\njeremydbl\n190\nLast seen 36 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nDigital Services Act\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "",
+    "geminiBaitPriceSuspected": true,
+    "geminiRoughMargin": 250
+  },
+  {
+    "id": "11399638858",
+    "category": "Console",
+    "title": "Ps5 déjà vendue",
+    "price": 40,
+    "totalPrice": 42.7,
+    "reason": "prezzo 89% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11399638858-ps5-deja-vendue?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01695_TYt5LtbtNkKvhtXW2x7LPJcn/310x430/fda19857.webp?s=d9a605904d73fb24d75d1d494f9e5cbc31843ab6",
+    "addedAt": "2027-01-01T23:07:36.552Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
   }
 ]
