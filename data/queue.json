@@ -15113,8 +15113,11 @@
     "url": "https://www.vinted.it/items/11388848442-jeux-one-piece-ps4-et-ps5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_01461_FgJhU6PwLfb6dBGsSgzYsqZR/310x430/b6056792.webp?s=1975728a9d0193536fe0c82806038af4bf49dc2c",
     "addedAt": "2027-01-01T01:59:47.192Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11388848041",
@@ -15126,8 +15129,11 @@
     "url": "https://www.vinted.it/items/11388848041-ps4-con-cavi?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_009a4_PXZBhWFNJPkrHTx4LL84z9aE/310x430/becf382b.webp?s=6a4f10b9ce452ee5a61c6163d10ad21f5d73ba2a",
     "addedAt": "2027-01-01T01:59:47.192Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11388844190",
