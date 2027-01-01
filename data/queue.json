@@ -15145,6 +15145,22 @@
     "url": "https://www.vinted.it/items/11388844190-nintendo-switch-en-tres-bon-etat-tout-compris?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_0193c_jLgxtVF6AdHy8EXQPXjifu68/310x430/7e03d4bb.webp?s=265b3e9968032d50c9029e2d0d2102f1704b8722",
     "addedAt": "2027-01-01T02:10:08.706Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11388964498",
+    "category": "Console",
+    "title": "Capa De Silicone Preta Para Nintendo Switch 2",
+    "price": 9,
+    "totalPrice": 10.15,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11388964498-capa-de-silicone-preta-para-nintendo-switch-2?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_01112_nB68uF14XBu8t1cRUTi8uYyD/310x430/30c507bc.webp?s=78f6f4f744ab299f843e853d4dcd42186f79613b",
+    "addedAt": "2027-01-01T02:36:03.475Z",
     "processed": false,
     "triaged": false
   }
