@@ -1,20 +1,5 @@
 [
   {
-    "id": "11341112736",
-    "category": "Console",
-    "title": "PlayStation 4",
-    "price": 45,
-    "totalPrice": 47.95,
-    "reason": "prezzo 65% sotto il tipico per PS4 (~130€)",
-    "url": "https://www.vinted.it/items/11341112736-playstation-4?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_026d2_e3pE8RtUxgdabg7hbXXRX1qe/310x430/a658d938.webp?s=6b8b7c035c149ab14f05e768a45dde5762ea3978",
-    "addedAt": "2026-12-28T08:34:40.346Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "non piu' disponibile"
-  },
-  {
     "id": "11341232479",
     "category": "Console",
     "title": "Switch",
@@ -15056,5 +15041,18 @@
     "geminiFault": "",
     "geminiBaitPriceSuspected": false,
     "geminiRoughMargin": 60
+  },
+  {
+    "id": "11389702667",
+    "category": "Console",
+    "title": "Ps4 Konsole",
+    "price": 45,
+    "totalPrice": 47.95,
+    "reason": "prezzo 65% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11389702667-ps4-konsole?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_001bc_9UbDCtjHvAEfai67WyFsaku5/310x430/11e7ba56.webp?s=0b5e6ebffd3a48e4c1b0733d7a4cdbdc98fe16de",
+    "addedAt": "2027-01-01T08:43:11.044Z",
+    "processed": false,
+    "triaged": false
   }
 ]
