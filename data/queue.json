@@ -15166,7 +15166,27 @@
     "url": "https://www.vinted.it/items/11389987043-reparacion-switch-v1v2?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00627_8BX2yvfe3bgaZYuQDuCC4qxV/310x430/d1d2bc20.webp?s=fb2a16598d5c96dc83ab9a5e7d4a279fb3c3fcfb",
     "addedAt": "2027-01-01T09:54:05.996Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11390032772",
+    "category": "Console",
+    "title": "Ps5 Slim",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 83% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11390032772-ps5-slim?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_011c8_FxTZ49AjSDtr1azLDZXEkcG7/310x430/fe98d5ea.webp?s=70b23fdb65bb6307f8f8b2dcf1706770892d2ecf",
+    "addedAt": "2027-01-01T10:02:19.985Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPs5 Slim\nGood·PlayStation·Uploaded a minute ago\n\n€65.00\n\n€68.95\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nGood\nUploaded\na minute ago\nBonjour je vend ma ps5\n\nJe la vend seul sans les câbles et la manette elle est en bonne état et fonctionne très bien\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nismaelbouss\n21\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 9 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nDigital Services Act\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "Console venduta sola, senza cavi e senza controller. Condizioni buone e funzionante secondo il venditore.",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 231.05
   }
 ]
