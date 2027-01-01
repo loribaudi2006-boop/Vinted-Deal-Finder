@@ -1,35 +1,5 @@
 [
   {
-    "id": "11343684841",
-    "category": "Console",
-    "title": "Caja vacía nintendo switch",
-    "price": 20,
-    "totalPrice": 21.7,
-    "reason": "prezzo 89% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11343684841-caja-vacia-nintendo-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_00e8d_mqEGbiN2ax3rAxvdT9eYxFUD/310x430/78a2a8dc.webp?s=ef169517b0b9c9e2ecc4d272ab36f927a65b0a6b",
-    "addedAt": "2026-12-28T13:05:29.139Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~-11.7€, sotto soglia"
-  },
-  {
-    "id": "11343694010",
-    "category": "Console",
-    "title": "Xbox one",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 50% sotto il tipico per Xbox One (~100€)",
-    "url": "https://www.vinted.it/items/11343694010-xbox-one?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/05_021b7_BFMbQR3FMBHat5Dgzb4Dk9Vf/310x430/910f1daa.webp?s=17bc26205ae9ae91b1959a7081d46d8843c82a77",
-    "addedAt": "2026-12-28T13:07:32.759Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "discard",
-    "triageNote": "margine stimato ~11.8€, sotto soglia"
-  },
-  {
     "id": "11343848586",
     "category": "Console",
     "title": "Nintendo switch",
@@ -14696,5 +14666,35 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~23.65€, sotto soglia"
+  },
+  {
+    "id": "11391636864",
+    "category": "Console",
+    "title": "Nintendo Switch Lite para Siriapalanco1404",
+    "price": 1,
+    "totalPrice": 1.75,
+    "reason": "prezzo 99% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11391636864-nintendo-switch-lite-para-siriapalanco1404?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_003d6_eavHcvUPdvEo7WuiundLUm5b/310x430/4f4e4ae7.webp?s=91b0cd2cabd6d12e90f692ffcd436a2c3bfac530",
+    "addedAt": "2027-01-01T13:08:28.966Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "non piu' disponibile"
+  },
+  {
+    "id": "11391709697",
+    "category": "Console",
+    "title": "Ps4 slim + Fifa 20",
+    "price": 63,
+    "totalPrice": 66.85,
+    "reason": "prezzo 52% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11391709697-ps4-slim-fifa-20?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_00376_S9s4dEFrdszHquMXedRFHsBJ/310x430/8c07d52b.webp?s=ceed2c25151826633863c28e085aaed65042dfcd",
+    "addedAt": "2027-01-01T13:13:36.768Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~18.15€, sotto soglia"
   }
 ]
