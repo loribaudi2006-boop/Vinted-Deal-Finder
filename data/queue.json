@@ -1,23 +1,5 @@
 [
   {
-    "id": "11347898532",
-    "category": "Console",
-    "title": "Switch",
-    "price": 50,
-    "totalPrice": 53.2,
-    "reason": "prezzo 74% sotto il tipico per Switch (~190€)",
-    "url": "https://www.vinted.it/items/11347898532-switch?referrer=catalog",
-    "photoUrl": "https://images1.vinted.net/t/04_00028_HqZbE6c84h8vYAt278viKuKp/310x430/28100ef0.webp?s=4749436ce67ab62d6ac7dbde8f57fc5d2a3bee27",
-    "addedAt": "2026-12-28T17:58:42.074Z",
-    "processed": true,
-    "triaged": true,
-    "triageResult": "promising",
-    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n5\nRemoved!\nElectronicsVideo games & consolesConsolesNintendo Consoles\nSwitch\nGood·Nintendo·Uploaded 2 min ago\n\n€50.00\n\n€53.20\nincl. Vinted fee\nBrandNintendo\nPlatform\nNintendo Switch\nCondition\nGood\nUploaded\n2 min ago\nSwitch, très bon état, il manque juste une manette pour un enfant, c’est génial pour jouer même un grand\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\ntalebmajid\n0\nFrequent Uploads\nRegularly lists 5 or more items.\nSpeedy Shipping\nSends items promptly — usually within the next 24 hours.\nLast seen 17 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
-    "geminiFault": "Manca una manette (Joy-Con)",
-    "geminiBaitPriceSuspected": false,
-    "geminiRoughMargin": 66.8
-  },
-  {
     "id": "11347959349",
     "category": "Console",
     "title": "Nintendo Switch 1 - Prima Generazione",
@@ -14623,7 +14605,42 @@
     "url": "https://www.vinted.it/items/11395541010-playstation-2-slim-nera-sony-non-testata?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/06_00ff9_RZ6uoxaCJC1oLvAPYyBzEPC9/310x430/3ef30308.webp?s=789e6059f04d3f057548a8f4e9dce324448cdfc0",
     "addedAt": "2027-01-01T17:53:25.942Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~20.4€, sotto soglia"
+  },
+  {
+    "id": "11395569840",
+    "category": "Console",
+    "title": "Piece détachée switch lite",
+    "price": 25,
+    "totalPrice": 26.95,
+    "reason": "prezzo 87% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11395569840-piece-detachee-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/03_0099f_dFBYcWcRZXor7bqCRS5KaPm6/310x430/28aa378e.webp?s=0b298d74cd7632f1b05d39720f5a57228f120157",
+    "addedAt": "2027-01-01T17:55:30.826Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~23.05€, sotto soglia"
+  },
+  {
+    "id": "11395612580",
+    "category": "Console",
+    "title": "PlayStation 4 ps4",
+    "price": 64.99,
+    "totalPrice": 68.94,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11395612580-playstation-4-ps4?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_00154_ksWAA9YKLDJRX6D596Ecuo8m/310x430/8a5902ac.webp?s=82e2b7665dbb2ad502c35a6eecf2ae2d8ef762e1",
+    "addedAt": "2027-01-01T17:57:35.395Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "promising",
+    "listingText": "Skip to content\nCatalogue\nSign up | Log in\nSell now\nEN\nWomen\nMen\nDesigner\nKids\nHome\nElectronics\nBooks & Media\nHobbies & collectables\nSports\nAd\n‌\n\n1\nRemoved!\nElectronicsVideo games & consolesConsolesPlayStation Consoles\nPlayStation 4 ps4\nVery good·PlayStation·Uploaded a minute ago\n\n€64.99\n\n€68.94\nincl. Vinted fee\nBrandPlayStation\nPlatform\nPlayStation 4\nCondition\nVery good\nUploaded\na minute ago\nJe vends ma ps4 avec une manette et Gta V et fifa 19\nLa ps4 fonctionne parfaitement aucun bug ni quoi que ce soit par contre la manette a un petit soucis parfois la touche L2 reste enfoncée\nEnvoi propre sous 24h 📦✅\n... more\nShipping\nfrom €9.49\nBuy now\nMake an offer\nAsk seller\nShop and sell safely\nEvery purchase is covered by our refund policy, secure transactions, and support. How you’re covered\nmanon_lsc34\n15\nFrequent Uploads\nRegularly lists 5 or more items.\nLast seen 39 min ago\n\nConsumer protection laws do not apply to your purchases from other consumers. The right of withdrawal of article 52 and the general right of ... See more\n\nMember's items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nSimilar items\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\n‌\n\nVinted\nAbout us\nSustainability\nPress\nAdvertising\nAccessibility\nCareers\nDiscover\nHow it works\nItem Verification\nMobile apps\nInfoboard\nVinted Pro\nVinted Pro guide\nHelp\nHelp Centre\nSelling\nBuying\nTrust and Safety\nDigital Services Act\nPrivacy Centre\nCookie Policy\nYour Privacy Choices\nTerms & Conditions\nOur Platform\nVinted Pro Terms and Conditions\nWhere do you live?\nÖsterreich\nAustralia\nBelgië / Belgique\nČeská republika\nDeutschland\nDanmark\nEesti\nEspaña\nSuomi\nFrance\nΕλλάδα\nHrvatska\nMagyarország\nIreland\nItalia\nLietuva\nLuxembourg\nLatvija\nNederland\nPolska\nPortugal\nRomânia\nSverige\nSlovenija\nSlovenská republika\nUnited Kingdom\nUnited States",
+    "geminiFault": "La touche L2 de la manette reste parfois enfoncée",
+    "geminiBaitPriceSuspected": false,
+    "geminiRoughMargin": 45.06
   }
 ]
