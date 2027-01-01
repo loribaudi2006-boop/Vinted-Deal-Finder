@@ -15177,7 +15177,10 @@
     "url": "https://www.vinted.it/items/11389038309-ps5-normal?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_0093f_r7XLTLFBSsDRrvrpLyYhE6HD/310x430/26da7584.webp?s=e4a22d2fa10b8be8ce132d42e3e7f0956c200e8d",
     "addedAt": "2027-01-01T03:00:51.642Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
