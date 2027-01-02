@@ -14400,5 +14400,20 @@
     "triaged": true,
     "triageResult": "discard",
     "triageNote": "margine stimato ~25.05€, sotto soglia"
+  },
+  {
+    "id": "11398838104",
+    "category": "Console",
+    "title": "Espositore Nintendo switch 2 stile ikea",
+    "price": 24.9,
+    "totalPrice": 26.85,
+    "reason": "prezzo 87% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11398838104-espositore-nintendo-switch-2-stile-ikea?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_012a1_GNpVbhtmdCVpdae9mEpendXZ/310x430/03ea0d2d.webp?s=6422ffdcf51da655d7cce09a6b00d92327312865",
+    "addedAt": "2027-01-02T07:34:11.127Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~-14.85€, sotto soglia"
   }
 ]
