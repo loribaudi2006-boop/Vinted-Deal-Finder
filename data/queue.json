@@ -14335,8 +14335,11 @@
     "url": "https://www.vinted.it/items/11400537358-socle-switch-oled?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_01768_LbT6u62mSZ5ZW5XsJnhABTka/310x430/5d4a74a7.webp?s=1800cbf7dd383e9e93b9d3d1be14cbc71933a6e4",
     "addedAt": "2027-01-02T01:14:31.648Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11400556750",
@@ -14348,8 +14351,11 @@
     "url": "https://www.vinted.it/items/11400556750-nintendo-switch-joy-con-controller-halterung-schwarz?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_00644_EMGifqF4HWXKi5iijxuLieRh/310x430/236f34c0.webp?s=941e5cbfb8783b466eb02cb9b0b76eaacdf2b318",
     "addedAt": "2027-01-02T01:18:38.846Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11400680372",
@@ -14361,6 +14367,19 @@
     "url": "https://www.vinted.it/items/11400680372-ps5-sony-825-go-ssd-tres-bon-etat-boite-dorigine?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00bb1_qJYjnvvUuFvpv9dqR5i9wDsX/310x430/5b8d4fe3.webp?s=0a4570d779e7a7b11cdba8bec7022d9a9a04eb5f",
     "addedAt": "2027-01-02T01:39:16.433Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11400717674",
+    "category": "Console",
+    "title": "soporte 3d nintendo switch lite base negra y blanca decoracion setup",
+    "price": 9.9,
+    "totalPrice": 11.1,
+    "reason": "prezzo 95% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11400717674-soporte-3d-nintendo-switch-lite-base-negra-y-blanca-decoracion-setup?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/02_016bc_Cd2DvwraS6VsfZZJ3wAfTeCb/310x430/188de8ca.webp?s=67905b8fddac27ecb4e2a6a01d593a50302535d9",
+    "addedAt": "2027-01-02T01:45:28.009Z",
     "processed": false,
     "triaged": false
   }
