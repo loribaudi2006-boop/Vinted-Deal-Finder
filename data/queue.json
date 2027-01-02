@@ -14396,7 +14396,9 @@
     "url": "https://www.vinted.it/items/11401896912-ps4-fonctionnel?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_005e2_jxxE2LpqxY3KLKxQqtuYHH1v/310x430/2b52b715.webp?s=962c0a39f592d0dcd3594bbfb094751820ce831d",
     "addedAt": "2027-01-02T06:47:37.261Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "triageNote": "margine stimato ~25.05€, sotto soglia"
   }
 ]
