@@ -14385,5 +14385,18 @@
     "triageResult": "discard",
     "staleDiscarded": true,
     "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11401896912",
+    "category": "Console",
+    "title": "Ps4 fonctionnel",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 50% sotto il tipico per PS4 (~130€)",
+    "url": "https://www.vinted.it/items/11401896912-ps4-fonctionnel?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_005e2_jxxE2LpqxY3KLKxQqtuYHH1v/310x430/2b52b715.webp?s=962c0a39f592d0dcd3594bbfb094751820ce831d",
+    "addedAt": "2027-01-02T06:47:37.261Z",
+    "processed": false,
+    "triaged": false
   }
 ]
