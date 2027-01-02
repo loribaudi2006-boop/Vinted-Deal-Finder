@@ -14348,8 +14348,11 @@
     "url": "https://www.vinted.it/items/11400931936-expositor-mando-ps5?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_01152_M8ayu3Cnrf1zkfWDS7NdCAan/310x430/e073b438.webp?s=24cd33f66f85bd6133e2358dd64ab58872df3b53",
     "addedAt": "2027-01-02T02:29:01.246Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11400859653",
@@ -14361,8 +14364,11 @@
     "url": "https://www.vinted.it/items/11400859653-nintendo-switch-lite?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/04_0049d_w1sCwt4ax1jrbcpYTq9nhgtX/310x430/a823cba5.webp?s=fe816b31a0f7a4785bc952b29ab1488d878c83d7",
     "addedAt": "2027-01-02T02:29:01.246Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11401057001",
@@ -14374,6 +14380,19 @@
     "url": "https://www.vinted.it/items/11401057001-accessoire-complet-pour-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_000f9_NF2FBs5aWQmzYrj4XbLXa1KJ/310x430/2dc1e9ba.webp?s=6cc180753f4e77ff3e156bd3d770a771da5730ff",
     "addedAt": "2027-01-02T02:45:33.985Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11401145621",
+    "category": "Console",
+    "title": "Soporte nintendo switch 2",
+    "price": 6,
+    "totalPrice": 7,
+    "reason": "prezzo 97% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11401145621-soporte-nintendo-switch-2?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/05_01246_b8LU3HZ3vMTNTupDc5topCV8/310x430/69dd18cb.webp?s=a2528b24082e68e4d4e4a7b96e41c861ac631695",
+    "addedAt": "2027-01-02T03:04:11.550Z",
     "processed": false,
     "triaged": false
   }
