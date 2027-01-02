@@ -14412,7 +14412,10 @@
     "url": "https://www.vinted.it/items/11401237618-playstation-4-noir-avec-manette-et-chargeur?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_02275_Fv42G8m7d9onknMQhg8oZNH6/310x430/f8d037dd.webp?s=b32780d7a201b2b82cd26a175820faad058e2322",
     "addedAt": "2027-01-02T03:22:49.463Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
