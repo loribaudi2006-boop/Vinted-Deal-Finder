@@ -14380,7 +14380,10 @@
     "url": "https://www.vinted.it/items/11401797430-ecran-protection-switch-lite?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/03_007a1_69gZtrFCcPZbyi9EZGZqYJe5/310x430/fd50fced.webp?s=1c3f15f741067b63b84930aa3d1b41492f7a321c",
     "addedAt": "2027-01-02T06:07:16.237Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   }
 ]
