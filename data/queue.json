@@ -14316,8 +14316,11 @@
     "url": "https://www.vinted.it/items/11400680372-ps5-sony-825-go-ssd-tres-bon-etat-boite-dorigine?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/05_00bb1_qJYjnvvUuFvpv9dqR5i9wDsX/310x430/5b8d4fe3.webp?s=0a4570d779e7a7b11cdba8bec7022d9a9a04eb5f",
     "addedAt": "2027-01-02T01:39:16.433Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11400717674",
@@ -14329,6 +14332,35 @@
     "url": "https://www.vinted.it/items/11400717674-soporte-3d-nintendo-switch-lite-base-negra-y-blanca-decoracion-setup?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/02_016bc_Cd2DvwraS6VsfZZJ3wAfTeCb/310x430/188de8ca.webp?s=67905b8fddac27ecb4e2a6a01d593a50302535d9",
     "addedAt": "2027-01-02T01:45:28.009Z",
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
+  },
+  {
+    "id": "11400931936",
+    "category": "Console",
+    "title": "Expositor mando ps5",
+    "price": 4.9,
+    "totalPrice": 5.85,
+    "reason": "prezzo 99% sotto il tipico per PS5 (~380€)",
+    "url": "https://www.vinted.it/items/11400931936-expositor-mando-ps5?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/01_01152_M8ayu3Cnrf1zkfWDS7NdCAan/310x430/e073b438.webp?s=24cd33f66f85bd6133e2358dd64ab58872df3b53",
+    "addedAt": "2027-01-02T02:29:01.246Z",
+    "processed": false,
+    "triaged": false
+  },
+  {
+    "id": "11400859653",
+    "category": "Console",
+    "title": "Nintendo Switch Lite",
+    "price": 65,
+    "totalPrice": 68.95,
+    "reason": "prezzo 66% sotto il tipico per Switch (~190€)",
+    "url": "https://www.vinted.it/items/11400859653-nintendo-switch-lite?referrer=catalog",
+    "photoUrl": "https://images1.vinted.net/t/04_0049d_w1sCwt4ax1jrbcpYTq9nhgtX/310x430/a823cba5.webp?s=fe816b31a0f7a4785bc952b29ab1488d878c83d7",
+    "addedAt": "2027-01-02T02:29:01.246Z",
     "processed": false,
     "triaged": false
   }
