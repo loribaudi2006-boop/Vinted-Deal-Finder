@@ -14380,8 +14380,11 @@
     "url": "https://www.vinted.it/items/11401057001-accessoire-complet-pour-nintendo-switch?referrer=catalog",
     "photoUrl": "https://images1.vinted.net/t/01_000f9_NF2FBs5aWQmzYrj4XbLXa1KJ/310x430/2dc1e9ba.webp?s=6cc180753f4e77ff3e156bd3d770a771da5730ff",
     "addedAt": "2027-01-02T02:45:33.985Z",
-    "processed": false,
-    "triaged": false
+    "processed": true,
+    "triaged": true,
+    "triageResult": "discard",
+    "staleDiscarded": true,
+    "staleDiscardNote": "scartato dallo stale guard: in coda da oltre 30 min, probabile gia' venduto (priorita' ai nuovi annunci)"
   },
   {
     "id": "11401145621",
